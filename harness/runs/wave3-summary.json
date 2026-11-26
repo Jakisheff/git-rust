@@ -1,0 +1,132 @@
+{
+  "label": "wave3",
+  "total": 4,
+  "scenarios_failed": 4,
+  "divergences": 4,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "end|reflog:clone|<eof> | H": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 2: <eof> | H"
+    },
+    "end|reflog:repo|<eof> | H": {
+      "count": 2,
+      "example": "s00002",
+      "detail": "line 14: <eof> | H"
+    }
+  },
+  "coverage": {
+    "add|rebase": {
+      "runs": 12,
+      "fails": 0
+    },
+    "add|remote": {
+      "runs": 10,
+      "fails": 0
+    },
+    "checkout-b|rebase": {
+      "runs": 2,
+      "fails": 0
+    },
+    "checkout-b|remote": {
+      "runs": 2,
+      "fails": 0
+    },
+    "checkout-ours|rebase": {
+      "runs": 4,
+      "fails": 0
+    },
+    "checkout|rebase": {
+      "runs": 6,
+      "fails": 0
+    },
+    "checkout|remote": {
+      "runs": 4,
+      "fails": 0
+    },
+    "clone-bare|remote": {
+      "runs": 2,
+      "fails": 0
+    },
+    "clone|remote": {
+      "runs": 2,
+      "fails": 0
+    },
+    "commit|rebase": {
+      "runs": 10,
+      "fails": 0
+    },
+    "commit|remote": {
+      "runs": 10,
+      "fails": 0
+    },
+    "end|rebase": {
+      "runs": 0,
+      "fails": 2
+    },
+    "end|remote": {
+      "runs": 0,
+      "fails": 2
+    },
+    "fetch|remote": {
+      "runs": 2,
+      "fails": 0
+    },
+    "init|rebase": {
+      "runs": 2,
+      "fails": 0
+    },
+    "init|remote": {
+      "runs": 2,
+      "fails": 0
+    },
+    "log|rebase": {
+      "runs": 2,
+      "fails": 0
+    },
+    "log|remote": {
+      "runs": 4,
+      "fails": 0
+    },
+    "merge|rebase": {
+      "runs": 4,
+      "fails": 0
+    },
+    "merge|remote": {
+      "runs": 2,
+      "fails": 0
+    },
+    "pull|remote": {
+      "runs": 2,
+      "fails": 0
+    },
+    "push|remote": {
+      "runs": 4,
+      "fails": 0
+    },
+    "rebase-continue|rebase": {
+      "runs": 2,
+      "fails": 0
+    },
+    "rebase|rebase": {
+      "runs": 2,
+      "fails": 0
+    },
+    "remote-add|remote": {
+      "runs": 4,
+      "fails": 0
+    },
+    "remote-v|remote": {
+      "runs": 2,
+      "fails": 0
+    },
+    "reset|rebase": {
+      "runs": 2,
+      "fails": 0
+    }
+  }
+}

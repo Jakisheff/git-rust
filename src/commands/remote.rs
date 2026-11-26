@@ -175,11 +175,26 @@ pub fn clone(args: &[String]) -> Result<i32> {
     copy_objects(&src_repo, &dst_repo, &roots)?;
 
     if !bare {
-        if let Some(id) = refs::read_ref(&dst_repo.gitdir, &format!("refs/heads/{}", default_branch))? {
+        if let Some(id) =
+            refs::read_ref(&dst_repo.gitdir, &format!("refs/heads/{}", default_branch))?
+        {
             let commit = crate::treebuild::peel_to_commit(&dst_repo.odb(), &id)?;
             let mut index = dst_repo.index()?;
             worktree_checkout(&dst_repo, &commit, &mut index)?;
             index.write(&dst_repo.gitdir)?;
+            // HEAD reflog entry, like git's clone
+            let committer = crate::config::committer(&dst_repo.config()?)?;
+            let abs = std::fs::canonicalize(src_path)
+                .map(|p| p.to_string_lossy().to_string())
+                .unwrap_or_else(|_| src_url.clone());
+            refs::log_entry(
+                &dst_repo.gitdir,
+                "HEAD",
+                None,
+                commit,
+                &format!("clone: from {}", abs),
+                &committer,
+            );
         }
     }
     Ok(0)

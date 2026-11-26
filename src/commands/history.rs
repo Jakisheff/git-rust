@@ -78,10 +78,13 @@ pub fn commit(args: &[String]) -> Result<i32> {
 
     let committer = repo.committer()?;
     let subject = message.lines().next().unwrap_or("").to_string();
+    let is_root = parents.is_empty();
     let reflog_msg = if is_merge {
         format!("commit (merge): {}", subject)
     } else if amend {
         format!("commit (amend): {}", subject)
+    } else if is_root {
+        format!("commit (initial): {}", subject)
     } else {
         format!("commit: {}", subject)
     };

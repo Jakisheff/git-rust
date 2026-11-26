@@ -1,8 +1,8 @@
 diff --git a/src/commands/history.rs b/src/commands/history.rs
-index 5b41531..f9d84a9 100644
+index 5fc63f2..347d5df 100644
 --- a/src/commands/history.rs
 +++ b/src/commands/history.rs
-@@ -491,7 +491,7 @@ pub fn tag(args: &[String]) -> Result<i32> {
+@@ -496,7 +496,7 @@ pub fn tag(args: &[String]) -> Result<i32> {
          return crate::error::fatal(format!("tag '{}' already exists", name));
      }
      // Lightweight tag: write the ref directly (no reflog for tags).

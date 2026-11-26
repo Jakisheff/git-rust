@@ -1,0 +1,4 @@
+{"scenario":"s00002","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 14: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00006","step":18446744073709551615,"template":"end","layer":"reflog:clone","detail":"line 2: <eof> | H","cluster":"end|reflog:clone|<eof> | H"}
+{"scenario":"s00010","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 14: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00014","step":18446744073709551615,"template":"end","layer":"reflog:clone","detail":"line 2: <eof> | H","cluster":"end|reflog:clone|<eof> | H"}

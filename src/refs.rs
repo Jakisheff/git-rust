@@ -103,6 +103,18 @@ pub fn update_ref(
     Ok(())
 }
 
+/// Append a raw reflog entry (used by clone and rebase finish).
+pub fn log_entry(
+    gitdir: &Path,
+    refname: &str,
+    old: Option<ObjectId>,
+    new: ObjectId,
+    msg: &str,
+    committer: &Signature,
+) {
+    append_reflog(gitdir, refname, old, new, msg, committer);
+}
+
 fn append_reflog(
     gitdir: &Path,
     refname: &str,

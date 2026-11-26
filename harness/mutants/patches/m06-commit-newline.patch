@@ -1,8 +1,8 @@
 diff --git a/src/commands/history.rs b/src/commands/history.rs
-index 5b41531..5685125 100644
+index 5fc63f2..c69b35a 100644
 --- a/src/commands/history.rs
 +++ b/src/commands/history.rs
-@@ -43,7 +43,7 @@ pub fn commit(args: &[String]) -> Result<i32> {
+@@ -47,7 +47,7 @@ pub fn commit(args: &[String]) -> Result<i32> {
          Some(m) => {
              let mut m = m.clone();
              if !m.ends_with('\n') {

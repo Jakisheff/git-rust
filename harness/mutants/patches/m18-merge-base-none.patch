@@ -1,8 +1,8 @@
 diff --git a/src/walk.rs b/src/walk.rs
-index f86353d..055d2c3 100644
+index 3a5cb5a..8a13a7f 100644
 --- a/src/walk.rs
 +++ b/src/walk.rs
-@@ -279,6 +279,8 @@ pub fn is_ancestor(odb: &Odb, ancestor: &ObjectId, from: &ObjectId) -> Result<bo
+@@ -281,6 +281,8 @@ pub fn is_ancestor(odb: &Odb, ancestor: &ObjectId, from: &ObjectId) -> Result<bo
  
  /// Best common ancestor of two commits (first hit walking b's history).
  pub fn merge_base(odb: &Odb, a: &ObjectId, b: &ObjectId) -> Result<Option<ObjectId>> {

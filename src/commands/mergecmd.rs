@@ -370,7 +370,7 @@ pub fn rebase(args: &[String]) -> Result<i32> {
     refs::set_head_detached(
         &repo.gitdir,
         upstream,
-        &format!("rebase: started {} onto {}", head_name, upstream_rev),
+        &format!("rebase (start): checkout {}", upstream_rev),
         &committer,
     )?;
 
@@ -399,6 +399,15 @@ fn replay_remaining(repo: &Repo) -> Result<i32> {
                     &format!("rebase finished: {} onto {}", head_name, final_commit),
                     &committer,
                 )?;
+                // HEAD reflog entry, like git's rebase finish
+                refs::log_entry(
+                    &repo.gitdir,
+                    "HEAD",
+                    Some(final_commit),
+                    final_commit,
+                    &format!("rebase (finish): returning to {}", head_name),
+                    &committer,
+                );
                 refs::set_head_branch(&repo.gitdir, &head_name)?;
             }
             println!("Successfully rebased and updated {}.", head_name);
