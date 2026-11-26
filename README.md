@@ -59,6 +59,47 @@ The script walks all eleven sections of the original documentation with
 
 To keep the sandbox, run with `REPLAY_ROOT=<dir>`.
 
+## The parity harness (agent-native verification)
+
+`harness/` is a differential testing loop modeled on Anthropic's API-to-Rust
+migration write-up, rebuilt for agents: no human steps inside the loop, all
+gates are machine-checked, people only decide "bug or deliberate difference"
+and approve memory rules.
+
+```
+cargo build --workspace
+harness generate --count 1000            # seeded scenario corpus (JSONL)
+harness run --gate                        # 1000 scenarios vs real git
+harness mutants                           # 21 planted bugs, kill-rate 100%
+harness matrix                            # parity matrix, all commands green
+harness minimize --scenario s00042        # ddmin reduction of a divergence
+```
+
+How it works:
+
+- **Deterministic sandboxes.** Every scenario runs twice for both binaries
+  with fixed dates (stepping 60 s per command), fixed identity, `LC_ALL=C`,
+  and a fixed umask. The same scenario must produce byte-identical object
+  hashes on replay; this invariant is checked for all 1000 scenarios.
+- **Traffic instead of production.** A grammar generates 8 classes of
+  scenarios (linear, branches, rebase, unborn, detached, gc+reflog, remote,
+  packed-from-git) with seeds; the corpus is a persistent dataset.
+- **Layered oracle, all through real git plumbing:** refs
+  (`for-each-ref`), worktree state (`status --porcelain`), history
+  (`log --oneline --all`), integrity (`fsck --strict`), reachable objects
+  (`rev-list --objects --all`), index (`ls-files -s`), reflog
+  (`log -g --format=%H`), plus exit codes and whitelisted text output.
+- **Fingerprints.** Each divergence is recorded without raw text (command,
+  layer, first divergent line); one bug clusters into one fingerprint.
+- **Mutation-checked verifier.** 21 source patches deliberately break mgit
+  (tree sort order, index padding, delta varints, reflog mirroring, gc
+  pruning...). The oracle must kill every single one; each survivor
+  exposed a hole in the corpus or the probe, never an mgit bug.
+
+Current state: the 1000-scenario corpus runs with zero divergences and
+zero determinism failures; mutation kill-rate 21/21. Memory rules distilled
+from every fixed divergence live in `AGENTS.md`.
+
 ## Verification approach
 
 Interop is the acceptance test. Anything mgit writes, git must accept;
