@@ -54,5 +54,5 @@ refs, reflog, pack-файлы в режиме чтения) и способна 
 ## Коммиты
 
 - ca04dfc: S1-S3, ядро и команды, 26 юнит-тестов.
-- финальный: S4-S6 (merge/rebase/remotes/gc), replay, интеграционные
-  тесты, README.
+- ff8aee5 и далее: S4-S6 (merge/rebase/remotes/gc), replay,
+  интеграционные тесты, README.
