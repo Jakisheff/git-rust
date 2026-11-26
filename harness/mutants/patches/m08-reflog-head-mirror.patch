@@ -1,5 +1,5 @@
 diff --git a/src/refs.rs b/src/refs.rs
-index 51f10c3..7518e0a 100644
+index 19ab453..47ce6b9 100644
 --- a/src/refs.rs
 +++ b/src/refs.rs
 @@ -96,7 +96,7 @@ pub fn update_ref(

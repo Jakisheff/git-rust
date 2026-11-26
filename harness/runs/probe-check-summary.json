@@ -1,0 +1,85 @@
+{
+  "label": "probe-check",
+  "total": 30,
+  "scenarios_failed": 0,
+  "divergences": 0,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {},
+  "coverage": {
+    "add|linear": {
+      "runs": 161,
+      "fails": 0
+    },
+    "branch|linear": {
+      "runs": 2,
+      "fails": 0
+    },
+    "cat-file|linear": {
+      "runs": 28,
+      "fails": 0
+    },
+    "checkout|linear": {
+      "runs": 4,
+      "fails": 0
+    },
+    "commit|linear": {
+      "runs": 170,
+      "fails": 0
+    },
+    "gc|linear": {
+      "runs": 7,
+      "fails": 0
+    },
+    "init|linear": {
+      "runs": 30,
+      "fails": 0
+    },
+    "log|linear": {
+      "runs": 56,
+      "fails": 0
+    },
+    "ls-files|linear": {
+      "runs": 8,
+      "fails": 0
+    },
+    "ls-tree|linear": {
+      "runs": 25,
+      "fails": 0
+    },
+    "merge|linear": {
+      "runs": 2,
+      "fails": 0
+    },
+    "mv|linear": {
+      "runs": 6,
+      "fails": 0
+    },
+    "reflog-expire|linear": {
+      "runs": 7,
+      "fails": 0
+    },
+    "reset|linear": {
+      "runs": 8,
+      "fails": 0
+    },
+    "revert|linear": {
+      "runs": 4,
+      "fails": 0
+    },
+    "rm|linear": {
+      "runs": 3,
+      "fails": 0
+    },
+    "status|linear": {
+      "runs": 9,
+      "fails": 0
+    },
+    "tag|linear": {
+      "runs": 48,
+      "fails": 0
+    }
+  }
+}

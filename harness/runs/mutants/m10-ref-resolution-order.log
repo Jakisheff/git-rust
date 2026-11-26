@@ -1,0 +1,7 @@
+running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
+done in 168.5s
+
+== run 'mut-m10' ==
+scenarios: 80, failed: 0, divergences: 0, determinism failures: 0
+mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
+clusters: none (clean run)

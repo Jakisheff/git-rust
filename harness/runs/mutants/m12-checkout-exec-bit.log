@@ -1,0 +1,21 @@
+running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
+done in 131.0s
+
+== run 'mut-m12' ==
+scenarios: 80, failed: 5, divergences: 21, determinism failures: 0
+mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
+clusters (7):
+     4x  reset|status:repo|M  run.sh | <eof>  [s00048]
+        line 1: M  run.sh | <eof>
+     4x  end|objects:repo|H | H   [s00048]
+        line 10: H | H 
+     1x  end|objects:repo|H  | H lib/deep/n.txt  [s00136]
+        line 11: H  | H lib/deep/n.txt
+     5x  end|index:repo|100644 H 0	run.sh | 100755 H 0	run.sh  [s00048]
+        line 4: 100644 H 0	run.sh | 100755 H 0	run.sh
+     2x  checkout|status:repo|M  run.sh | <eof>  [s00112]
+        line 1: M  run.sh | <eof>
+     1x  add|status:repo|M  run.sh | A  t.txt  [s00112]
+        line 1: M  run.sh | A  t.txt
+     4x  add|status:repo|M  run.sh | <eof>  [s00048]
+        line 2: M  run.sh | <eof>

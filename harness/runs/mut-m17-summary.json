@@ -1,0 +1,148 @@
+{
+  "label": "mut-m17",
+  "total": 80,
+  "scenarios_failed": 80,
+  "divergences": 1440,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "add|log:repo|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "exit 128 vs 0"
+    },
+    "add|refs:repo|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "exit 128 vs 0"
+    },
+    "add|status:repo|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "exit 128 vs 0"
+    },
+    "commit|exit|1|0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "mgit 1 (mgit: object not found: 4f1c256daee562f4976cf51007468abd0cf7e5d3) vs git 0 ()"
+    },
+    "commit|log:repo|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "exit 128 vs 0"
+    },
+    "commit|refs:repo|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "exit 128 vs 0"
+    },
+    "commit|status:repo|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "exit 128 vs 0"
+    },
+    "end|fsck:repo|exit 2 vs 0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "exit 2 vs 0"
+    },
+    "end|log:repo|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "exit 128 vs 0"
+    },
+    "end|objects:repo|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "exit 128 vs 0"
+    },
+    "end|reflog:repo|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "exit 128 vs 0"
+    },
+    "end|refs:repo|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "exit 128 vs 0"
+    },
+    "end|status:repo|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "exit 128 vs 0"
+    },
+    "gc|log:repo|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "exit 128 vs 0"
+    },
+    "gc|refs:repo|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "exit 128 vs 0"
+    },
+    "gc|status:repo|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "exit 128 vs 0"
+    },
+    "log|text|line 1: <eof> | H post-gc": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "line 1: <eof> | H post-gc"
+    },
+    "status|exit|1|0": {
+      "count": 80,
+      "example": "s00005",
+      "detail": "mgit 1 (mgit: object not found: 4f1c256daee562f4976cf51007468abd0cf7e5d3) vs git 0 ()"
+    }
+  },
+  "coverage": {
+    "add|gcreflog": {
+      "runs": 400,
+      "fails": 240
+    },
+    "commit|gcreflog": {
+      "runs": 400,
+      "fails": 320
+    },
+    "end|gcreflog": {
+      "runs": 0,
+      "fails": 480
+    },
+    "gc|gcreflog": {
+      "runs": 80,
+      "fails": 240
+    },
+    "init|gcreflog": {
+      "runs": 80,
+      "fails": 0
+    },
+    "log|gcreflog": {
+      "runs": 80,
+      "fails": 80
+    },
+    "reflog-expire|gcreflog": {
+      "runs": 80,
+      "fails": 0
+    },
+    "reset|gcreflog": {
+      "runs": 80,
+      "fails": 0
+    },
+    "revert|gcreflog": {
+      "runs": 80,
+      "fails": 0
+    },
+    "status|gcreflog": {
+      "runs": 80,
+      "fails": 80
+    },
+    "tag|gcreflog": {
+      "runs": 240,
+      "fails": 0
+    }
+  }
+}

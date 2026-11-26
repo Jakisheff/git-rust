@@ -1,0 +1,69 @@
+running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
+done in 145.0s
+
+== run 'mut-m05' ==
+scenarios: 80, failed: 80, divergences: 2240, determinism failures: 0
+mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
+clusters (31):
+    80x  status|exit|1|0  [s00007]
+        mgit 1 (mgit: object not found: efc631ebd9eb1ce8d787fd953ba50e4db46f764a) vs git 0 ()
+    80x  ls-tree|text|line 1: <eof> | 100644 blob H	f.txt  [s00007]
+        line 1: <eof> | 100644 blob H	f.txt
+    80x  ls-tree|exit|1|0  [s00007]
+        mgit 1 (mgit: object not found: efc631ebd9eb1ce8d787fd953ba50e4db46f764a) vs git 0 ()
+    80x  ls-files|text|line 1: <eof> | f.txt  [s00007]
+        line 1: <eof> | f.txt
+    80x  log|text|line 1: <eof> | H loose  [s00007]
+        line 1: <eof> | H loose
+    18x  log|text|line 1: <eof> | H b9  [s00031]
+        line 1: <eof> | H b9
+    14x  log|text|line 1: <eof> | H b8  [s00039]
+        line 1: <eof> | H b8
+    13x  log|text|line 1: <eof> | H b7  [s00007]
+        line 1: <eof> | H b7
+    16x  log|text|line 1: <eof> | H b6  [s00015]
+        line 1: <eof> | H b6
+    19x  log|text|line 1: <eof> | H b5  [s00023]
+        line 1: <eof> | H b5
+   160x  log|exit|1|0  [s00007]
+        mgit 1 (mgit: object not found: e92724245394f7cf71d1d6fd9f8563bbe3edd9ee) vs git 0 ()
+    80x  end|status:clone|exit 128 vs 0  [s00007]
+        exit 128 vs 0
+    80x  end|refs:clone|H commit refs/heads/main | H commit refs/heads/greet  [s00007]
+        line 1: H commit refs/heads/main | H commit refs/heads/greet
+    80x  end|reflog:clone|<eof> | H  [s00007]
+        line 1: <eof> | H
+    80x  end|objects:clone|exit 128 vs 0  [s00007]
+        exit 128 vs 0
+    80x  end|log:clone|exit 128 vs 0  [s00007]
+        exit 128 vs 0
+    80x  end|index:clone|<eof> | 100644 H 0	f.txt  [s00007]
+        line 1: <eof> | 100644 H 0	f.txt
+    80x  end|fsck:clone|exit 2 vs 0  [s00007]
+        exit 2 vs 0
+    80x  clone|status:clone|exit 128 vs 0  [s00007]
+        exit 128 vs 0
+    80x  clone|log:clone|exit 128 vs 0  [s00007]
+        exit 128 vs 0
+    80x  clone|exit|1|0  [s00007]
+        mgit 1 (mgit: io error: corrupt deflate stream) vs git 0 (Cloning into 'clone'...)
+   160x  checkout|status:clone|exit 128 vs 0  [s00007]
+        exit 128 vs 0
+   160x  checkout|refs:clone|H commit refs/heads/main | H commit refs/heads/greet  [s00007]
+        line 1: H commit refs/heads/main | H commit refs/heads/greet
+   160x  checkout|log:clone|exit 128 vs 0  [s00007]
+        exit 128 vs 0
+   160x  checkout|exit|1|0  [s00007]
+        mgit 1 (mgit: object not found: 19ba9ea0a66405ced230985699cc61bab72b2ed1) vs git 0 (Switched to a new branch 'greet')
+    18x  cat-file|text|line 1: <eof> | line 9 of file  [s00031]
+        line 1: <eof> | line 9 of file
+    14x  cat-file|text|line 1: <eof> | line 8 of file  [s00039]
+        line 1: <eof> | line 8 of file
+    13x  cat-file|text|line 1: <eof> | line 7 of file  [s00007]
+        line 1: <eof> | line 7 of file
+    16x  cat-file|text|line 1: <eof> | line 6 of file  [s00015]
+        line 1: <eof> | line 6 of file
+    19x  cat-file|text|line 1: <eof> | line 5 of file  [s00023]
+        line 1: <eof> | line 5 of file
+    80x  cat-file|exit|1|0  [s00007]
+        mgit 1 (mgit: object not found: efc631ebd9eb1ce8d787fd953ba50e4db46f764a) vs git 0 ()

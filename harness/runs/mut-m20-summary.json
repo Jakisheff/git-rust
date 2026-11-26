@@ -1,0 +1,155 @@
+{
+  "label": "mut-m20",
+  "total": 80,
+  "scenarios_failed": 13,
+  "divergences": 31,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "add|status:repo|?? b.txt | <eof>": {
+      "count": 3,
+      "example": "s00136",
+      "detail": "line 2: ?? b.txt | <eof>"
+    },
+    "add|status:repo|?? lib/deep/ | <eof>": {
+      "count": 2,
+      "example": "s00088",
+      "detail": "line 2: ?? lib/deep/ | <eof>"
+    },
+    "add|status:repo|?? run.sh | <eof>": {
+      "count": 1,
+      "example": "s00016",
+      "detail": "line 2: ?? run.sh | <eof>"
+    },
+    "checkout|status:repo|?? t.txt | <eof>": {
+      "count": 7,
+      "example": "s00024",
+      "detail": "line 1: ?? t.txt | <eof>"
+    },
+    "commit|status:repo|?? b.txt | <eof>": {
+      "count": 3,
+      "example": "s00136",
+      "detail": "line 1: ?? b.txt | <eof>"
+    },
+    "commit|status:repo|?? lib/deep/ | <eof>": {
+      "count": 2,
+      "example": "s00088",
+      "detail": "line 1: ?? lib/deep/ | <eof>"
+    },
+    "commit|status:repo|?? run.sh | <eof>": {
+      "count": 1,
+      "example": "s00016",
+      "detail": "line 1: ?? run.sh | <eof>"
+    },
+    "end|status:repo|?? b.txt | <eof>": {
+      "count": 3,
+      "example": "s00136",
+      "detail": "line 1: ?? b.txt | <eof>"
+    },
+    "end|status:repo|?? lib/deep/ | <eof>": {
+      "count": 2,
+      "example": "s00088",
+      "detail": "line 1: ?? lib/deep/ | <eof>"
+    },
+    "end|status:repo|?? run.sh | <eof>": {
+      "count": 1,
+      "example": "s00016",
+      "detail": "line 1: ?? run.sh | <eof>"
+    },
+    "reset|status:repo|?? b.txt | <eof>": {
+      "count": 3,
+      "example": "s00136",
+      "detail": "line 1: ?? b.txt | <eof>"
+    },
+    "reset|status:repo|?? lib/deep/ | <eof>": {
+      "count": 2,
+      "example": "s00088",
+      "detail": "line 1: ?? lib/deep/ | <eof>"
+    },
+    "reset|status:repo|?? run.sh | <eof>": {
+      "count": 1,
+      "example": "s00016",
+      "detail": "line 1: ?? run.sh | <eof>"
+    }
+  },
+  "coverage": {
+    "add|linear": {
+      "runs": 416,
+      "fails": 6
+    },
+    "branch|linear": {
+      "runs": 7,
+      "fails": 0
+    },
+    "cat-file|linear": {
+      "runs": 30,
+      "fails": 0
+    },
+    "checkout|linear": {
+      "runs": 14,
+      "fails": 7
+    },
+    "commit|linear": {
+      "runs": 446,
+      "fails": 6
+    },
+    "end|linear": {
+      "runs": 0,
+      "fails": 6
+    },
+    "gc|linear": {
+      "runs": 13,
+      "fails": 0
+    },
+    "init|linear": {
+      "runs": 80,
+      "fails": 0
+    },
+    "log|linear": {
+      "runs": 165,
+      "fails": 0
+    },
+    "ls-files|linear": {
+      "runs": 34,
+      "fails": 0
+    },
+    "ls-tree|linear": {
+      "runs": 72,
+      "fails": 0
+    },
+    "merge|linear": {
+      "runs": 7,
+      "fails": 0
+    },
+    "mv|linear": {
+      "runs": 20,
+      "fails": 0
+    },
+    "reflog-expire|linear": {
+      "runs": 13,
+      "fails": 0
+    },
+    "reset|linear": {
+      "runs": 12,
+      "fails": 6
+    },
+    "revert|linear": {
+      "runs": 18,
+      "fails": 0
+    },
+    "rm|linear": {
+      "runs": 10,
+      "fails": 0
+    },
+    "status|linear": {
+      "runs": 30,
+      "fails": 0
+    },
+    "tag|linear": {
+      "runs": 123,
+      "fails": 0
+    }
+  }
+}

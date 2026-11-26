@@ -1,0 +1,49 @@
+running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
+done in 150.8s
+
+== run 'mut-m18' ==
+scenarios: 80, failed: 80, divergences: 376, determinism failures: 0
+mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
+clusters (21):
+     8x  status|text|line 1: UU a.txt | <eof>  [s00153]
+        line 1: UU a.txt | <eof>
+    56x  merge|status:repo|AA a.txt | UU a.txt  [s00001]
+        line 1: AA a.txt | UU a.txt
+    24x  merge|status:repo|AA a.txt | <eof>  [s00009]
+        line 1: AA a.txt | <eof>
+    24x  merge|log:repo|H readme | H Merge branch 'greet'  [s00009]
+        line 1: H readme | H Merge branch 'greet'
+    24x  merge|exit|1|0  [s00009]
+        mgit 1 () vs git 0 ()
+    24x  ls-tree|text|line 4: <eof> | 100644 blob H	lib/greeter.txt  [s00009]
+        line 4: <eof> | 100644 blob H	lib/greeter.txt
+    24x  log|text|line 1: H readme | H Merge branch 'greet'  [s00009]
+        line 1: H readme | H Merge branch 'greet'
+     8x  end|status:repo|AA a.txt | <eof>  [s00153]
+        line 1: AA a.txt | <eof>
+    24x  end|reflog:repo|<eof> | H  [s00009]
+        line 10: <eof> | H
+     5x  end|objects:repo|H | H   [s00233]
+        line 2: H | H 
+     1x  end|objects:repo|H lib | H   [s00633]
+        line 1: H lib | H 
+     1x  end|objects:repo|H lib | H  [s00593]
+        line 9: H lib | H
+     2x  end|objects:repo|H b.txt | H  [s00153]
+        line 1: H b.txt | H
+     4x  end|objects:repo|H a.txt | H   [s00297]
+        line 7: H a.txt | H 
+     1x  end|objects:repo|H README.md | H  [s00489]
+        line 3: H README.md | H
+    10x  end|objects:repo|H  | H  [s00009]
+        line 4: H  | H
+    24x  end|log:repo|H readme | H Merge branch 'greet'  [s00009]
+        line 1: H readme | H Merge branch 'greet'
+    16x  end|index:repo|<eof> | 100644 H 0	lib/greeter.txt  [s00009]
+        line 4: <eof> | 100644 H 0	lib/greeter.txt
+     8x  end|index:repo|100644 H 2	a.txt | 100644 H 0	a.txt  [s00153]
+        line 2: 100644 H 2	a.txt | 100644 H 0	a.txt
+    32x  checkout|log:repo|H readme | H Merge branch 'greet'  [s00009]
+        line 1: H readme | H Merge branch 'greet'
+    56x  checkout-ours|status:repo|AA a.txt | UU a.txt  [s00001]
+        line 1: AA a.txt | UU a.txt

@@ -1,0 +1,9 @@
+running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
+done in 129.7s
+
+== run 'mut-m08' ==
+scenarios: 80, failed: 7, divergences: 7, determinism failures: 0
+mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
+clusters (1):
+     7x  end|reflog:repo|<eof> | H  [s00024]
+        line 3: <eof> | H

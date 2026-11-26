@@ -1,0 +1,22 @@
+{"scenario":"s00024","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H Merge branch 'thd' | H tail","cluster":"merge|log:repo|H Merge branch 'thd' | H tail"}
+{"scenario":"s00024","step":19,"template":"log","layer":"text","detail":"line 1: H Merge branch 'thd' | H tail","cluster":"log|text|line 1: H Merge branch 'thd' | H tail"}
+{"scenario":"s00024","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H Merge branch 'thd' | H tail","cluster":"end|log:repo|H Merge branch 'thd' | H tail"}
+{"scenario":"s00024","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 5: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00112","step":26,"template":"merge","layer":"log:repo","detail":"line 1: H Merge branch 'cmccn' | H tail","cluster":"merge|log:repo|H Merge branch 'cmccn' | H tail"}
+{"scenario":"s00112","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H Merge branch 'cmccn' | H tail","cluster":"end|log:repo|H Merge branch 'cmccn' | H tail"}
+{"scenario":"s00112","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 5: H | H lib","cluster":"end|objects:repo|H | H lib"}
+{"scenario":"s00280","step":37,"template":"merge","layer":"log:repo","detail":"line 1: H Merge branch 'hfv' | H tail","cluster":"merge|log:repo|H Merge branch 'hfv' | H tail"}
+{"scenario":"s00280","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H Merge branch 'hfv' | H tail","cluster":"end|log:repo|H Merge branch 'hfv' | H tail"}
+{"scenario":"s00280","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 8: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00312","step":19,"template":"merge","layer":"log:repo","detail":"line 1: H Merge branch 'xsg' | H tail","cluster":"merge|log:repo|H Merge branch 'xsg' | H tail"}
+{"scenario":"s00312","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H Merge branch 'xsg' | H tail","cluster":"end|log:repo|H Merge branch 'xsg' | H tail"}
+{"scenario":"s00312","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 15: H | <eof>","cluster":"end|objects:repo|H | <eof>"}
+{"scenario":"s00336","step":30,"template":"merge","layer":"log:repo","detail":"line 1: H Merge branch 'spg' | H tail","cluster":"merge|log:repo|H Merge branch 'spg' | H tail"}
+{"scenario":"s00336","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H Merge branch 'spg' | H tail","cluster":"end|log:repo|H Merge branch 'spg' | H tail"}
+{"scenario":"s00336","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 2: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00472","step":20,"template":"merge","layer":"log:repo","detail":"line 1: H Merge branch 'kdjq' | H tail","cluster":"merge|log:repo|H Merge branch 'kdjq' | H tail"}
+{"scenario":"s00472","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H Merge branch 'kdjq' | H tail","cluster":"end|log:repo|H Merge branch 'kdjq' | H tail"}
+{"scenario":"s00472","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 7: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00576","step":29,"template":"merge","layer":"log:repo","detail":"line 1: H Merge branch 'tmv' | H tail","cluster":"merge|log:repo|H Merge branch 'tmv' | H tail"}
+{"scenario":"s00576","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H Merge branch 'tmv' | H tail","cluster":"end|log:repo|H Merge branch 'tmv' | H tail"}
+{"scenario":"s00576","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 5: H | H a.txt","cluster":"end|objects:repo|H | H a.txt"}

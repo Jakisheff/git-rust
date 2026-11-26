@@ -1,0 +1,24 @@
+SURVIVED m01-tree-sort: oracle did not catch it
+KILLED   m02-index-padding: 1352 divergences
+KILLED   m03-index-checksum: 2015 divergences
+KILLED   m04-delta-varint: 2240 divergences
+KILLED   m05-ofs-delta-base: 2240 divergences
+KILLED   m06-commit-newline: 261 divergences
+KILLED   m07-signature-tz: 78 divergences
+KILLED   m08-reflog-head-mirror: 7 divergences
+SURVIVED m09-tag-extra-newline: oracle did not catch it
+SURVIVED m10-ref-resolution-order: oracle did not catch it
+KILLED   m11-untracked-gitdir: 30 divergences
+KILLED   m12-checkout-exec-bit: 21 divergences
+SURVIVED m13-lstree-mode-format: oracle did not catch it
+SURVIVED m14-catfile-tree-sep: oracle did not catch it
+KILLED   m15-since-off-by-hour: 69 divergences
+KILLED   m16-walk-order-reversed: 18 divergences
+KILLED   m17-gc-prunes-reachable: 1440 divergences
+KILLED   m18-merge-base-none: 376 divergences
+KILLED   m19-is-ancestor-false: 22 divergences
+KILLED   m20-checkout-keeps-deleted: 31 divergences
+KILLED   m21-tree-exec-mode: 198 divergences
+
+kill-rate: 16/21
+survivors: m01-tree-sort m09-tag-extra-newline m10-ref-resolution-order m13-lstree-mode-format m14-catfile-tree-sep

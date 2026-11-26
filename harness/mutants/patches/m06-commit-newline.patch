@@ -1,5 +1,5 @@
 diff --git a/src/commands/history.rs b/src/commands/history.rs
-index 5fc63f2..c69b35a 100644
+index cfd1a0f..c1bd88b 100644
 --- a/src/commands/history.rs
 +++ b/src/commands/history.rs
 @@ -47,7 +47,7 @@ pub fn commit(args: &[String]) -> Result<i32> {

@@ -1,0 +1,43 @@
+running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
+done in 136.2s
+
+== run 'mut-m17' ==
+scenarios: 80, failed: 80, divergences: 1440, determinism failures: 0
+mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
+clusters (18):
+    80x  status|exit|1|0  [s00005]
+        mgit 1 (mgit: object not found: 4f1c256daee562f4976cf51007468abd0cf7e5d3) vs git 0 ()
+    80x  log|text|line 1: <eof> | H post-gc  [s00005]
+        line 1: <eof> | H post-gc
+    80x  gc|status:repo|exit 128 vs 0  [s00005]
+        exit 128 vs 0
+    80x  gc|refs:repo|exit 128 vs 0  [s00005]
+        exit 128 vs 0
+    80x  gc|log:repo|exit 128 vs 0  [s00005]
+        exit 128 vs 0
+    80x  end|status:repo|exit 128 vs 0  [s00005]
+        exit 128 vs 0
+    80x  end|refs:repo|exit 128 vs 0  [s00005]
+        exit 128 vs 0
+    80x  end|reflog:repo|exit 128 vs 0  [s00005]
+        exit 128 vs 0
+    80x  end|objects:repo|exit 128 vs 0  [s00005]
+        exit 128 vs 0
+    80x  end|log:repo|exit 128 vs 0  [s00005]
+        exit 128 vs 0
+    80x  end|fsck:repo|exit 2 vs 0  [s00005]
+        exit 2 vs 0
+    80x  commit|status:repo|exit 128 vs 0  [s00005]
+        exit 128 vs 0
+    80x  commit|refs:repo|exit 128 vs 0  [s00005]
+        exit 128 vs 0
+    80x  commit|log:repo|exit 128 vs 0  [s00005]
+        exit 128 vs 0
+    80x  commit|exit|1|0  [s00005]
+        mgit 1 (mgit: object not found: 4f1c256daee562f4976cf51007468abd0cf7e5d3) vs git 0 ()
+    80x  add|status:repo|exit 128 vs 0  [s00005]
+        exit 128 vs 0
+    80x  add|refs:repo|exit 128 vs 0  [s00005]
+        exit 128 vs 0
+    80x  add|log:repo|exit 128 vs 0  [s00005]
+        exit 128 vs 0

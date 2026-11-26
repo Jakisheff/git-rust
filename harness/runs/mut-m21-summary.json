@@ -1,0 +1,230 @@
+{
+  "label": "mut-m21",
+  "total": 80,
+  "scenarios_failed": 21,
+  "divergences": 198,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "add|status:repo|M  run.sh | <eof>": {
+      "count": 34,
+      "example": "s00112",
+      "detail": "line 2: M  run.sh | <eof>"
+    },
+    "add|status:repo|M  run.sh | A  z.txt": {
+      "count": 3,
+      "example": "s00248",
+      "detail": "line 1: M  run.sh | A  z.txt"
+    },
+    "branch|status:repo|M  run.sh | <eof>": {
+      "count": 1,
+      "example": "s00112",
+      "detail": "line 1: M  run.sh | <eof>"
+    },
+    "commit|status:repo|M  run.sh | <eof>": {
+      "count": 75,
+      "example": "s00048",
+      "detail": "line 1: M  run.sh | <eof>"
+    },
+    "end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh": {
+      "count": 5,
+      "example": "s00048",
+      "detail": "line 4: 100644 H 0\trun.sh | 100755 H 0\trun.sh"
+    },
+    "end|objects:repo|H  | H": {
+      "count": 2,
+      "example": "s00136",
+      "detail": "line 1: H  | H"
+    },
+    "end|objects:repo|H  | H lib": {
+      "count": 1,
+      "example": "s00080",
+      "detail": "line 3: H  | H lib"
+    },
+    "end|objects:repo|H  | H lib/f.txt": {
+      "count": 1,
+      "example": "s00384",
+      "detail": "line 1: H  | H lib/f.txt"
+    },
+    "end|objects:repo|H lib/f.txt | H": {
+      "count": 2,
+      "example": "s00248",
+      "detail": "line 3: H lib/f.txt | H"
+    },
+    "end|objects:repo|H lib/f.txt | H ": {
+      "count": 1,
+      "example": "s00520",
+      "detail": "line 1: H lib/f.txt | H "
+    },
+    "end|objects:repo|H run.sh | H ": {
+      "count": 1,
+      "example": "s00512",
+      "detail": "line 1: H run.sh | H "
+    },
+    "end|objects:repo|H | H ": {
+      "count": 6,
+      "example": "s00048",
+      "detail": "line 4: H | H "
+    },
+    "end|objects:repo|H | H a.txt": {
+      "count": 2,
+      "example": "s00320",
+      "detail": "line 3: H | H a.txt"
+    },
+    "end|objects:repo|H | H b.txt": {
+      "count": 2,
+      "example": "s00072",
+      "detail": "line 2: H | H b.txt"
+    },
+    "end|objects:repo|H | H lib": {
+      "count": 1,
+      "example": "s00480",
+      "detail": "line 3: H | H lib"
+    },
+    "end|objects:repo|H | H lib/deep": {
+      "count": 1,
+      "example": "s00160",
+      "detail": "line 2: H | H lib/deep"
+    },
+    "end|objects:repo|H | H run.sh": {
+      "count": 1,
+      "example": "s00168",
+      "detail": "line 1: H | H run.sh"
+    },
+    "end|status:repo|M  run.sh | <eof>": {
+      "count": 16,
+      "example": "s00072",
+      "detail": "line 1: M  run.sh | <eof>"
+    },
+    "gc|status:repo|M  run.sh | <eof>": {
+      "count": 3,
+      "example": "s00248",
+      "detail": "line 1: M  run.sh | <eof>"
+    },
+    "ls-tree|text|line 1: 100644 blob H\trun.sh | 100755 blob H\trun.sh": {
+      "count": 2,
+      "example": "s00160",
+      "detail": "line 1: 100644 blob H\trun.sh | 100755 blob H\trun.sh"
+    },
+    "ls-tree|text|line 2: 100644 blob H\trun.sh | 100755 blob H\trun.sh": {
+      "count": 5,
+      "example": "s00048",
+      "detail": "line 2: 100644 blob H\trun.sh | 100755 blob H\trun.sh"
+    },
+    "ls-tree|text|line 3: 100644 blob H\trun.sh | 100755 blob H\trun.sh": {
+      "count": 5,
+      "example": "s00136",
+      "detail": "line 3: 100644 blob H\trun.sh | 100755 blob H\trun.sh"
+    },
+    "ls-tree|text|line 4: 100644 blob H\trun.sh | 100755 blob H\trun.sh": {
+      "count": 3,
+      "example": "s00248",
+      "detail": "line 4: 100644 blob H\trun.sh | 100755 blob H\trun.sh"
+    },
+    "mv|status:repo|M  run.sh | <eof>": {
+      "count": 4,
+      "example": "s00080",
+      "detail": "line 2: M  run.sh | <eof>"
+    },
+    "reflog-expire|status:repo|M  run.sh | <eof>": {
+      "count": 3,
+      "example": "s00248",
+      "detail": "line 1: M  run.sh | <eof>"
+    },
+    "revert|status:repo|M  run.sh | <eof>": {
+      "count": 4,
+      "example": "s00320",
+      "detail": "line 1: M  run.sh | <eof>"
+    },
+    "rm|status:repo|M  run.sh | <eof>": {
+      "count": 5,
+      "example": "s00072",
+      "detail": "line 2: M  run.sh | <eof>"
+    },
+    "status|text|line 1: M  run.sh | <eof>": {
+      "count": 9,
+      "example": "s00072",
+      "detail": "line 1: M  run.sh | <eof>"
+    }
+  },
+  "coverage": {
+    "add|linear": {
+      "runs": 416,
+      "fails": 37
+    },
+    "branch|linear": {
+      "runs": 7,
+      "fails": 1
+    },
+    "cat-file|linear": {
+      "runs": 30,
+      "fails": 0
+    },
+    "checkout|linear": {
+      "runs": 14,
+      "fails": 0
+    },
+    "commit|linear": {
+      "runs": 446,
+      "fails": 75
+    },
+    "end|linear": {
+      "runs": 0,
+      "fails": 42
+    },
+    "gc|linear": {
+      "runs": 13,
+      "fails": 3
+    },
+    "init|linear": {
+      "runs": 80,
+      "fails": 0
+    },
+    "log|linear": {
+      "runs": 165,
+      "fails": 0
+    },
+    "ls-files|linear": {
+      "runs": 34,
+      "fails": 0
+    },
+    "ls-tree|linear": {
+      "runs": 72,
+      "fails": 15
+    },
+    "merge|linear": {
+      "runs": 7,
+      "fails": 0
+    },
+    "mv|linear": {
+      "runs": 20,
+      "fails": 4
+    },
+    "reflog-expire|linear": {
+      "runs": 13,
+      "fails": 3
+    },
+    "reset|linear": {
+      "runs": 12,
+      "fails": 0
+    },
+    "revert|linear": {
+      "runs": 18,
+      "fails": 4
+    },
+    "rm|linear": {
+      "runs": 10,
+      "fails": 5
+    },
+    "status|linear": {
+      "runs": 30,
+      "fails": 9
+    },
+    "tag|linear": {
+      "runs": 123,
+      "fails": 0
+    }
+  }
+}

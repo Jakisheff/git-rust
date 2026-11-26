@@ -1,0 +1,171 @@
+{
+  "label": "mut-m18",
+  "total": 80,
+  "scenarios_failed": 80,
+  "divergences": 376,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "checkout-ours|status:repo|AA a.txt | UU a.txt": {
+      "count": 56,
+      "example": "s00001",
+      "detail": "line 1: AA a.txt | UU a.txt"
+    },
+    "checkout|log:repo|H readme | H Merge branch 'greet'": {
+      "count": 32,
+      "example": "s00009",
+      "detail": "line 1: H readme | H Merge branch 'greet'"
+    },
+    "end|index:repo|100644 H 2\ta.txt | 100644 H 0\ta.txt": {
+      "count": 8,
+      "example": "s00153",
+      "detail": "line 2: 100644 H 2\ta.txt | 100644 H 0\ta.txt"
+    },
+    "end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt": {
+      "count": 16,
+      "example": "s00009",
+      "detail": "line 4: <eof> | 100644 H 0\tlib/greeter.txt"
+    },
+    "end|log:repo|H readme | H Merge branch 'greet'": {
+      "count": 24,
+      "example": "s00009",
+      "detail": "line 1: H readme | H Merge branch 'greet'"
+    },
+    "end|objects:repo|H  | H": {
+      "count": 10,
+      "example": "s00009",
+      "detail": "line 4: H  | H"
+    },
+    "end|objects:repo|H README.md | H": {
+      "count": 1,
+      "example": "s00489",
+      "detail": "line 3: H README.md | H"
+    },
+    "end|objects:repo|H a.txt | H ": {
+      "count": 4,
+      "example": "s00297",
+      "detail": "line 7: H a.txt | H "
+    },
+    "end|objects:repo|H b.txt | H": {
+      "count": 2,
+      "example": "s00153",
+      "detail": "line 1: H b.txt | H"
+    },
+    "end|objects:repo|H lib | H": {
+      "count": 1,
+      "example": "s00593",
+      "detail": "line 9: H lib | H"
+    },
+    "end|objects:repo|H lib | H ": {
+      "count": 1,
+      "example": "s00633",
+      "detail": "line 1: H lib | H "
+    },
+    "end|objects:repo|H | H ": {
+      "count": 5,
+      "example": "s00233",
+      "detail": "line 2: H | H "
+    },
+    "end|reflog:repo|<eof> | H": {
+      "count": 24,
+      "example": "s00009",
+      "detail": "line 10: <eof> | H"
+    },
+    "end|status:repo|AA a.txt | <eof>": {
+      "count": 8,
+      "example": "s00153",
+      "detail": "line 1: AA a.txt | <eof>"
+    },
+    "log|text|line 1: H readme | H Merge branch 'greet'": {
+      "count": 24,
+      "example": "s00009",
+      "detail": "line 1: H readme | H Merge branch 'greet'"
+    },
+    "ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt": {
+      "count": 24,
+      "example": "s00009",
+      "detail": "line 4: <eof> | 100644 blob H\tlib/greeter.txt"
+    },
+    "merge|exit|1|0": {
+      "count": 24,
+      "example": "s00009",
+      "detail": "mgit 1 () vs git 0 ()"
+    },
+    "merge|log:repo|H readme | H Merge branch 'greet'": {
+      "count": 24,
+      "example": "s00009",
+      "detail": "line 1: H readme | H Merge branch 'greet'"
+    },
+    "merge|status:repo|AA a.txt | <eof>": {
+      "count": 24,
+      "example": "s00009",
+      "detail": "line 1: AA a.txt | <eof>"
+    },
+    "merge|status:repo|AA a.txt | UU a.txt": {
+      "count": 56,
+      "example": "s00001",
+      "detail": "line 1: AA a.txt | UU a.txt"
+    },
+    "status|text|line 1: UU a.txt | <eof>": {
+      "count": 8,
+      "example": "s00153",
+      "detail": "line 1: UU a.txt | <eof>"
+    }
+  },
+  "coverage": {
+    "add|branches": {
+      "runs": 512,
+      "fails": 0
+    },
+    "cat-file|branches": {
+      "runs": 43,
+      "fails": 0
+    },
+    "checkout-b|branches": {
+      "runs": 80,
+      "fails": 0
+    },
+    "checkout-ours|branches": {
+      "runs": 56,
+      "fails": 56
+    },
+    "checkout|branches": {
+      "runs": 166,
+      "fails": 32
+    },
+    "commit|branches": {
+      "runs": 512,
+      "fails": 0
+    },
+    "end|branches": {
+      "runs": 0,
+      "fails": 104
+    },
+    "init|branches": {
+      "runs": 80,
+      "fails": 0
+    },
+    "log|branches": {
+      "runs": 80,
+      "fails": 24
+    },
+    "ls-tree|branches": {
+      "runs": 80,
+      "fails": 24
+    },
+    "merge|branches": {
+      "runs": 80,
+      "fails": 128
+    },
+    "status|branches": {
+      "runs": 80,
+      "fails": 8
+    },
+    "tag|branches": {
+      "runs": 43,
+      "fails": 0
+    }
+  }
+}

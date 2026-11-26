@@ -1,0 +1,201 @@
+{
+  "label": "mut-m05",
+  "total": 80,
+  "scenarios_failed": 80,
+  "divergences": 2240,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "cat-file|exit|1|0": {
+      "count": 80,
+      "example": "s00007",
+      "detail": "mgit 1 (mgit: object not found: efc631ebd9eb1ce8d787fd953ba50e4db46f764a) vs git 0 ()"
+    },
+    "cat-file|text|line 1: <eof> | line 5 of file": {
+      "count": 19,
+      "example": "s00023",
+      "detail": "line 1: <eof> | line 5 of file"
+    },
+    "cat-file|text|line 1: <eof> | line 6 of file": {
+      "count": 16,
+      "example": "s00015",
+      "detail": "line 1: <eof> | line 6 of file"
+    },
+    "cat-file|text|line 1: <eof> | line 7 of file": {
+      "count": 13,
+      "example": "s00007",
+      "detail": "line 1: <eof> | line 7 of file"
+    },
+    "cat-file|text|line 1: <eof> | line 8 of file": {
+      "count": 14,
+      "example": "s00039",
+      "detail": "line 1: <eof> | line 8 of file"
+    },
+    "cat-file|text|line 1: <eof> | line 9 of file": {
+      "count": 18,
+      "example": "s00031",
+      "detail": "line 1: <eof> | line 9 of file"
+    },
+    "checkout|exit|1|0": {
+      "count": 160,
+      "example": "s00007",
+      "detail": "mgit 1 (mgit: object not found: 19ba9ea0a66405ced230985699cc61bab72b2ed1) vs git 0 (Switched to a new branch 'greet')"
+    },
+    "checkout|log:clone|exit 128 vs 0": {
+      "count": 160,
+      "example": "s00007",
+      "detail": "exit 128 vs 0"
+    },
+    "checkout|refs:clone|H commit refs/heads/main | H commit refs/heads/greet": {
+      "count": 160,
+      "example": "s00007",
+      "detail": "line 1: H commit refs/heads/main | H commit refs/heads/greet"
+    },
+    "checkout|status:clone|exit 128 vs 0": {
+      "count": 160,
+      "example": "s00007",
+      "detail": "exit 128 vs 0"
+    },
+    "clone|exit|1|0": {
+      "count": 80,
+      "example": "s00007",
+      "detail": "mgit 1 (mgit: io error: corrupt deflate stream) vs git 0 (Cloning into 'clone'...)"
+    },
+    "clone|log:clone|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00007",
+      "detail": "exit 128 vs 0"
+    },
+    "clone|status:clone|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00007",
+      "detail": "exit 128 vs 0"
+    },
+    "end|fsck:clone|exit 2 vs 0": {
+      "count": 80,
+      "example": "s00007",
+      "detail": "exit 2 vs 0"
+    },
+    "end|index:clone|<eof> | 100644 H 0\tf.txt": {
+      "count": 80,
+      "example": "s00007",
+      "detail": "line 1: <eof> | 100644 H 0\tf.txt"
+    },
+    "end|log:clone|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00007",
+      "detail": "exit 128 vs 0"
+    },
+    "end|objects:clone|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00007",
+      "detail": "exit 128 vs 0"
+    },
+    "end|reflog:clone|<eof> | H": {
+      "count": 80,
+      "example": "s00007",
+      "detail": "line 1: <eof> | H"
+    },
+    "end|refs:clone|H commit refs/heads/main | H commit refs/heads/greet": {
+      "count": 80,
+      "example": "s00007",
+      "detail": "line 1: H commit refs/heads/main | H commit refs/heads/greet"
+    },
+    "end|status:clone|exit 128 vs 0": {
+      "count": 80,
+      "example": "s00007",
+      "detail": "exit 128 vs 0"
+    },
+    "log|exit|1|0": {
+      "count": 160,
+      "example": "s00007",
+      "detail": "mgit 1 (mgit: object not found: e92724245394f7cf71d1d6fd9f8563bbe3edd9ee) vs git 0 ()"
+    },
+    "log|text|line 1: <eof> | H b5": {
+      "count": 19,
+      "example": "s00023",
+      "detail": "line 1: <eof> | H b5"
+    },
+    "log|text|line 1: <eof> | H b6": {
+      "count": 16,
+      "example": "s00015",
+      "detail": "line 1: <eof> | H b6"
+    },
+    "log|text|line 1: <eof> | H b7": {
+      "count": 13,
+      "example": "s00007",
+      "detail": "line 1: <eof> | H b7"
+    },
+    "log|text|line 1: <eof> | H b8": {
+      "count": 14,
+      "example": "s00039",
+      "detail": "line 1: <eof> | H b8"
+    },
+    "log|text|line 1: <eof> | H b9": {
+      "count": 18,
+      "example": "s00031",
+      "detail": "line 1: <eof> | H b9"
+    },
+    "log|text|line 1: <eof> | H loose": {
+      "count": 80,
+      "example": "s00007",
+      "detail": "line 1: <eof> | H loose"
+    },
+    "ls-files|text|line 1: <eof> | f.txt": {
+      "count": 80,
+      "example": "s00007",
+      "detail": "line 1: <eof> | f.txt"
+    },
+    "ls-tree|exit|1|0": {
+      "count": 80,
+      "example": "s00007",
+      "detail": "mgit 1 (mgit: object not found: efc631ebd9eb1ce8d787fd953ba50e4db46f764a) vs git 0 ()"
+    },
+    "ls-tree|text|line 1: <eof> | 100644 blob H\tf.txt": {
+      "count": 80,
+      "example": "s00007",
+      "detail": "line 1: <eof> | 100644 blob H\tf.txt"
+    },
+    "status|exit|1|0": {
+      "count": 80,
+      "example": "s00007",
+      "detail": "mgit 1 (mgit: object not found: efc631ebd9eb1ce8d787fd953ba50e4db46f764a) vs git 0 ()"
+    }
+  },
+  "coverage": {
+    "cat-file|packed": {
+      "runs": 80,
+      "fails": 160
+    },
+    "checkout|packed": {
+      "runs": 160,
+      "fails": 640
+    },
+    "clone|packed": {
+      "runs": 80,
+      "fails": 240
+    },
+    "end|packed": {
+      "runs": 0,
+      "fails": 560
+    },
+    "log|packed": {
+      "runs": 160,
+      "fails": 320
+    },
+    "ls-files|packed": {
+      "runs": 80,
+      "fails": 80
+    },
+    "ls-tree|packed": {
+      "runs": 80,
+      "fails": 160
+    },
+    "status|packed": {
+      "runs": 80,
+      "fails": 80
+    }
+  }
+}

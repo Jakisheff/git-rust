@@ -1,0 +1,47 @@
+running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
+done in 134.1s
+
+== run 'mut-m15' ==
+scenarios: 80, failed: 47, divergences: 69, determinism failures: 0
+mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
+clusters (20):
+     1x  log|text|line 7: H c0 | <eof>  [s00384]
+        line 7: H c0 | <eof>
+     1x  log|text|line 6: H c1 | <eof>  [s00512]
+        line 6: H c1 | <eof>
+     4x  log|text|line 5: H c0 | <eof>  [s00040]
+        line 5: H c0 | <eof>
+     1x  log|text|line 4: H c3 | <eof>  [s00320]
+        line 4: H c3 | <eof>
+     4x  log|text|line 4: H c1 | <eof>  [s00112]
+        line 4: H c1 | <eof>
+     3x  log|text|line 4: H c0 | <eof>  [s00216]
+        line 4: H c0 | <eof>
+     2x  log|text|line 3: H c3 | <eof>  [s00152]
+        line 3: H c3 | <eof>
+     3x  log|text|line 3: H c2 | <eof>  [s00152]
+        line 3: H c2 | <eof>
+     1x  log|text|line 3: H c1 | <eof>  [s00408]
+        line 3: H c1 | <eof>
+     5x  log|text|line 3: H c0 | <eof>  [s00184]
+        line 3: H c0 | <eof>
+     2x  log|text|line 2: H c5 | <eof>  [s00048]
+        line 2: H c5 | <eof>
+     2x  log|text|line 2: H c4 | <eof>  [s00040]
+        line 2: H c4 | <eof>
+     3x  log|text|line 2: H c3 | <eof>  [s00000]
+        line 2: H c3 | <eof>
+     8x  log|text|line 2: H c1 | <eof>  [s00016]
+        line 2: H c1 | <eof>
+     9x  log|text|line 2: H c0 | <eof>  [s00056]
+        line 2: H c0 | <eof>
+     3x  log|text|line 1: H c4 | <eof>  [s00160]
+        line 1: H c4 | <eof>
+     4x  log|text|line 1: H c3 | <eof>  [s00152]
+        line 1: H c3 | <eof>
+     3x  log|text|line 1: H c2 | <eof>  [s00144]
+        line 1: H c2 | <eof>
+     6x  log|text|line 1: H c1 | <eof>  [s00152]
+        line 1: H c1 | <eof>
+     4x  log|text|line 1: H c0 | <eof>  [s00032]
+        line 1: H c0 | <eof>

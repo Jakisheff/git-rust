@@ -1,0 +1,186 @@
+{
+  "label": "mut-m15",
+  "total": 80,
+  "scenarios_failed": 47,
+  "divergences": 69,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "log|text|line 1: H c0 | <eof>": {
+      "count": 4,
+      "example": "s00032",
+      "detail": "line 1: H c0 | <eof>"
+    },
+    "log|text|line 1: H c1 | <eof>": {
+      "count": 6,
+      "example": "s00152",
+      "detail": "line 1: H c1 | <eof>"
+    },
+    "log|text|line 1: H c2 | <eof>": {
+      "count": 3,
+      "example": "s00144",
+      "detail": "line 1: H c2 | <eof>"
+    },
+    "log|text|line 1: H c3 | <eof>": {
+      "count": 4,
+      "example": "s00152",
+      "detail": "line 1: H c3 | <eof>"
+    },
+    "log|text|line 1: H c4 | <eof>": {
+      "count": 3,
+      "example": "s00160",
+      "detail": "line 1: H c4 | <eof>"
+    },
+    "log|text|line 2: H c0 | <eof>": {
+      "count": 9,
+      "example": "s00056",
+      "detail": "line 2: H c0 | <eof>"
+    },
+    "log|text|line 2: H c1 | <eof>": {
+      "count": 8,
+      "example": "s00016",
+      "detail": "line 2: H c1 | <eof>"
+    },
+    "log|text|line 2: H c3 | <eof>": {
+      "count": 3,
+      "example": "s00000",
+      "detail": "line 2: H c3 | <eof>"
+    },
+    "log|text|line 2: H c4 | <eof>": {
+      "count": 2,
+      "example": "s00040",
+      "detail": "line 2: H c4 | <eof>"
+    },
+    "log|text|line 2: H c5 | <eof>": {
+      "count": 2,
+      "example": "s00048",
+      "detail": "line 2: H c5 | <eof>"
+    },
+    "log|text|line 3: H c0 | <eof>": {
+      "count": 5,
+      "example": "s00184",
+      "detail": "line 3: H c0 | <eof>"
+    },
+    "log|text|line 3: H c1 | <eof>": {
+      "count": 1,
+      "example": "s00408",
+      "detail": "line 3: H c1 | <eof>"
+    },
+    "log|text|line 3: H c2 | <eof>": {
+      "count": 3,
+      "example": "s00152",
+      "detail": "line 3: H c2 | <eof>"
+    },
+    "log|text|line 3: H c3 | <eof>": {
+      "count": 2,
+      "example": "s00152",
+      "detail": "line 3: H c3 | <eof>"
+    },
+    "log|text|line 4: H c0 | <eof>": {
+      "count": 3,
+      "example": "s00216",
+      "detail": "line 4: H c0 | <eof>"
+    },
+    "log|text|line 4: H c1 | <eof>": {
+      "count": 4,
+      "example": "s00112",
+      "detail": "line 4: H c1 | <eof>"
+    },
+    "log|text|line 4: H c3 | <eof>": {
+      "count": 1,
+      "example": "s00320",
+      "detail": "line 4: H c3 | <eof>"
+    },
+    "log|text|line 5: H c0 | <eof>": {
+      "count": 4,
+      "example": "s00040",
+      "detail": "line 5: H c0 | <eof>"
+    },
+    "log|text|line 6: H c1 | <eof>": {
+      "count": 1,
+      "example": "s00512",
+      "detail": "line 6: H c1 | <eof>"
+    },
+    "log|text|line 7: H c0 | <eof>": {
+      "count": 1,
+      "example": "s00384",
+      "detail": "line 7: H c0 | <eof>"
+    }
+  },
+  "coverage": {
+    "add|linear": {
+      "runs": 416,
+      "fails": 0
+    },
+    "branch|linear": {
+      "runs": 7,
+      "fails": 0
+    },
+    "cat-file|linear": {
+      "runs": 30,
+      "fails": 0
+    },
+    "checkout|linear": {
+      "runs": 14,
+      "fails": 0
+    },
+    "commit|linear": {
+      "runs": 446,
+      "fails": 0
+    },
+    "gc|linear": {
+      "runs": 13,
+      "fails": 0
+    },
+    "init|linear": {
+      "runs": 80,
+      "fails": 0
+    },
+    "log|linear": {
+      "runs": 165,
+      "fails": 69
+    },
+    "ls-files|linear": {
+      "runs": 34,
+      "fails": 0
+    },
+    "ls-tree|linear": {
+      "runs": 72,
+      "fails": 0
+    },
+    "merge|linear": {
+      "runs": 7,
+      "fails": 0
+    },
+    "mv|linear": {
+      "runs": 20,
+      "fails": 0
+    },
+    "reflog-expire|linear": {
+      "runs": 13,
+      "fails": 0
+    },
+    "reset|linear": {
+      "runs": 12,
+      "fails": 0
+    },
+    "revert|linear": {
+      "runs": 18,
+      "fails": 0
+    },
+    "rm|linear": {
+      "runs": 10,
+      "fails": 0
+    },
+    "status|linear": {
+      "runs": 30,
+      "fails": 0
+    },
+    "tag|linear": {
+      "runs": 123,
+      "fails": 0
+    }
+  }
+}

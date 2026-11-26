@@ -1,13 +1,13 @@
 diff --git a/src/commands/plumbing.rs b/src/commands/plumbing.rs
-index a2cee08..9880f04 100644
+index a2cee08..986cff5 100644
 --- a/src/commands/plumbing.rs
 +++ b/src/commands/plumbing.rs
-@@ -106,7 +106,7 @@ pub fn ls_tree(args: &[String]) -> Result<i32> {
-                 "blob"
-             };
-             println!(
--                "{:06o} {} {}\t{}",
-+                "{:o} {} {}\t{}",
-                 mode,
-                 kind,
-                 oid,
+@@ -125,7 +125,7 @@ pub fn ls_tree(args: &[String]) -> Result<i32> {
+                         "blob"
+                     };
+                     println!(
+-                        "{:06o} {} {}\t{}",
++                        "{:o} {} {}\t{}",
+                         e.mode,
+                         kind,
+                         e.id,

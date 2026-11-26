@@ -94,7 +94,7 @@ impl G {
     /// A whitelisted read command, sprinkled into scenarios.
     fn read_probe(&mut self, tracked: &[String]) {
         let files = tracked.clone();
-        let pick = self.rng.below(8);
+        let pick = self.rng.below(9);
         match pick {
             0 => self.cmd("log", "repo", &["log", "--oneline"]),
             1 => self.cmd("log", "repo", &["log", "--oneline", "--all"]),
@@ -113,6 +113,10 @@ impl G {
                         &["cat-file", "-p", &format!("HEAD:{}", f)],
                     );
                 }
+            }
+            7 => {
+                // root tree listing: exercises cat-file -p on a tree
+                self.cmd("cat-file", "repo", &["cat-file", "-p", "HEAD^{tree}"]);
             }
             _ => self.cmd("tag", "repo", &["tag"]),
         }
@@ -155,7 +159,7 @@ fn linear(mut g: G) -> G {
     let n_commits = g.rng.range(3, 8);
     g.cmd("init", "repo", &["init", "-b", "main"]);
     let mut tracked: Vec<String> = Vec::new();
-    let paths = ["a.txt", "b.txt", "lib/f.txt", "run.sh", "lib/deep/n.txt"];
+    let paths = ["a.txt", "b.txt", "lib.txt", "lib/f.txt", "run.sh", "lib/deep/n.txt"];
     for i in 0..n_commits {
         let path = g.rng.pick(&paths).to_string();
         g.write_named("repo", &path, &format!("v{}", i));
@@ -258,7 +262,7 @@ fn branches(mut g: G) -> G {
     // tag/branch name collision probe (resolution order)
     if g.rng.chance(50) {
         g.cmd("tag", "repo", &["tag", "greet"]);
-        g.cmd("cat-file", "repo", &["cat-file", "-t", "greet"]);
+        g.cmd("cat-file", "repo", &["cat-file", "-p", "greet"]);
         g.cmd("checkout", "repo", &["checkout", "greet"]);
         g.cmd("checkout", "repo", &["checkout", "main"]);
     }

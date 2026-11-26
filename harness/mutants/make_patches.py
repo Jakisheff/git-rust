@@ -18,6 +18,7 @@ MUTANTS = [
     ("m01-tree-sort", "src/object.rs", [
         ("k.push(b'/');", "k.push(b'!');"),
     ]),
+    # discriminator: linear writes lib.txt (file) next to lib/ (dir)
     ("m02-index-padding", "src/index.rs", [
         ("while (out.len() - entry_start) % 8 != 0 {", "while (out.len() - entry_start) % 9 != 0 {"),
     ]),
@@ -43,9 +44,9 @@ MUTANTS = [
         ("    if let Ok(Head::Branch(h)) = head_target(gitdir) {\n        if h == name {",
          "    if let Ok(Head::Branch(h)) = head_target(gitdir) {\n        if false {"),
     ]),
-    ("m09-tag-extra-newline", "src/commands/history.rs", [
-        ("    crate::util::atomic_write(&repo.gitdir.join(&refname), format!(\"{}\\n\", id).as_bytes())?;",
-         "    crate::util::atomic_write(&repo.gitdir.join(&refname), format!(\"{}\\n\\n\", id).as_bytes())?;"),
+    ("m09-tag-points-to-parent", "src/commands/history.rs", [
+        ("    let id = walk::resolve_rev(&repo, &rev)?;\n    let refname = format!(\"refs/tags/{}\", name);",
+         "    let id = walk::resolve_rev(&repo, &rev)?;\n    let id = match odb.read(&id) {\n        Ok(crate::object::Object::Commit(ref c)) if !c.parents.is_empty() => c.parents[0],\n        _ => id,\n    };\n    let refname = format!(\"refs/tags/{}\", name);"),
     ]),
     ("m10-ref-resolution-order", "src/walk.rs", [
         ('        format!("refs/tags/{}", base),\n        format!("refs/heads/{}", base),',
@@ -60,8 +61,8 @@ MUTANTS = [
          "let perms = 0o644;"),
     ]),
     ("m13-lstree-mode-format", "src/commands/plumbing.rs", [
-        ('println!(\n                "{:06o} {} {}\\t{}",\n                mode,\n                kind,',
-         'println!(\n                "{:o} {} {}\\t{}",\n                mode,\n                kind,'),
+        ('                    println!(\n                        "{:06o} {} {}\\t{}",\n                        e.mode,\n                        kind,',
+         '                    println!(\n                        "{:o} {} {}\\t{}",\n                        e.mode,\n                        kind,'),
     ]),
     ("m14-catfile-tree-sep", "src/commands/plumbing.rs", [
         ('println!("{:06o} {} {}\\t{}", e.mode, kind, e.id, String::from_utf8_lossy(&e.name));',

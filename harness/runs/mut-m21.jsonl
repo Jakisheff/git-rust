@@ -1,0 +1,198 @@
+{"scenario":"s00048","step":20,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00048","step":24,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00048","step":28,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00048","step":29,"template":"ls-tree","layer":"text","detail":"line 2: 100644 blob H\trun.sh | 100755 blob H\trun.sh","cluster":"ls-tree|text|line 2: 100644 blob H\trun.sh | 100755 blob H\trun.sh"}
+{"scenario":"s00048","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: 100644 H 0\trun.sh | 100755 H 0\trun.sh","cluster":"end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh"}
+{"scenario":"s00048","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 4: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00072","step":19,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00072","step":21,"template":"rm","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"rm|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00072","step":22,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00072","step":23,"template":"status","layer":"text","detail":"line 1: M  run.sh | <eof>","cluster":"status|text|line 1: M  run.sh | <eof>"}
+{"scenario":"s00072","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 2: H | H b.txt","cluster":"end|objects:repo|H | H b.txt"}
+{"scenario":"s00072","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"end|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00080","step":11,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00080","step":12,"template":"mv","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"mv|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00080","step":13,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00080","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 3: H  | H lib","cluster":"end|objects:repo|H  | H lib"}
+{"scenario":"s00080","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"end|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00112","step":10,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00112","step":13,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00112","step":14,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00112","step":17,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00112","step":18,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00112","step":20,"template":"branch","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"branch|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00112","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: 100644 H 0\trun.sh | 100755 H 0\trun.sh","cluster":"end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh"}
+{"scenario":"s00112","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 2: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00136","step":4,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00136","step":8,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00136","step":12,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00136","step":13,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00136","step":14,"template":"status","layer":"text","detail":"line 1: M  run.sh | <eof>","cluster":"status|text|line 1: M  run.sh | <eof>"}
+{"scenario":"s00136","step":16,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00136","step":17,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00136","step":22,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00136","step":25,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00136","step":26,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00136","step":28,"template":"ls-tree","layer":"text","detail":"line 3: 100644 blob H\trun.sh | 100755 blob H\trun.sh","cluster":"ls-tree|text|line 3: 100644 blob H\trun.sh | 100755 blob H\trun.sh"}
+{"scenario":"s00136","step":30,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00136","step":31,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00136","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: 100644 H 0\trun.sh | 100755 H 0\trun.sh","cluster":"end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh"}
+{"scenario":"s00136","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | H","cluster":"end|objects:repo|H  | H"}
+{"scenario":"s00144","step":16,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00144","step":19,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00144","step":20,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00144","step":22,"template":"mv","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"mv|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00144","step":23,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00144","step":24,"template":"status","layer":"text","detail":"line 1: M  run.sh | <eof>","cluster":"status|text|line 1: M  run.sh | <eof>"}
+{"scenario":"s00144","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 5: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00144","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"end|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00160","step":7,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00160","step":12,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00160","step":13,"template":"ls-tree","layer":"text","detail":"line 1: 100644 blob H\trun.sh | 100755 blob H\trun.sh","cluster":"ls-tree|text|line 1: 100644 blob H\trun.sh | 100755 blob H\trun.sh"}
+{"scenario":"s00160","step":15,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00160","step":16,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00160","step":18,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00160","step":19,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00160","step":20,"template":"ls-tree","layer":"text","detail":"line 2: 100644 blob H\trun.sh | 100755 blob H\trun.sh","cluster":"ls-tree|text|line 2: 100644 blob H\trun.sh | 100755 blob H\trun.sh"}
+{"scenario":"s00160","step":22,"template":"mv","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"mv|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00160","step":23,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00160","step":24,"template":"ls-tree","layer":"text","detail":"line 2: 100644 blob H\trun.sh | 100755 blob H\trun.sh","cluster":"ls-tree|text|line 2: 100644 blob H\trun.sh | 100755 blob H\trun.sh"}
+{"scenario":"s00160","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 2: H | H lib/deep","cluster":"end|objects:repo|H | H lib/deep"}
+{"scenario":"s00160","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"end|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00168","step":16,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00168","step":20,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00168","step":21,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00168","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: 100644 H 0\trun.sh | 100755 H 0\trun.sh","cluster":"end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh"}
+{"scenario":"s00168","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | H run.sh","cluster":"end|objects:repo|H | H run.sh"}
+{"scenario":"s00248","step":13,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00248","step":16,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00248","step":17,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00248","step":20,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00248","step":21,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00248","step":23,"template":"reflog-expire","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"reflog-expire|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00248","step":24,"template":"gc","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"gc|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00248","step":26,"template":"add","layer":"status:repo","detail":"line 1: M  run.sh | A  z.txt","cluster":"add|status:repo|M  run.sh | A  z.txt"}
+{"scenario":"s00248","step":27,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00248","step":28,"template":"ls-tree","layer":"text","detail":"line 4: 100644 blob H\trun.sh | 100755 blob H\trun.sh","cluster":"ls-tree|text|line 4: 100644 blob H\trun.sh | 100755 blob H\trun.sh"}
+{"scenario":"s00248","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 3: H lib/f.txt | H","cluster":"end|objects:repo|H lib/f.txt | H"}
+{"scenario":"s00248","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"end|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00320","step":14,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00320","step":15,"template":"ls-tree","layer":"text","detail":"line 3: 100644 blob H\trun.sh | 100755 blob H\trun.sh","cluster":"ls-tree|text|line 3: 100644 blob H\trun.sh | 100755 blob H\trun.sh"}
+{"scenario":"s00320","step":17,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00320","step":18,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00320","step":19,"template":"ls-tree","layer":"text","detail":"line 3: 100644 blob H\trun.sh | 100755 blob H\trun.sh","cluster":"ls-tree|text|line 3: 100644 blob H\trun.sh | 100755 blob H\trun.sh"}
+{"scenario":"s00320","step":23,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00320","step":24,"template":"ls-tree","layer":"text","detail":"line 3: 100644 blob H\trun.sh | 100755 blob H\trun.sh","cluster":"ls-tree|text|line 3: 100644 blob H\trun.sh | 100755 blob H\trun.sh"}
+{"scenario":"s00320","step":26,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00320","step":27,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00320","step":31,"template":"revert","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"revert|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00320","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 3: H | H a.txt","cluster":"end|objects:repo|H | H a.txt"}
+{"scenario":"s00320","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"end|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00328","step":26,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00328","step":28,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00328","step":29,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00328","step":30,"template":"status","layer":"text","detail":"line 1: M  run.sh | <eof>","cluster":"status|text|line 1: M  run.sh | <eof>"}
+{"scenario":"s00328","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: 100644 H 0\trun.sh | 100755 H 0\trun.sh","cluster":"end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh"}
+{"scenario":"s00328","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | H b.txt","cluster":"end|objects:repo|H | H b.txt"}
+{"scenario":"s00352","step":22,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00352","step":23,"template":"reflog-expire","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"reflog-expire|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00352","step":24,"template":"gc","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"gc|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00352","step":26,"template":"add","layer":"status:repo","detail":"line 1: M  run.sh | A  z.txt","cluster":"add|status:repo|M  run.sh | A  z.txt"}
+{"scenario":"s00352","step":27,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00352","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 10: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00352","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"end|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00360","step":7,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00360","step":8,"template":"ls-tree","layer":"text","detail":"line 2: 100644 blob H\trun.sh | 100755 blob H\trun.sh","cluster":"ls-tree|text|line 2: 100644 blob H\trun.sh | 100755 blob H\trun.sh"}
+{"scenario":"s00360","step":10,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00360","step":11,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00360","step":12,"template":"ls-tree","layer":"text","detail":"line 3: 100644 blob H\trun.sh | 100755 blob H\trun.sh","cluster":"ls-tree|text|line 3: 100644 blob H\trun.sh | 100755 blob H\trun.sh"}
+{"scenario":"s00360","step":13,"template":"reflog-expire","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"reflog-expire|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00360","step":14,"template":"gc","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"gc|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00360","step":16,"template":"add","layer":"status:repo","detail":"line 1: M  run.sh | A  z.txt","cluster":"add|status:repo|M  run.sh | A  z.txt"}
+{"scenario":"s00360","step":17,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00360","step":18,"template":"status","layer":"text","detail":"line 1: M  run.sh | <eof>","cluster":"status|text|line 1: M  run.sh | <eof>"}
+{"scenario":"s00360","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00360","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"end|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00384","step":8,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00384","step":10,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00384","step":11,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00384","step":12,"template":"ls-tree","layer":"text","detail":"line 2: 100644 blob H\trun.sh | 100755 blob H\trun.sh","cluster":"ls-tree|text|line 2: 100644 blob H\trun.sh | 100755 blob H\trun.sh"}
+{"scenario":"s00384","step":14,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00384","step":15,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00384","step":19,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00384","step":20,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00384","step":24,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00384","step":25,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00384","step":27,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00384","step":28,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00384","step":31,"template":"revert","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"revert|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00384","step":32,"template":"status","layer":"text","detail":"line 1: M  run.sh | <eof>","cluster":"status|text|line 1: M  run.sh | <eof>"}
+{"scenario":"s00384","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | H lib/f.txt","cluster":"end|objects:repo|H  | H lib/f.txt"}
+{"scenario":"s00384","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"end|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00408","step":11,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00408","step":14,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00408","step":15,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00408","step":19,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00408","step":20,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00408","step":22,"template":"rm","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"rm|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00408","step":23,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00408","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H lib/f.txt | H","cluster":"end|objects:repo|H lib/f.txt | H"}
+{"scenario":"s00408","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"end|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00464","step":16,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00464","step":18,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00464","step":19,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00464","step":23,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00464","step":24,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00464","step":26,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00464","step":27,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00464","step":29,"template":"rm","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"rm|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00464","step":30,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00464","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | H","cluster":"end|objects:repo|H  | H"}
+{"scenario":"s00464","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"end|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00480","step":7,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00480","step":11,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00480","step":12,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00480","step":14,"template":"revert","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"revert|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00480","step":15,"template":"status","layer":"text","detail":"line 1: M  run.sh | <eof>","cluster":"status|text|line 1: M  run.sh | <eof>"}
+{"scenario":"s00480","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 3: H | H lib","cluster":"end|objects:repo|H | H lib"}
+{"scenario":"s00480","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"end|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00488","step":8,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00488","step":12,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00488","step":14,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00488","step":15,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00488","step":19,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00488","step":20,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00488","step":22,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00488","step":23,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00488","step":26,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00488","step":27,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00488","step":29,"template":"mv","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"mv|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00488","step":30,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00488","step":31,"template":"ls-tree","layer":"text","detail":"line 4: 100644 blob H\trun.sh | 100755 blob H\trun.sh","cluster":"ls-tree|text|line 4: 100644 blob H\trun.sh | 100755 blob H\trun.sh"}
+{"scenario":"s00488","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 4: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00488","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"end|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00504","step":12,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00504","step":14,"template":"rm","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"rm|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00504","step":15,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00504","step":16,"template":"ls-tree","layer":"text","detail":"line 1: 100644 blob H\trun.sh | 100755 blob H\trun.sh","cluster":"ls-tree|text|line 1: 100644 blob H\trun.sh | 100755 blob H\trun.sh"}
+{"scenario":"s00504","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 5: H | H a.txt","cluster":"end|objects:repo|H | H a.txt"}
+{"scenario":"s00504","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"end|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00512","step":25,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00512","step":27,"template":"rm","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"rm|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00512","step":28,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00512","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H run.sh | H ","cluster":"end|objects:repo|H run.sh | H "}
+{"scenario":"s00512","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"end|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00520","step":11,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00520","step":12,"template":"status","layer":"text","detail":"line 1: M  run.sh | <eof>","cluster":"status|text|line 1: M  run.sh | <eof>"}
+{"scenario":"s00520","step":14,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00520","step":15,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00520","step":19,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00520","step":22,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00520","step":23,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00520","step":26,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00520","step":27,"template":"commit","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"commit|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00520","step":28,"template":"ls-tree","layer":"text","detail":"line 4: 100644 blob H\trun.sh | 100755 blob H\trun.sh","cluster":"ls-tree|text|line 4: 100644 blob H\trun.sh | 100755 blob H\trun.sh"}
+{"scenario":"s00520","step":29,"template":"revert","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"revert|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00520","step":30,"template":"status","layer":"text","detail":"line 1: M  run.sh | <eof>","cluster":"status|text|line 1: M  run.sh | <eof>"}
+{"scenario":"s00520","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H lib/f.txt | H ","cluster":"end|objects:repo|H lib/f.txt | H "}
+{"scenario":"s00520","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"end|status:repo|M  run.sh | <eof>"}

@@ -1,0 +1,87 @@
+running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
+done in 130.3s
+
+== run 'mut-m02' ==
+scenarios: 80, failed: 46, divergences: 1352, determinism failures: 16
+mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
+clusters (402):
+     1x  status|text|line 1: UU  | <eof>  [s00136]
+        line 1: UU  | <eof>
+     9x  status|exit|1|0  [s00072]
+        mgit 1 (mgit: index: truncated name) vs git 0 ()
+     4x  rm|status:repo|exit 128 vs 0  [s00056]
+        exit 128 vs 0
+     2x  rm|status:repo|exit -1 vs 0  [s00408]
+        exit -1 vs 0
+     1x  rm|log:repo|H c3 | H c4  [s00072]
+        line 1: H c3 | H c4
+     2x  rm|log:repo|H c2 | H c6  [s00288]
+        line 1: H c2 | H c6
+     1x  rm|log:repo|H c2 | H c4  [s00056]
+        line 1: H c2 | H c4
+     1x  rm|log:repo|H c1 | H c4  [s00408]
+        line 1: H c1 | H c4
+     1x  rm|log:repo|H c1 | H c2  [s00456]
+        line 1: H c1 | H c2
+     2x  rm|exit|1|128  [s00408]
+        mgit 1 (mgit: index: truncated name) vs git 128 (fatal: pathspec 'a.txt' did not match any files)
+     4x  rm|exit|1|0  [s00056]
+        mgit 1 (mgit: index: truncated name) vs git 0 ()
+     6x  revert|status:repo|exit 128 vs 0  [s00096]
+        exit 128 vs 0
+     1x  revert|status:repo|exit -1 vs 0  [s00320]
+        exit -1 vs 0
+     1x  revert|status:repo|UU "\006run.sh" | <eof>  [s00520]
+        line 1: UU "\006run.sh" | <eof>
+     1x  revert|status:repo|UA "\tlib/f.txt" | <eof>  [s00560]
+        line 1: UA "\tlib/f.txt" | <eof>
+     1x  revert|status:repo|AU ./ | <eof>  [s00432]
+        line 1: AU ./ | <eof>
+     1x  revert|log:repo|H c5 | H Revert "c6"  [s00320]
+        line 1: H c5 | H Revert "c6"
+     1x  revert|log:repo|H c4 | H Revert "c6"  [s00568]
+        line 1: H c4 | H Revert "c6"
+     1x  revert|log:repo|H c3 | H Revert "c6"  [s00560]
+        line 1: H c3 | H Revert "c6"
+     1x  revert|log:repo|H c2 | H Revert "c6"  [s00096]
+        line 1: H c2 | H Revert "c6"
+     1x  revert|log:repo|H c2 | H Revert "c4"  [s00528]
+        line 1: H c2 | H Revert "c4"
+     1x  revert|log:repo|H c1 | H Revert "c6"  [s00384]
+        line 1: H c1 | H Revert "c6"
+     1x  revert|log:repo|H c1 | H Revert "c2"  [s00232]
+        line 1: H c1 | H Revert "c2"
+     2x  revert|log:repo|H c0 | H Revert "c6"  [s00432]
+        line 1: H c0 | H Revert "c6"
+     1x  revert|log:repo|H c0 | H Revert "c4"  [s00224]
+        line 1: H c0 | H Revert "c4"
+    10x  revert|exit|1|0  [s00096]
+        mgit 1 (mgit: index: truncated name) vs git 0 ()
+     4x  reset|status:repo|exit 128 vs 0  [s00048]
+        exit 128 vs 0
+     1x  reset|status:repo|UU "\tlib/f.txt" | <eof>  [s00584]
+        line 1: UU "\tlib/f.txt" | <eof>
+     1x  reset|status:repo|DD ./ | <eof>  [s00136]
+        line 1: DD ./ | <eof>
+     1x  reset|status:repo|?? lib/ | <eof>  [s00088]
+        line 1: ?? lib/ | <eof>
+     1x  reset|replay  [s00088]
+        exit 0 vs 1
+     1x  reset|log:repo|H c2 | H c3  [s00536]
+        line 1: H c2 | H c3
+     1x  reset|log:repo|H c1 | H c6  [s00136]
+        line 1: H c1 | H c6
+     1x  reset|log:repo|H c1 | H c3  [s00304]
+        line 1: H c1 | H c3
+     1x  reset|log:repo|H c0 | H c5  [s00048]
+        line 1: H c0 | H c5
+     1x  reset|log:repo|H c0 | H c4  [s00168]
+        line 1: H c0 | H c4
+     1x  reset|log:repo|H c0 | H c3  [s00584]
+        line 1: H c0 | H c3
+     1x  reset|log:repo|H c0 | H c1  [s00088]
+        line 1: H c0 | H c1
+     6x  reset|exit|1|0  [s00048]
+        mgit 1 (mgit: revision 4456938b84045b55de9464008bf19331fd734da2 has no parent #1) vs git 0 ()
+     6x  replay|status:repo|exit 128 vs 0  [s00024]
+        exit 128 vs 0

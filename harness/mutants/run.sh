@@ -16,39 +16,26 @@ LIMIT=${LIMIT:-80}
 JOBS=${JOBS:-8}
 mkdir -p "$OUT"
 
-declare -A CLASSES=(
-  [m01-tree-sort]="linear"
-  [m02-index-padding]="linear"
-  [m03-index-checksum]="linear"
-  [m04-delta-varint]="packed"
-  [m05-ofs-delta-base]="packed"
-  [m06-commit-newline]="linear"
-  [m07-signature-tz]="linear"
-  [m08-reflog-head-mirror]="linear"
-  [m09-tag-extra-newline]="linear"
-  [m10-ref-resolution-order]="branches"
-  [m11-untracked-gitdir]="linear"
-  [m12-checkout-exec-bit]="linear"
-  [m13-lstree-mode-format]="linear"
-  [m14-catfile-tree-sep]="linear"
-  [m15-since-off-by-hour]="linear"
-  [m16-walk-order-reversed]="linear"
-  [m17-gc-prunes-reachable]="gcreflog"
-  [m18-merge-base-none]="branches"
-  [m19-is-ancestor-false]="linear"
-  [m20-checkout-keeps-deleted]="linear"
-  [m21-tree-exec-mode]="linear"
-)
+# mutant prefix -> classes (bash 3.2 compatible)
+classes_for() {
+  case "$1" in
+    m04|m05) echo "packed" ;;
+    m10|m18) echo "branches" ;;
+    m17) echo "gcreflog" ;;
+    *) echo "linear" ;;
+  esac
+}
 
 killed=0
 total=0
-survivors=()
+survivors=""
 report="$OUT/report.txt"
 : > "$report"
 
 for patch in harness/mutants/patches/*.patch; do
   name=$(basename "$patch" .patch)
-  classes=${CLASSES[$name]:-linear}
+  short=${name%%-*}
+  classes=$(classes_for "$short")
   total=$((total + 1))
   if ! git apply "$patch" 2>/dev/null; then
     echo "SKIP   $name: patch does not apply" | tee -a "$report"
@@ -63,19 +50,22 @@ for patch in harness/mutants/patches/*.patch; do
     --corpus "$CORPUS" \
     --classes "$classes" \
     --limit "$LIMIT" \
-    --label "mut-$name" \
+    --label "mut-$short" \
     --jobs "$JOBS" \
     > "$OUT/$name.log" 2>&1
   divs=$(python3 -c "
 import json
-s = json.load(open('harness/runs/mut-$name-summary.json'))
-print(s['divergences'])
-" 2>/dev/null || echo 0)
+try:
+    s = json.load(open('harness/runs/mut-$short-summary.json'))
+    print(s['divergences'])
+except Exception:
+    print(0)
+")
   if [ "${divs:-0}" -gt 0 ]; then
     killed=$((killed + 1))
-    echo "KILLED $name: $divs divergences" | tee -a "$report"
+    echo "KILLED   $name: $divs divergences" | tee -a "$report"
   else
-    survivors+=("$name")
+    survivors="$survivors $name"
     echo "SURVIVED $name: oracle did not catch it" | tee -a "$report"
   fi
   git checkout -- src/ 2>/dev/null
@@ -87,7 +77,7 @@ cargo build -q -p mgit 2>/dev/null || true
 echo | tee -a "$report"
 echo "kill-rate: $killed/$total" | tee -a "$report"
 if [ "$killed" -ne "$total" ]; then
-  echo "survivors: ${survivors[*]}" | tee -a "$report"
+  echo "survivors:${survivors}" | tee -a "$report"
   exit 1
 fi
 echo "ALL MUTANTS KILLED" | tee -a "$report"

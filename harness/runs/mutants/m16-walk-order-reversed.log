@@ -1,0 +1,35 @@
+running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
+done in 126.8s
+
+== run 'mut-m16' ==
+scenarios: 80, failed: 14, divergences: 18, determinism failures: 0
+mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
+clusters (14):
+     1x  log|text|line 1: H c5 | H c6  [s00272]
+        line 1: H c5 | H c6
+     1x  log|text|line 1: H c5 | H Revert "c6"  [s00272]
+        line 1: H c5 | H Revert "c6"
+     1x  log|text|line 1: H c4 | H Revert "c6"  [s00432]
+        line 1: H c4 | H Revert "c6"
+     1x  log|text|line 1: H c2 | H c5  [s00344]
+        line 1: H c2 | H c5
+     1x  log|text|line 1: H c2 | H c4  [s00304]
+        line 1: H c2 | H c4
+     1x  log|text|line 1: H c2 | H c3  [s00328]
+        line 1: H c2 | H c3
+     1x  log|text|line 1: H c2 | H after-gc  [s00104]
+        line 1: H c2 | H after-gc
+     1x  log|text|line 1: H c1 | H tail  [s00024]
+        line 1: H c1 | H tail
+     1x  log|text|line 1: H c1 | H c6  [s00464]
+        line 1: H c1 | H c6
+     2x  log|text|line 1: H c1 | H c4  [s00224]
+        line 1: H c1 | H c4
+     2x  log|text|line 1: H c1 | H c3  [s00240]
+        line 1: H c1 | H c3
+     3x  log|text|line 1: H c1 | H c2  [s00256]
+        line 1: H c1 | H c2
+     1x  log|text|line 1: H c1 | H after-reset  [s00136]
+        line 1: H c1 | H after-reset
+     1x  log|text|line 1: H c1 | H Revert "c4"  [s00224]
+        line 1: H c1 | H Revert "c4"

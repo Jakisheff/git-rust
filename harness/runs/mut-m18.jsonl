@@ -1,0 +1,376 @@
+{"scenario":"s00001","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00001","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00009","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00009","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00009","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00009","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00009","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00009","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00009","step":25,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00009","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: <eof> | 100644 H 0\tlib/greeter.txt","cluster":"end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt"}
+{"scenario":"s00009","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00009","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 4: H  | H","cluster":"end|objects:repo|H  | H"}
+{"scenario":"s00009","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 10: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00017","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00017","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00025","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00025","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00033","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00033","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00041","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00041","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00049","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00049","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00057","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00057","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00065","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00065","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00073","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00073","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00081","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00081","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00089","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00089","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00097","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00097","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00105","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00105","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00113","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00113","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00121","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00121","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00121","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00121","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00121","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00121","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00121","step":25,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00121","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: <eof> | 100644 H 0\tlib/greeter.txt","cluster":"end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt"}
+{"scenario":"s00121","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00121","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 13: H  | H","cluster":"end|objects:repo|H  | H"}
+{"scenario":"s00121","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 10: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00129","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00129","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00129","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00129","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00129","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00129","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00129","step":25,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00129","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: <eof> | 100644 H 0\tlib/greeter.txt","cluster":"end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt"}
+{"scenario":"s00129","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00129","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 5: H  | H","cluster":"end|objects:repo|H  | H"}
+{"scenario":"s00129","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 10: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00137","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00137","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00145","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00145","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00153","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00153","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00153","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00153","step":19,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00153","step":20,"template":"status","layer":"text","detail":"line 1: UU a.txt | <eof>","cluster":"status|text|line 1: UU a.txt | <eof>"}
+{"scenario":"s00153","step":21,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00153","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 2: 100644 H 2\ta.txt | 100644 H 0\ta.txt","cluster":"end|index:repo|100644 H 2\ta.txt | 100644 H 0\ta.txt"}
+{"scenario":"s00153","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00153","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H b.txt | H","cluster":"end|objects:repo|H b.txt | H"}
+{"scenario":"s00153","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 8: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00153","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"end|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00161","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00161","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00169","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00169","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00177","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00177","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00185","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00185","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00193","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00193","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00201","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00201","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00209","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00209","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00217","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00217","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00217","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00217","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00217","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00217","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00217","step":25,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00217","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: <eof> | 100644 H 0\tlib/greeter.txt","cluster":"end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt"}
+{"scenario":"s00217","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00217","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 3: H  | H","cluster":"end|objects:repo|H  | H"}
+{"scenario":"s00217","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 10: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00225","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00225","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00233","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00233","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00233","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00233","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00233","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00233","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00233","step":25,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00233","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: <eof> | 100644 H 0\tlib/greeter.txt","cluster":"end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt"}
+{"scenario":"s00233","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00233","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 2: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00233","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 10: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00241","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00241","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00249","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00249","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00257","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00257","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00265","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00265","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00265","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00265","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00265","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00265","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00265","step":25,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00265","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: <eof> | 100644 H 0\tlib/greeter.txt","cluster":"end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt"}
+{"scenario":"s00265","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00265","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 12: H  | H","cluster":"end|objects:repo|H  | H"}
+{"scenario":"s00265","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 10: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00273","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00273","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00281","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00281","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00289","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00289","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00297","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00297","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00297","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00297","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00297","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00297","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00297","step":25,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00297","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: <eof> | 100644 H 0\tlib/greeter.txt","cluster":"end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt"}
+{"scenario":"s00297","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00297","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 7: H a.txt | H ","cluster":"end|objects:repo|H a.txt | H "}
+{"scenario":"s00297","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 10: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00305","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00305","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00313","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00313","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00313","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00313","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00313","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00313","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00313","step":25,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00313","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: <eof> | 100644 H 0\tlib/greeter.txt","cluster":"end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt"}
+{"scenario":"s00313","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00313","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 6: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00313","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 10: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00321","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00321","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00321","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00321","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00321","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00321","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00321","step":25,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00321","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: <eof> | 100644 H 0\tlib/greeter.txt","cluster":"end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt"}
+{"scenario":"s00321","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00321","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 8: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00321","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 10: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00329","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00329","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00337","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00337","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00345","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00345","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00353","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00353","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00361","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00361","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00361","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00361","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00361","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00361","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00361","step":25,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00361","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: <eof> | 100644 H 0\tlib/greeter.txt","cluster":"end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt"}
+{"scenario":"s00361","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00361","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 16: H a.txt | H ","cluster":"end|objects:repo|H a.txt | H "}
+{"scenario":"s00361","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 10: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00369","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00369","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00369","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00369","step":19,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00369","step":20,"template":"status","layer":"text","detail":"line 1: UU a.txt | <eof>","cluster":"status|text|line 1: UU a.txt | <eof>"}
+{"scenario":"s00369","step":21,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00369","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 2: 100644 H 2\ta.txt | 100644 H 0\ta.txt","cluster":"end|index:repo|100644 H 2\ta.txt | 100644 H 0\ta.txt"}
+{"scenario":"s00369","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00369","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 5: H  | H","cluster":"end|objects:repo|H  | H"}
+{"scenario":"s00369","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 8: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00369","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"end|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00377","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00377","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00377","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00377","step":19,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00377","step":20,"template":"status","layer":"text","detail":"line 1: UU a.txt | <eof>","cluster":"status|text|line 1: UU a.txt | <eof>"}
+{"scenario":"s00377","step":21,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00377","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 2: 100644 H 2\ta.txt | 100644 H 0\ta.txt","cluster":"end|index:repo|100644 H 2\ta.txt | 100644 H 0\ta.txt"}
+{"scenario":"s00377","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00377","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 8: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00377","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 8: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00377","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"end|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00385","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00385","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00393","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00393","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00393","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00393","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00393","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00393","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00393","step":25,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00393","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: <eof> | 100644 H 0\tlib/greeter.txt","cluster":"end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt"}
+{"scenario":"s00393","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00393","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H a.txt | H ","cluster":"end|objects:repo|H a.txt | H "}
+{"scenario":"s00393","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 10: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00401","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00401","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00409","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00409","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00417","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00417","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00425","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00425","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00433","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00433","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00441","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00441","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00449","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00449","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00457","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00457","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00457","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00457","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00457","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00457","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00457","step":25,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00457","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: <eof> | 100644 H 0\tlib/greeter.txt","cluster":"end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt"}
+{"scenario":"s00457","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00457","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 12: H b.txt | H","cluster":"end|objects:repo|H b.txt | H"}
+{"scenario":"s00457","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 10: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00465","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00465","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00465","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00465","step":19,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00465","step":20,"template":"status","layer":"text","detail":"line 1: UU a.txt | <eof>","cluster":"status|text|line 1: UU a.txt | <eof>"}
+{"scenario":"s00465","step":21,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00465","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 2: 100644 H 2\ta.txt | 100644 H 0\ta.txt","cluster":"end|index:repo|100644 H 2\ta.txt | 100644 H 0\ta.txt"}
+{"scenario":"s00465","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00465","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 10: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00465","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 8: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00465","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"end|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00473","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00473","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00481","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00481","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00489","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00489","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00489","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00489","step":19,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00489","step":20,"template":"status","layer":"text","detail":"line 1: UU a.txt | <eof>","cluster":"status|text|line 1: UU a.txt | <eof>"}
+{"scenario":"s00489","step":21,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00489","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 2: 100644 H 2\ta.txt | 100644 H 0\ta.txt","cluster":"end|index:repo|100644 H 2\ta.txt | 100644 H 0\ta.txt"}
+{"scenario":"s00489","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00489","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 3: H README.md | H","cluster":"end|objects:repo|H README.md | H"}
+{"scenario":"s00489","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 8: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00489","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"end|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00497","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00497","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00505","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00505","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00513","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00513","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00521","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00521","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00529","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00529","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00529","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00529","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00529","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00529","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00529","step":25,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00529","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: <eof> | 100644 H 0\tlib/greeter.txt","cluster":"end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt"}
+{"scenario":"s00529","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00529","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 5: H  | H","cluster":"end|objects:repo|H  | H"}
+{"scenario":"s00529","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 10: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00537","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00537","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00545","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00545","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00545","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00545","step":19,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00545","step":20,"template":"status","layer":"text","detail":"line 1: UU a.txt | <eof>","cluster":"status|text|line 1: UU a.txt | <eof>"}
+{"scenario":"s00545","step":21,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00545","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 2: 100644 H 2\ta.txt | 100644 H 0\ta.txt","cluster":"end|index:repo|100644 H 2\ta.txt | 100644 H 0\ta.txt"}
+{"scenario":"s00545","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00545","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 5: H  | H","cluster":"end|objects:repo|H  | H"}
+{"scenario":"s00545","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 8: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00545","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"end|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00553","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00553","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00561","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00561","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00561","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00561","step":19,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00561","step":20,"template":"status","layer":"text","detail":"line 1: UU a.txt | <eof>","cluster":"status|text|line 1: UU a.txt | <eof>"}
+{"scenario":"s00561","step":21,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00561","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 2: 100644 H 2\ta.txt | 100644 H 0\ta.txt","cluster":"end|index:repo|100644 H 2\ta.txt | 100644 H 0\ta.txt"}
+{"scenario":"s00561","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00561","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 9: H  | H","cluster":"end|objects:repo|H  | H"}
+{"scenario":"s00561","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 8: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00561","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"end|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00569","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00569","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00577","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00577","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00585","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00585","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00593","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00593","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00593","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00593","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00593","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00593","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00593","step":25,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00593","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: <eof> | 100644 H 0\tlib/greeter.txt","cluster":"end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt"}
+{"scenario":"s00593","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00593","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 9: H lib | H","cluster":"end|objects:repo|H lib | H"}
+{"scenario":"s00593","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 10: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00601","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00601","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00601","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00601","step":19,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00601","step":20,"template":"status","layer":"text","detail":"line 1: UU a.txt | <eof>","cluster":"status|text|line 1: UU a.txt | <eof>"}
+{"scenario":"s00601","step":21,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00601","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 2: 100644 H 2\ta.txt | 100644 H 0\ta.txt","cluster":"end|index:repo|100644 H 2\ta.txt | 100644 H 0\ta.txt"}
+{"scenario":"s00601","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00601","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 6: H  | H","cluster":"end|objects:repo|H  | H"}
+{"scenario":"s00601","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 8: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00601","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"end|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00609","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00609","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00617","step":21,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"merge|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00617","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: AA a.txt | UU a.txt","cluster":"checkout-ours|status:repo|AA a.txt | UU a.txt"}
+{"scenario":"s00625","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00625","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00625","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00625","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00625","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00625","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00625","step":25,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00625","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: <eof> | 100644 H 0\tlib/greeter.txt","cluster":"end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt"}
+{"scenario":"s00625","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00625","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 13: H a.txt | H ","cluster":"end|objects:repo|H a.txt | H "}
+{"scenario":"s00625","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 10: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}
+{"scenario":"s00633","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
+{"scenario":"s00633","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00633","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00633","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00633","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00633","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
+{"scenario":"s00633","step":25,"template":"ls-tree","layer":"text","detail":"line 4: <eof> | 100644 blob H\tlib/greeter.txt","cluster":"ls-tree|text|line 4: <eof> | 100644 blob H\tlib/greeter.txt"}
+{"scenario":"s00633","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: <eof> | 100644 H 0\tlib/greeter.txt","cluster":"end|index:repo|<eof> | 100644 H 0\tlib/greeter.txt"}
+{"scenario":"s00633","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"end|log:repo|H readme | H Merge branch 'greet'"}
+{"scenario":"s00633","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H lib | H ","cluster":"end|objects:repo|H lib | H "}
+{"scenario":"s00633","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"line 10: <eof> | H","cluster":"end|reflog:repo|<eof> | H"}

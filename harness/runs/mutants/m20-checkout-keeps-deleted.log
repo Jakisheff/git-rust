@@ -1,0 +1,33 @@
+running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
+done in 106.1s
+
+== run 'mut-m20' ==
+scenarios: 80, failed: 13, divergences: 31, determinism failures: 0
+mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
+clusters (13):
+     1x  reset|status:repo|?? run.sh | <eof>  [s00016]
+        line 1: ?? run.sh | <eof>
+     2x  reset|status:repo|?? lib/deep/ | <eof>  [s00088]
+        line 1: ?? lib/deep/ | <eof>
+     3x  reset|status:repo|?? b.txt | <eof>  [s00136]
+        line 1: ?? b.txt | <eof>
+     1x  end|status:repo|?? run.sh | <eof>  [s00016]
+        line 1: ?? run.sh | <eof>
+     2x  end|status:repo|?? lib/deep/ | <eof>  [s00088]
+        line 1: ?? lib/deep/ | <eof>
+     3x  end|status:repo|?? b.txt | <eof>  [s00136]
+        line 1: ?? b.txt | <eof>
+     1x  commit|status:repo|?? run.sh | <eof>  [s00016]
+        line 1: ?? run.sh | <eof>
+     2x  commit|status:repo|?? lib/deep/ | <eof>  [s00088]
+        line 1: ?? lib/deep/ | <eof>
+     3x  commit|status:repo|?? b.txt | <eof>  [s00136]
+        line 1: ?? b.txt | <eof>
+     7x  checkout|status:repo|?? t.txt | <eof>  [s00024]
+        line 1: ?? t.txt | <eof>
+     1x  add|status:repo|?? run.sh | <eof>  [s00016]
+        line 2: ?? run.sh | <eof>
+     2x  add|status:repo|?? lib/deep/ | <eof>  [s00088]
+        line 2: ?? lib/deep/ | <eof>
+     3x  add|status:repo|?? b.txt | <eof>  [s00136]
+        line 2: ?? b.txt | <eof>
