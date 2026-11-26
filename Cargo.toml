@@ -1,0 +1,18 @@
+[package]
+name = "mgit"
+version = "0.1.0"
+edition = "2021"
+description = "Miniature Git implementation in Rust, on-disk format compatible with real git"
+license = "MIT"
+
+[dependencies]
+sha1 = "0.10"
+flate2 = "1"
+
+[[bin]]
+name = "mgit"
+path = "src/main.rs"
+
+[lib]
+name = "mgit"
+path = "src/lib.rs"
