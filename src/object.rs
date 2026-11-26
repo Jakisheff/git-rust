@@ -372,14 +372,14 @@ mod tests {
             tree: ObjectId::from_hex("0123456789012345678901234567890123456789").unwrap(),
             parents: vec![],
             author: Signature {
-                name: "Amir".into(),
-                email: "amir@example.com".into(),
+                name: "Test Author".into(),
+                email: "test@example.com".into(),
                 time: 1732640000,
                 tz_offset: 300,
             },
             committer: Signature {
-                name: "Amir".into(),
-                email: "amir@example.com".into(),
+                name: "Test Author".into(),
+                email: "test@example.com".into(),
                 time: 1732640000,
                 tz_offset: 300,
             },
@@ -392,7 +392,7 @@ mod tests {
         assert_eq!(back, o);
         let body = String::from_utf8(o.body()).unwrap();
         assert!(body.starts_with(&format!("tree {}\n", tree_hex)), "got: {}", body);
-        assert!(body.contains("author Amir <amir@example.com> 1732640000 +0500\n"));
+        assert!(body.contains("author Test Author <test@example.com> 1732640000 +0500\n"));
         assert!(body.ends_with("\n\nInitial commit\n"));
     }
 
@@ -430,12 +430,12 @@ mod tests {
 
     #[test]
     fn signature_parse() {
-        let s = Signature::parse("Amir Jakisheff <amir@example.com> 1732640000 +0500").unwrap();
-        assert_eq!(s.name, "Amir Jakisheff");
-        assert_eq!(s.email, "amir@example.com");
+        let s = Signature::parse("Test Author <test@example.com> 1732640000 +0500").unwrap();
+        assert_eq!(s.name, "Test Author");
+        assert_eq!(s.email, "test@example.com");
         assert_eq!(s.time, 1732640000);
         assert_eq!(s.tz_offset, 300);
-        assert_eq!(s.format(), "Amir Jakisheff <amir@example.com> 1732640000 +0500");
+        assert_eq!(s.format(), "Test Author <test@example.com> 1732640000 +0500");
     }
 
     #[test]
