@@ -1,18 +1,9 @@
-{"scenario":"s00024","step":19,"template":"log","layer":"text","detail":"line 1: H c1 | H tail","cluster":"log|text|line 1: H c1 | H tail"}
-{"scenario":"s00104","step":28,"template":"log","layer":"text","detail":"line 1: H c2 | H after-gc","cluster":"log|text|line 1: H c2 | H after-gc"}
-{"scenario":"s00136","step":37,"template":"log","layer":"text","detail":"line 1: H c1 | H after-reset","cluster":"log|text|line 1: H c1 | H after-reset"}
-{"scenario":"s00224","step":24,"template":"log","layer":"text","detail":"line 1: H c1 | H c4","cluster":"log|text|line 1: H c1 | H c4"}
-{"scenario":"s00224","step":26,"template":"log","layer":"text","detail":"line 1: H c1 | H Revert \"c4\"","cluster":"log|text|line 1: H c1 | H Revert \"c4\""}
-{"scenario":"s00240","step":16,"template":"log","layer":"text","detail":"line 1: H c1 | H c3","cluster":"log|text|line 1: H c1 | H c3"}
+{"scenario":"s00152","step":30,"template":"log","layer":"text","detail":"line 1: H c5 | H c6","cluster":"log|text|line 1: H c5 | H c6"}
+{"scenario":"s00152","step":33,"template":"log","layer":"text","detail":"line 1: H c5 | H moved","cluster":"log|text|line 1: H c5 | H moved"}
+{"scenario":"s00216","step":26,"template":"log","layer":"text","detail":"line 1: H c2 | H c4","cluster":"log|text|line 1: H c2 | H c4"}
 {"scenario":"s00240","step":20,"template":"log","layer":"text","detail":"line 1: H c1 | H c4","cluster":"log|text|line 1: H c1 | H c4"}
-{"scenario":"s00256","step":14,"template":"log","layer":"text","detail":"line 1: H c1 | H c2","cluster":"log|text|line 1: H c1 | H c2"}
-{"scenario":"s00272","step":28,"template":"log","layer":"text","detail":"line 1: H c5 | H c6","cluster":"log|text|line 1: H c5 | H c6"}
-{"scenario":"s00272","step":30,"template":"log","layer":"text","detail":"line 1: H c5 | H Revert \"c6\"","cluster":"log|text|line 1: H c5 | H Revert \"c6\""}
-{"scenario":"s00304","step":21,"template":"log","layer":"text","detail":"line 1: H c2 | H c4","cluster":"log|text|line 1: H c2 | H c4"}
+{"scenario":"s00272","step":11,"template":"log","layer":"text","detail":"line 1: H c1 | H c2","cluster":"log|text|line 1: H c1 | H c2"}
 {"scenario":"s00328","step":16,"template":"log","layer":"text","detail":"line 1: H c2 | H c3","cluster":"log|text|line 1: H c2 | H c3"}
-{"scenario":"s00344","step":23,"template":"log","layer":"text","detail":"line 1: H c2 | H c5","cluster":"log|text|line 1: H c2 | H c5"}
-{"scenario":"s00432","step":29,"template":"log","layer":"text","detail":"line 1: H c4 | H Revert \"c6\"","cluster":"log|text|line 1: H c4 | H Revert \"c6\""}
-{"scenario":"s00464","step":28,"template":"log","layer":"text","detail":"line 1: H c1 | H c6","cluster":"log|text|line 1: H c1 | H c6"}
-{"scenario":"s00536","step":13,"template":"log","layer":"text","detail":"line 1: H c1 | H c2","cluster":"log|text|line 1: H c1 | H c2"}
-{"scenario":"s00536","step":17,"template":"log","layer":"text","detail":"line 1: H c1 | H c3","cluster":"log|text|line 1: H c1 | H c3"}
-{"scenario":"s00592","step":14,"template":"log","layer":"text","detail":"line 1: H c1 | H c2","cluster":"log|text|line 1: H c1 | H c2"}
+{"scenario":"s00328","step":33,"template":"log","layer":"text","detail":"line 1: H c2 | H c6","cluster":"log|text|line 1: H c2 | H c6"}
+{"scenario":"s00568","step":32,"template":"log","layer":"text","detail":"line 1: H c1 | H c6","cluster":"log|text|line 1: H c1 | H c6"}
+{"scenario":"s00592","step":20,"template":"log","layer":"text","detail":"line 1: H c1 | H c2","cluster":"log|text|line 1: H c1 | H c2"}

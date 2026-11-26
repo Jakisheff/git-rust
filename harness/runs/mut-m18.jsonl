@@ -3,6 +3,7 @@
 {"scenario":"s00009","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
 {"scenario":"s00009","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00009","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00009","step":20,"template":"cat-file","layer":"text","detail":"line 3: author Agent Harness <harness@local> H +0000 | parent H","cluster":"cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H"}
 {"scenario":"s00009","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00009","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00009","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
@@ -40,6 +41,7 @@
 {"scenario":"s00121","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
 {"scenario":"s00121","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00121","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00121","step":20,"template":"cat-file","layer":"text","detail":"line 3: author Agent Harness <harness@local> H +0000 | parent H","cluster":"cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H"}
 {"scenario":"s00121","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00121","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00121","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
@@ -51,6 +53,7 @@
 {"scenario":"s00129","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
 {"scenario":"s00129","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00129","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00129","step":20,"template":"cat-file","layer":"text","detail":"line 3: author Agent Harness <harness@local> H +0000 | parent H","cluster":"cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H"}
 {"scenario":"s00129","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00129","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00129","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
@@ -91,6 +94,7 @@
 {"scenario":"s00217","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
 {"scenario":"s00217","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00217","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00217","step":20,"template":"cat-file","layer":"text","detail":"line 3: author Agent Harness <harness@local> H +0000 | parent H","cluster":"cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H"}
 {"scenario":"s00217","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00217","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00217","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
@@ -104,6 +108,7 @@
 {"scenario":"s00233","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
 {"scenario":"s00233","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00233","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00233","step":20,"template":"cat-file","layer":"text","detail":"line 3: author Agent Harness <harness@local> H +0000 | parent H","cluster":"cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H"}
 {"scenario":"s00233","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00233","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00233","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
@@ -121,6 +126,7 @@
 {"scenario":"s00265","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
 {"scenario":"s00265","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00265","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00265","step":20,"template":"cat-file","layer":"text","detail":"line 3: author Agent Harness <harness@local> H +0000 | parent H","cluster":"cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H"}
 {"scenario":"s00265","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00265","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00265","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
@@ -138,6 +144,7 @@
 {"scenario":"s00297","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
 {"scenario":"s00297","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00297","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00297","step":20,"template":"cat-file","layer":"text","detail":"line 3: author Agent Harness <harness@local> H +0000 | parent H","cluster":"cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H"}
 {"scenario":"s00297","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00297","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00297","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
@@ -151,6 +158,7 @@
 {"scenario":"s00313","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
 {"scenario":"s00313","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00313","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00313","step":20,"template":"cat-file","layer":"text","detail":"line 3: author Agent Harness <harness@local> H +0000 | parent H","cluster":"cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H"}
 {"scenario":"s00313","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00313","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00313","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
@@ -162,6 +170,7 @@
 {"scenario":"s00321","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
 {"scenario":"s00321","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00321","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00321","step":20,"template":"cat-file","layer":"text","detail":"line 3: author Agent Harness <harness@local> H +0000 | parent H","cluster":"cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H"}
 {"scenario":"s00321","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00321","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00321","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
@@ -181,6 +190,7 @@
 {"scenario":"s00361","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
 {"scenario":"s00361","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00361","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00361","step":20,"template":"cat-file","layer":"text","detail":"line 3: author Agent Harness <harness@local> H +0000 | parent H","cluster":"cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H"}
 {"scenario":"s00361","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00361","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00361","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
@@ -216,6 +226,7 @@
 {"scenario":"s00393","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
 {"scenario":"s00393","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00393","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00393","step":20,"template":"cat-file","layer":"text","detail":"line 3: author Agent Harness <harness@local> H +0000 | parent H","cluster":"cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H"}
 {"scenario":"s00393","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00393","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00393","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
@@ -241,6 +252,7 @@
 {"scenario":"s00457","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
 {"scenario":"s00457","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00457","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00457","step":20,"template":"cat-file","layer":"text","detail":"line 3: author Agent Harness <harness@local> H +0000 | parent H","cluster":"cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H"}
 {"scenario":"s00457","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00457","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00457","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
@@ -286,6 +298,7 @@
 {"scenario":"s00529","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
 {"scenario":"s00529","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00529","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00529","step":20,"template":"cat-file","layer":"text","detail":"line 3: author Agent Harness <harness@local> H +0000 | parent H","cluster":"cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H"}
 {"scenario":"s00529","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00529","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00529","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
@@ -329,6 +342,7 @@
 {"scenario":"s00593","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
 {"scenario":"s00593","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00593","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00593","step":20,"template":"cat-file","layer":"text","detail":"line 3: author Agent Harness <harness@local> H +0000 | parent H","cluster":"cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H"}
 {"scenario":"s00593","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00593","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00593","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
@@ -355,6 +369,7 @@
 {"scenario":"s00625","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
 {"scenario":"s00625","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00625","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00625","step":20,"template":"cat-file","layer":"text","detail":"line 3: author Agent Harness <harness@local> H +0000 | parent H","cluster":"cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H"}
 {"scenario":"s00625","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00625","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00625","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}
@@ -366,6 +381,7 @@
 {"scenario":"s00633","step":18,"template":"merge","layer":"exit","detail":"mgit 1 () vs git 0 ()","cluster":"merge|exit|1|0"}
 {"scenario":"s00633","step":18,"template":"merge","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"merge|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00633","step":18,"template":"merge","layer":"status:repo","detail":"line 1: AA a.txt | <eof>","cluster":"merge|status:repo|AA a.txt | <eof>"}
+{"scenario":"s00633","step":20,"template":"cat-file","layer":"text","detail":"line 3: author Agent Harness <harness@local> H +0000 | parent H","cluster":"cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H"}
 {"scenario":"s00633","step":21,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00633","step":22,"template":"checkout","layer":"log:repo","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"checkout|log:repo|H readme | H Merge branch 'greet'"}
 {"scenario":"s00633","step":23,"template":"log","layer":"text","detail":"line 1: H readme | H Merge branch 'greet'","cluster":"log|text|line 1: H readme | H Merge branch 'greet'"}

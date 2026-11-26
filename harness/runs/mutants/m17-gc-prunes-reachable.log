@@ -1,5 +1,5 @@
 running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
-done in 136.2s
+done in 142.8s
 
 == run 'mut-m17' ==
 scenarios: 80, failed: 80, divergences: 1440, determinism failures: 0

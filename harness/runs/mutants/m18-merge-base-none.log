@@ -1,10 +1,10 @@
 running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
-done in 150.8s
+done in 166.8s
 
 == run 'mut-m18' ==
-scenarios: 80, failed: 80, divergences: 376, determinism failures: 0
+scenarios: 80, failed: 80, divergences: 392, determinism failures: 0
 mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
-clusters (21):
+clusters (22):
      8x  status|text|line 1: UU a.txt | <eof>  [s00153]
         line 1: UU a.txt | <eof>
     56x  merge|status:repo|AA a.txt | UU a.txt  [s00001]
@@ -47,3 +47,5 @@ clusters (21):
         line 1: H readme | H Merge branch 'greet'
     56x  checkout-ours|status:repo|AA a.txt | UU a.txt  [s00001]
         line 1: AA a.txt | UU a.txt
+    16x  cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H  [s00009]
+        line 3: author Agent Harness <harness@local> H +0000 | parent H

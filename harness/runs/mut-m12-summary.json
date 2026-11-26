@@ -1,8 +1,8 @@
 {
   "label": "mut-m12",
   "total": 80,
-  "scenarios_failed": 5,
-  "divergences": 21,
+  "scenarios_failed": 6,
+  "divergences": 27,
   "determinism_failures": 0,
   "duration_sec": 0.0,
   "git": "git version 2.47.1",
@@ -10,56 +10,81 @@
   "clusters": {
     "add|status:repo|M  run.sh | <eof>": {
       "count": 4,
-      "example": "s00048",
+      "example": "s00136",
       "detail": "line 2: M  run.sh | <eof>"
     },
     "add|status:repo|M  run.sh | A  t.txt": {
-      "count": 1,
-      "example": "s00112",
+      "count": 2,
+      "example": "s00248",
       "detail": "line 1: M  run.sh | A  t.txt"
     },
     "checkout|status:repo|M  run.sh | <eof>": {
-      "count": 2,
-      "example": "s00112",
+      "count": 4,
+      "example": "s00248",
       "detail": "line 1: M  run.sh | <eof>"
     },
     "end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh": {
-      "count": 5,
-      "example": "s00048",
-      "detail": "line 4: 100644 H 0\trun.sh | 100755 H 0\trun.sh"
+      "count": 6,
+      "example": "s00136",
+      "detail": "line 6: 100644 H 0\trun.sh | 100755 H 0\trun.sh"
     },
-    "end|objects:repo|H  | H lib/deep/n.txt": {
+    "end|objects:repo|H  | H": {
+      "count": 1,
+      "example": "s00472",
+      "detail": "line 5: H  | H"
+    },
+    "end|objects:repo|H  | H lib/deep": {
+      "count": 1,
+      "example": "s00168",
+      "detail": "line 1: H  | H lib/deep"
+    },
+    "end|objects:repo|H b.txt | H": {
       "count": 1,
       "example": "s00136",
-      "detail": "line 11: H  | H lib/deep/n.txt"
+      "detail": "line 7: H b.txt | H"
     },
-    "end|objects:repo|H | H ": {
-      "count": 4,
-      "example": "s00048",
-      "detail": "line 10: H | H "
+    "end|objects:repo|H lib | H ": {
+      "count": 1,
+      "example": "s00248",
+      "detail": "line 2: H lib | H "
+    },
+    "end|objects:repo|H r.txt | H": {
+      "count": 1,
+      "example": "s00448",
+      "detail": "line 2: H r.txt | H"
+    },
+    "end|objects:repo|H run.sh | H": {
+      "count": 1,
+      "example": "s00312",
+      "detail": "line 2: H run.sh | H"
+    },
+    "ls-tree|text|line 4: 100644 blob H\trun.sh | 100755 blob H\trun.sh": {
+      "count": 1,
+      "example": "s00168",
+      "detail": "line 4: 100644 blob H\trun.sh | 100755 blob H\trun.sh"
     },
     "reset|status:repo|M  run.sh | <eof>": {
       "count": 4,
-      "example": "s00048",
+      "example": "s00136",
       "detail": "line 1: M  run.sh | <eof>"
     }
   },
   "coverage": {
     "add|linear": {
-      "runs": 416,
-      "fails": 5
+      "runs": 423,
+      "fails": 6
     },
     "branch|linear": {
       "runs": 7,
       "fails": 0
     },
     "cat-file|linear": {
-      "runs": 30,
+      "runs": 58,
       "fails": 0
     },
     "checkout|linear": {
       "runs": 14,
-      "fails": 2
+      "fails": 4
     },
     "commit|linear": {
       "runs": 446,
@@ -67,10 +92,10 @@
     },
     "end|linear": {
       "runs": 0,
-      "fails": 10
+      "fails": 12
     },
     "gc|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "init|linear": {
@@ -78,31 +103,31 @@
       "fails": 0
     },
     "log|linear": {
-      "runs": 165,
+      "runs": 152,
       "fails": 0
     },
     "ls-files|linear": {
-      "runs": 34,
+      "runs": 24,
       "fails": 0
     },
     "ls-tree|linear": {
-      "runs": 72,
-      "fails": 0
+      "runs": 67,
+      "fails": 1
     },
     "merge|linear": {
       "runs": 7,
       "fails": 0
     },
     "mv|linear": {
-      "runs": 20,
+      "runs": 12,
       "fails": 0
     },
     "reflog-expire|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "reset|linear": {
-      "runs": 12,
+      "runs": 14,
       "fails": 4
     },
     "revert|linear": {
@@ -110,15 +135,15 @@
       "fails": 0
     },
     "rm|linear": {
-      "runs": 10,
+      "runs": 11,
       "fails": 0
     },
     "status|linear": {
-      "runs": 30,
+      "runs": 35,
       "fails": 0
     },
     "tag|linear": {
-      "runs": 123,
+      "runs": 128,
       "fails": 0
     }
   }

@@ -93,7 +93,6 @@ impl G {
 
     /// A whitelisted read command, sprinkled into scenarios.
     fn read_probe(&mut self, tracked: &[String]) {
-        let files = tracked.clone();
         let pick = self.rng.below(9);
         match pick {
             0 => self.cmd("log", "repo", &["log", "--oneline"]),
@@ -103,10 +102,10 @@ impl G {
             4 => self.cmd("ls-tree", "repo", &["ls-tree", "HEAD"]),
             5 => self.cmd("ls-tree", "repo", &["ls-tree", "-r", "HEAD"]),
             6 => {
-                if files.is_empty() {
+                if tracked.is_empty() {
                     self.cmd("cat-file", "repo", &["cat-file", "-t", "HEAD"]);
                 } else {
-                    let f = self.rng.pick(&files).clone();
+                    let f = self.rng.pick(tracked).clone();
                     self.cmd(
                         "cat-file",
                         "repo",
@@ -460,7 +459,7 @@ fn packed(mut g: G) -> G {
 pub fn fmt_utc(epoch: i64) -> String {
     let days = epoch.div_euclid(86400);
     let secs = epoch.rem_euclid(86400);
-    let (y, m, d) = civil_from_days(days);
+    let (y, m, d) = mgit::dates::civil_from_days(days);
     format!(
         "{:04}-{:02}-{:02} {:02}:{:02}:{:02}",
         y,
@@ -470,19 +469,6 @@ pub fn fmt_utc(epoch: i64) -> String {
         (secs % 3600) / 60,
         secs % 60
     )
-}
-
-fn civil_from_days(z: i64) -> (i64, u32, u32) {
-    let z = z + 719468;
-    let era = if z >= 0 { z } else { z - 146096 } / 146097;
-    let doe = z - era * 146097;
-    let yoe = (doe - doe / 1460 + doe / 36524 - doe / 146096) / 365;
-    let y = yoe + era * 400;
-    let doy = doe - (365 * yoe + yoe / 4 - yoe / 100);
-    let mp = (5 * doy + 2) / 153;
-    let d = (doy - (153 * mp + 2) / 5 + 1) as u32;
-    let m = if mp < 10 { mp + 3 } else { mp - 9 } as u32;
-    (y + if m <= 2 { 1 } else { 0 }, m, d)
 }
 
 #[cfg(test)]

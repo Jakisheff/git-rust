@@ -1,24 +1,105 @@
 {
   "label": "mut-m09",
   "total": 80,
-  "scenarios_failed": 0,
-  "divergences": 0,
+  "scenarios_failed": 5,
+  "divergences": 25,
   "determinism_failures": 0,
   "duration_sec": 0.0,
   "git": "git version 2.47.1",
   "mgit": "mgit version 0.1.0 (mini git in Rust)",
-  "clusters": {},
+  "clusters": {
+    "add|log:repo|H c1 | H c2": {
+      "count": 3,
+      "example": "s00088",
+      "detail": "line 1: H c1 | H c2"
+    },
+    "add|log:repo|H c3 | H c4": {
+      "count": 1,
+      "example": "s00168",
+      "detail": "line 1: H c3 | H c4"
+    },
+    "add|log:repo|H c5 | H c6": {
+      "count": 1,
+      "example": "s00136",
+      "detail": "line 1: H c5 | H c6"
+    },
+    "commit|log:repo|H c1 | H c2": {
+      "count": 3,
+      "example": "s00088",
+      "detail": "line 2: H c1 | H c2"
+    },
+    "commit|log:repo|H c3 | H c4": {
+      "count": 1,
+      "example": "s00168",
+      "detail": "line 2: H c3 | H c4"
+    },
+    "commit|log:repo|H c5 | H c6": {
+      "count": 1,
+      "example": "s00136",
+      "detail": "line 2: H c5 | H c6"
+    },
+    "end|log:repo|H c1 | H c2": {
+      "count": 3,
+      "example": "s00088",
+      "detail": "line 2: H c1 | H c2"
+    },
+    "end|log:repo|H c3 | H c4": {
+      "count": 1,
+      "example": "s00168",
+      "detail": "line 2: H c3 | H c4"
+    },
+    "end|log:repo|H c5 | H c6": {
+      "count": 1,
+      "example": "s00136",
+      "detail": "line 2: H c5 | H c6"
+    },
+    "end|objects:repo|H lib | H lib.txt": {
+      "count": 1,
+      "example": "s00232",
+      "detail": "line 1: H lib | H lib.txt"
+    },
+    "end|objects:repo|H lib/deep/n.txt | H lib/deep": {
+      "count": 1,
+      "example": "s00168",
+      "detail": "line 1: H lib/deep/n.txt | H lib/deep"
+    },
+    "end|objects:repo|H lib/f.txt | H ": {
+      "count": 1,
+      "example": "s00136",
+      "detail": "line 9: H lib/f.txt | H "
+    },
+    "end|objects:repo|H | H ": {
+      "count": 2,
+      "example": "s00088",
+      "detail": "line 1: H | H "
+    },
+    "reset|log:repo|H c1 | H c2": {
+      "count": 3,
+      "example": "s00088",
+      "detail": "line 1: H c1 | H c2"
+    },
+    "reset|log:repo|H c3 | H c4": {
+      "count": 1,
+      "example": "s00168",
+      "detail": "line 1: H c3 | H c4"
+    },
+    "reset|log:repo|H c5 | H c6": {
+      "count": 1,
+      "example": "s00136",
+      "detail": "line 1: H c5 | H c6"
+    }
+  },
   "coverage": {
     "add|linear": {
-      "runs": 416,
-      "fails": 0
+      "runs": 423,
+      "fails": 5
     },
     "branch|linear": {
       "runs": 7,
       "fails": 0
     },
     "cat-file|linear": {
-      "runs": 30,
+      "runs": 58,
       "fails": 0
     },
     "checkout|linear": {
@@ -27,10 +108,14 @@
     },
     "commit|linear": {
       "runs": 446,
-      "fails": 0
+      "fails": 5
+    },
+    "end|linear": {
+      "runs": 0,
+      "fails": 10
     },
     "gc|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "init|linear": {
@@ -38,15 +123,15 @@
       "fails": 0
     },
     "log|linear": {
-      "runs": 165,
+      "runs": 152,
       "fails": 0
     },
     "ls-files|linear": {
-      "runs": 34,
+      "runs": 24,
       "fails": 0
     },
     "ls-tree|linear": {
-      "runs": 72,
+      "runs": 67,
       "fails": 0
     },
     "merge|linear": {
@@ -54,31 +139,31 @@
       "fails": 0
     },
     "mv|linear": {
-      "runs": 20,
+      "runs": 12,
       "fails": 0
     },
     "reflog-expire|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "reset|linear": {
-      "runs": 12,
-      "fails": 0
+      "runs": 14,
+      "fails": 5
     },
     "revert|linear": {
       "runs": 18,
       "fails": 0
     },
     "rm|linear": {
-      "runs": 10,
+      "runs": 11,
       "fails": 0
     },
     "status|linear": {
-      "runs": 30,
+      "runs": 35,
       "fails": 0
     },
     "tag|linear": {
-      "runs": 123,
+      "runs": 128,
       "fails": 0
     }
   }

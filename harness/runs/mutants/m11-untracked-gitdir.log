@@ -1,9 +1,9 @@
 running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
-done in 140.9s
+done in 135.7s
 
 == run 'mut-m11' ==
-scenarios: 80, failed: 24, divergences: 30, determinism failures: 0
+scenarios: 80, failed: 28, divergences: 35, determinism failures: 0
 mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
 clusters (1):
-    30x  status|text|line 1: ?? .git/HEAD | <eof>  [s00032]
+    35x  status|text|line 1: ?? .git/HEAD | <eof>  [s00040]
         line 1: ?? .git/HEAD | <eof>

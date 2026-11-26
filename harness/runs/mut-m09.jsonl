@@ -1,0 +1,25 @@
+{"scenario":"s00088","step":14,"template":"reset","layer":"log:repo","detail":"line 1: H c1 | H c2","cluster":"reset|log:repo|H c1 | H c2"}
+{"scenario":"s00088","step":16,"template":"add","layer":"log:repo","detail":"line 1: H c1 | H c2","cluster":"add|log:repo|H c1 | H c2"}
+{"scenario":"s00088","step":17,"template":"commit","layer":"log:repo","detail":"line 2: H c1 | H c2","cluster":"commit|log:repo|H c1 | H c2"}
+{"scenario":"s00088","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 2: H c1 | H c2","cluster":"end|log:repo|H c1 | H c2"}
+{"scenario":"s00088","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00136","step":34,"template":"reset","layer":"log:repo","detail":"line 1: H c5 | H c6","cluster":"reset|log:repo|H c5 | H c6"}
+{"scenario":"s00136","step":36,"template":"add","layer":"log:repo","detail":"line 1: H c5 | H c6","cluster":"add|log:repo|H c5 | H c6"}
+{"scenario":"s00136","step":37,"template":"commit","layer":"log:repo","detail":"line 2: H c5 | H c6","cluster":"commit|log:repo|H c5 | H c6"}
+{"scenario":"s00136","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 2: H c5 | H c6","cluster":"end|log:repo|H c5 | H c6"}
+{"scenario":"s00136","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 9: H lib/f.txt | H ","cluster":"end|objects:repo|H lib/f.txt | H "}
+{"scenario":"s00168","step":24,"template":"reset","layer":"log:repo","detail":"line 1: H c3 | H c4","cluster":"reset|log:repo|H c3 | H c4"}
+{"scenario":"s00168","step":26,"template":"add","layer":"log:repo","detail":"line 1: H c3 | H c4","cluster":"add|log:repo|H c3 | H c4"}
+{"scenario":"s00168","step":27,"template":"commit","layer":"log:repo","detail":"line 2: H c3 | H c4","cluster":"commit|log:repo|H c3 | H c4"}
+{"scenario":"s00168","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 2: H c3 | H c4","cluster":"end|log:repo|H c3 | H c4"}
+{"scenario":"s00168","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H lib/deep/n.txt | H lib/deep","cluster":"end|objects:repo|H lib/deep/n.txt | H lib/deep"}
+{"scenario":"s00232","step":15,"template":"reset","layer":"log:repo","detail":"line 1: H c1 | H c2","cluster":"reset|log:repo|H c1 | H c2"}
+{"scenario":"s00232","step":17,"template":"add","layer":"log:repo","detail":"line 1: H c1 | H c2","cluster":"add|log:repo|H c1 | H c2"}
+{"scenario":"s00232","step":18,"template":"commit","layer":"log:repo","detail":"line 2: H c1 | H c2","cluster":"commit|log:repo|H c1 | H c2"}
+{"scenario":"s00232","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 2: H c1 | H c2","cluster":"end|log:repo|H c1 | H c2"}
+{"scenario":"s00232","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H lib | H lib.txt","cluster":"end|objects:repo|H lib | H lib.txt"}
+{"scenario":"s00472","step":14,"template":"reset","layer":"log:repo","detail":"line 1: H c1 | H c2","cluster":"reset|log:repo|H c1 | H c2"}
+{"scenario":"s00472","step":16,"template":"add","layer":"log:repo","detail":"line 1: H c1 | H c2","cluster":"add|log:repo|H c1 | H c2"}
+{"scenario":"s00472","step":17,"template":"commit","layer":"log:repo","detail":"line 2: H c1 | H c2","cluster":"commit|log:repo|H c1 | H c2"}
+{"scenario":"s00472","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 2: H c1 | H c2","cluster":"end|log:repo|H c1 | H c2"}
+{"scenario":"s00472","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 3: H | H ","cluster":"end|objects:repo|H | H "}

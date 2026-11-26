@@ -34,21 +34,7 @@ fn repo_root() -> PathBuf {
         .unwrap_or_else(|| PathBuf::from("."))
 }
 
-fn flag(args: &[String], name: &str) -> Option<String> {
-    for (i, a) in args.iter().enumerate() {
-        if a == name {
-            return args.get(i + 1).cloned();
-        }
-        if let Some(rest) = a.strip_prefix(&format!("{}=", name)) {
-            return Some(rest.to_string());
-        }
-    }
-    None
-}
-
-fn has(args: &[String], name: &str) -> bool {
-    args.iter().any(|a| a == name)
-}
+use mgit::cli::{flag_value, has_flag};
 
 fn sub_args<'a>(args: &'a [String], sub: &str) -> &'a [String] {
     match args.iter().position(|a| a == sub) {
@@ -105,13 +91,13 @@ fn run_cli(args: &[String]) -> Result<i32, String> {
     match args[0].as_str() {
         "generate" => {
             let sub = sub_args(args, "generate");
-            let count: usize = flag(sub, "--count")
+            let count: usize = flag_value(sub, "--count")
                 .and_then(|v| v.parse().ok())
                 .unwrap_or(1000);
-            let seed_start: u64 = flag(sub, "--seed-start")
+            let seed_start: u64 = flag_value(sub, "--seed-start")
                 .and_then(|v| v.parse().ok())
                 .unwrap_or(1000);
-            let out = flag(sub, "--out")
+            let out = flag_value(sub, "--out")
                 .unwrap_or_else(|| root.join("harness/corpus/corpus.jsonl").to_string_lossy().into_owned());
             let scenarios = grammar::generate(count, seed_start);
             Scenario::write_corpus(Path::new(&out), &scenarios)
@@ -121,23 +107,23 @@ fn run_cli(args: &[String]) -> Result<i32, String> {
         }
         "run" => {
             let sub = sub_args(args, "run");
-            let corpus = flag(sub, "--corpus")
+            let corpus = flag_value(sub, "--corpus")
                 .unwrap_or_else(|| root.join("harness/corpus/corpus.jsonl").to_string_lossy().into_owned());
-            let label = flag(sub, "--label").unwrap_or_else(|| "run".to_string());
-            let classes = flag(sub, "--classes")
+            let label = flag_value(sub, "--label").unwrap_or_else(|| "run".to_string());
+            let classes = flag_value(sub, "--classes")
                 .map(|c| c.split(',').map(|s| s.to_string()).collect::<Vec<_>>());
-            let limit: Option<usize> = flag(sub, "--limit").and_then(|v| v.parse().ok());
-            let jobs: usize = flag(sub, "--jobs")
+            let limit: Option<usize> = flag_value(sub, "--limit").and_then(|v| v.parse().ok());
+            let jobs: usize = flag_value(sub, "--jobs")
                 .and_then(|v| v.parse().ok())
                 .unwrap_or_else(|| {
                     std::thread::available_parallelism()
                         .map(|n| n.get())
                         .unwrap_or(4)
                 });
-            let gate = has(sub, "--gate");
+            let gate = has_flag(sub, "--gate");
             let mut scenarios = Scenario::read_corpus(Path::new(&corpus))
                 .map_err(|e| format!("read corpus {}: {}", corpus, e))?;
-            if let Some(id) = flag(sub, "--only") {
+            if let Some(id) = flag_value(sub, "--only") {
                 scenarios.retain(|s| s.id == id);
             }
             if let Some(cls) = &classes {
@@ -155,7 +141,7 @@ fn run_cli(args: &[String]) -> Result<i32, String> {
         }
         "report" => {
             let sub = sub_args(args, "report");
-            let label = flag(sub, "--label").unwrap_or_else(|| "run".to_string());
+            let label = flag_value(sub, "--label").unwrap_or_else(|| "run".to_string());
             let path = root.join(format!("harness/runs/{}-summary.json", label));
             let text = std::fs::read_to_string(&path)
                 .map_err(|e| format!("read {}: {}", path.display(), e))?;
@@ -165,8 +151,8 @@ fn run_cli(args: &[String]) -> Result<i32, String> {
         }
         "matrix" => {
             let sub = sub_args(args, "matrix");
-            let label = flag(sub, "--label").unwrap_or_else(|| "run".to_string());
-            let corpus = flag(sub, "--corpus")
+            let label = flag_value(sub, "--label").unwrap_or_else(|| "run".to_string());
+            let corpus = flag_value(sub, "--corpus")
                 .unwrap_or_else(|| root.join("harness/corpus/corpus.jsonl").to_string_lossy().into_owned());
             let scenarios = Scenario::read_corpus(Path::new(&corpus))
                 .map_err(|e| format!("read corpus: {}", e))?;
@@ -174,7 +160,7 @@ fn run_cli(args: &[String]) -> Result<i32, String> {
             let text = std::fs::read_to_string(&path)
                 .map_err(|e| format!("read {}: {}", path.display(), e))?;
             let summary: Summary = serde_json::from_str(&text).map_err(|e| e.to_string())?;
-            let out = flag(sub, "--out").unwrap_or_else(|| {
+            let out = flag_value(sub, "--out").unwrap_or_else(|| {
                 root.join("parity-matrix.md").to_string_lossy().into_owned()
             });
             write_matrix(&scenarios, &summary, Path::new(&out))?;
@@ -182,8 +168,8 @@ fn run_cli(args: &[String]) -> Result<i32, String> {
         }
         "minimize" => {
             let sub = sub_args(args, "minimize");
-            let id = flag(sub, "--scenario").ok_or("minimize: --scenario is required")?;
-            let corpus = flag(sub, "--corpus")
+            let id = flag_value(sub, "--scenario").ok_or("minimize: --scenario is required")?;
+            let corpus = flag_value(sub, "--corpus")
                 .unwrap_or_else(|| root.join("harness/corpus/corpus.jsonl").to_string_lossy().into_owned());
             let scenarios = Scenario::read_corpus(Path::new(&corpus))
                 .map_err(|e| format!("read corpus: {}", e))?;

@@ -1,25 +1,126 @@
 {
   "label": "mut-m01",
   "total": 80,
-  "scenarios_failed": 0,
-  "divergences": 0,
+  "scenarios_failed": 26,
+  "divergences": 72,
   "determinism_failures": 0,
   "duration_sec": 0.0,
   "git": "git version 2.47.1",
   "mgit": "mgit version 0.1.0 (mini git in Rust)",
-  "clusters": {},
+  "clusters": {
+    "add|status:repo|A  lib.txt | M  lib.txt": {
+      "count": 9,
+      "example": "s00048",
+      "detail": "line 1: A  lib.txt | M  lib.txt"
+    },
+    "cat-file|text|line 2: 040000 tree H\tlib | 100644 blob H\tlib.txt": {
+      "count": 3,
+      "example": "s00048",
+      "detail": "line 2: 040000 tree H\tlib | 100644 blob H\tlib.txt"
+    },
+    "end|fsck:repo|exit 1 vs 0": {
+      "count": 26,
+      "example": "s00008",
+      "detail": "exit 1 vs 0"
+    },
+    "end|objects:repo|H  | H": {
+      "count": 3,
+      "example": "s00184",
+      "detail": "line 2: H  | H"
+    },
+    "end|objects:repo|H  | H a.txt": {
+      "count": 1,
+      "example": "s00296",
+      "detail": "line 1: H  | H a.txt"
+    },
+    "end|objects:repo|H  | H b.txt": {
+      "count": 1,
+      "example": "s00328",
+      "detail": "line 4: H  | H b.txt"
+    },
+    "end|objects:repo|H  | H lib": {
+      "count": 1,
+      "example": "s00176",
+      "detail": "line 2: H  | H lib"
+    },
+    "end|objects:repo|H  | H lib/deep": {
+      "count": 2,
+      "example": "s00008",
+      "detail": "line 5: H  | H lib/deep"
+    },
+    "end|objects:repo|H  | H run.sh": {
+      "count": 1,
+      "example": "s00224",
+      "detail": "line 3: H  | H run.sh"
+    },
+    "end|objects:repo|H lib.txt | H": {
+      "count": 2,
+      "example": "s00024",
+      "detail": "line 2: H lib.txt | H"
+    },
+    "end|objects:repo|H lib/f.txt | H ": {
+      "count": 1,
+      "example": "s00240",
+      "detail": "line 1: H lib/f.txt | H "
+    },
+    "end|objects:repo|H run.sh | H ": {
+      "count": 1,
+      "example": "s00400",
+      "detail": "line 5: H run.sh | H "
+    },
+    "end|objects:repo|H | H ": {
+      "count": 9,
+      "example": "s00096",
+      "detail": "line 1: H | H "
+    },
+    "end|objects:repo|H | H lib.txt": {
+      "count": 1,
+      "example": "s00344",
+      "detail": "line 3: H | H lib.txt"
+    },
+    "end|objects:repo|H | H lib/deep": {
+      "count": 1,
+      "example": "s00576",
+      "detail": "line 1: H | H lib/deep"
+    },
+    "end|objects:repo|H | H r.txt": {
+      "count": 1,
+      "example": "s00136",
+      "detail": "line 2: H | H r.txt"
+    },
+    "end|objects:repo|H | H run.sh": {
+      "count": 1,
+      "example": "s00048",
+      "detail": "line 3: H | H run.sh"
+    },
+    "ls-tree|text|line 1: 040000 tree H\tlib | 100644 blob H\tlib.txt": {
+      "count": 2,
+      "example": "s00240",
+      "detail": "line 1: 040000 tree H\tlib | 100644 blob H\tlib.txt"
+    },
+    "ls-tree|text|line 2: 040000 tree H\tlib | 100644 blob H\tlib.txt": {
+      "count": 5,
+      "example": "s00048",
+      "detail": "line 2: 040000 tree H\tlib | 100644 blob H\tlib.txt"
+    },
+    "ls-tree|text|line 3: 040000 tree H\tlib | 100644 blob H\tlib.txt": {
+      "count": 1,
+      "example": "s00616",
+      "detail": "line 3: 040000 tree H\tlib | 100644 blob H\tlib.txt"
+    }
+  },
   "coverage": {
     "add|linear": {
-      "runs": 416,
-      "fails": 0
+      "runs": 423,
+      "fails": 9
     },
     "branch|linear": {
       "runs": 7,
       "fails": 0
     },
     "cat-file|linear": {
-      "runs": 30,
-      "fails": 0
+      "runs": 58,
+      "fails": 3
     },
     "checkout|linear": {
       "runs": 14,
@@ -29,8 +130,12 @@
       "runs": 446,
       "fails": 0
     },
+    "end|linear": {
+      "runs": 0,
+      "fails": 52
+    },
     "gc|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "init|linear": {
@@ -38,31 +143,31 @@
       "fails": 0
     },
     "log|linear": {
-      "runs": 165,
+      "runs": 152,
       "fails": 0
     },
     "ls-files|linear": {
-      "runs": 34,
+      "runs": 24,
       "fails": 0
     },
     "ls-tree|linear": {
-      "runs": 72,
-      "fails": 0
+      "runs": 67,
+      "fails": 8
     },
     "merge|linear": {
       "runs": 7,
       "fails": 0
     },
     "mv|linear": {
-      "runs": 20,
+      "runs": 12,
       "fails": 0
     },
     "reflog-expire|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "reset|linear": {
-      "runs": 12,
+      "runs": 14,
       "fails": 0
     },
     "revert|linear": {
@@ -70,15 +175,15 @@
       "fails": 0
     },
     "rm|linear": {
-      "runs": 10,
+      "runs": 11,
       "fails": 0
     },
     "status|linear": {
-      "runs": 30,
+      "runs": 35,
       "fails": 0
     },
     "tag|linear": {
-      "runs": 123,
+      "runs": 128,
       "fails": 0
     }
   }

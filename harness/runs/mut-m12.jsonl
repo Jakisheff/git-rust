@@ -1,21 +1,27 @@
-{"scenario":"s00048","step":31,"template":"reset","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"reset|status:repo|M  run.sh | <eof>"}
-{"scenario":"s00048","step":33,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
-{"scenario":"s00048","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: 100644 H 0\trun.sh | 100755 H 0\trun.sh","cluster":"end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh"}
-{"scenario":"s00048","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 10: H | H ","cluster":"end|objects:repo|H | H "}
-{"scenario":"s00112","step":21,"template":"checkout","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"checkout|status:repo|M  run.sh | <eof>"}
-{"scenario":"s00112","step":23,"template":"add","layer":"status:repo","detail":"line 1: M  run.sh | A  t.txt","cluster":"add|status:repo|M  run.sh | A  t.txt"}
-{"scenario":"s00112","step":25,"template":"checkout","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"checkout|status:repo|M  run.sh | <eof>"}
-{"scenario":"s00112","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: 100644 H 0\trun.sh | 100755 H 0\trun.sh","cluster":"end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh"}
-{"scenario":"s00112","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 2: H | H ","cluster":"end|objects:repo|H | H "}
-{"scenario":"s00136","step":33,"template":"reset","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"reset|status:repo|M  run.sh | <eof>"}
-{"scenario":"s00136","step":35,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
-{"scenario":"s00136","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: 100644 H 0\trun.sh | 100755 H 0\trun.sh","cluster":"end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh"}
-{"scenario":"s00136","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 11: H  | H lib/deep/n.txt","cluster":"end|objects:repo|H  | H lib/deep/n.txt"}
+{"scenario":"s00136","step":34,"template":"reset","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"reset|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00136","step":36,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00136","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 6: 100644 H 0\trun.sh | 100755 H 0\trun.sh","cluster":"end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh"}
+{"scenario":"s00136","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 7: H b.txt | H","cluster":"end|objects:repo|H b.txt | H"}
 {"scenario":"s00168","step":24,"template":"reset","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"reset|status:repo|M  run.sh | <eof>"}
 {"scenario":"s00168","step":26,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00168","step":28,"template":"ls-tree","layer":"text","detail":"line 4: 100644 blob H\trun.sh | 100755 blob H\trun.sh","cluster":"ls-tree|text|line 4: 100644 blob H\trun.sh | 100755 blob H\trun.sh"}
 {"scenario":"s00168","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: 100644 H 0\trun.sh | 100755 H 0\trun.sh","cluster":"end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh"}
-{"scenario":"s00168","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 4: H | H ","cluster":"end|objects:repo|H | H "}
-{"scenario":"s00328","step":31,"template":"reset","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"reset|status:repo|M  run.sh | <eof>"}
-{"scenario":"s00328","step":33,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
-{"scenario":"s00328","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: 100644 H 0\trun.sh | 100755 H 0\trun.sh","cluster":"end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh"}
-{"scenario":"s00328","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 7: H | H ","cluster":"end|objects:repo|H | H "}
+{"scenario":"s00168","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | H lib/deep","cluster":"end|objects:repo|H  | H lib/deep"}
+{"scenario":"s00248","step":23,"template":"checkout","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"checkout|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00248","step":25,"template":"add","layer":"status:repo","detail":"line 1: M  run.sh | A  t.txt","cluster":"add|status:repo|M  run.sh | A  t.txt"}
+{"scenario":"s00248","step":27,"template":"checkout","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"checkout|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00248","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 4: 100644 H 0\trun.sh | 100755 H 0\trun.sh","cluster":"end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh"}
+{"scenario":"s00248","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 2: H lib | H ","cluster":"end|objects:repo|H lib | H "}
+{"scenario":"s00312","step":14,"template":"checkout","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"checkout|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00312","step":16,"template":"add","layer":"status:repo","detail":"line 1: M  run.sh | A  t.txt","cluster":"add|status:repo|M  run.sh | A  t.txt"}
+{"scenario":"s00312","step":18,"template":"checkout","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"checkout|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00312","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 2: 100644 H 0\trun.sh | 100755 H 0\trun.sh","cluster":"end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh"}
+{"scenario":"s00312","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 2: H run.sh | H","cluster":"end|objects:repo|H run.sh | H"}
+{"scenario":"s00448","step":13,"template":"reset","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"reset|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00448","step":15,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00448","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 3: 100644 H 0\trun.sh | 100755 H 0\trun.sh","cluster":"end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh"}
+{"scenario":"s00448","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 2: H r.txt | H","cluster":"end|objects:repo|H r.txt | H"}
+{"scenario":"s00472","step":14,"template":"reset","layer":"status:repo","detail":"line 1: M  run.sh | <eof>","cluster":"reset|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00472","step":16,"template":"add","layer":"status:repo","detail":"line 2: M  run.sh | <eof>","cluster":"add|status:repo|M  run.sh | <eof>"}
+{"scenario":"s00472","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 2: 100644 H 0\trun.sh | 100755 H 0\trun.sh","cluster":"end|index:repo|100644 H 0\trun.sh | 100755 H 0\trun.sh"}
+{"scenario":"s00472","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 5: H  | H","cluster":"end|objects:repo|H  | H"}

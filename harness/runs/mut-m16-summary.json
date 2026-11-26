@@ -1,52 +1,27 @@
 {
   "label": "mut-m16",
   "total": 80,
-  "scenarios_failed": 14,
-  "divergences": 18,
+  "scenarios_failed": 7,
+  "divergences": 9,
   "determinism_failures": 0,
   "duration_sec": 0.0,
   "git": "git version 2.47.1",
   "mgit": "mgit version 0.1.0 (mini git in Rust)",
   "clusters": {
-    "log|text|line 1: H c1 | H Revert \"c4\"": {
-      "count": 1,
-      "example": "s00224",
-      "detail": "line 1: H c1 | H Revert \"c4\""
-    },
-    "log|text|line 1: H c1 | H after-reset": {
-      "count": 1,
-      "example": "s00136",
-      "detail": "line 1: H c1 | H after-reset"
-    },
     "log|text|line 1: H c1 | H c2": {
-      "count": 3,
-      "example": "s00256",
+      "count": 2,
+      "example": "s00272",
       "detail": "line 1: H c1 | H c2"
     },
-    "log|text|line 1: H c1 | H c3": {
-      "count": 2,
-      "example": "s00240",
-      "detail": "line 1: H c1 | H c3"
-    },
     "log|text|line 1: H c1 | H c4": {
-      "count": 2,
-      "example": "s00224",
+      "count": 1,
+      "example": "s00240",
       "detail": "line 1: H c1 | H c4"
     },
     "log|text|line 1: H c1 | H c6": {
       "count": 1,
-      "example": "s00464",
+      "example": "s00568",
       "detail": "line 1: H c1 | H c6"
-    },
-    "log|text|line 1: H c1 | H tail": {
-      "count": 1,
-      "example": "s00024",
-      "detail": "line 1: H c1 | H tail"
-    },
-    "log|text|line 1: H c2 | H after-gc": {
-      "count": 1,
-      "example": "s00104",
-      "detail": "line 1: H c2 | H after-gc"
     },
     "log|text|line 1: H c2 | H c3": {
       "count": 1,
@@ -55,33 +30,28 @@
     },
     "log|text|line 1: H c2 | H c4": {
       "count": 1,
-      "example": "s00304",
+      "example": "s00216",
       "detail": "line 1: H c2 | H c4"
     },
-    "log|text|line 1: H c2 | H c5": {
+    "log|text|line 1: H c2 | H c6": {
       "count": 1,
-      "example": "s00344",
-      "detail": "line 1: H c2 | H c5"
-    },
-    "log|text|line 1: H c4 | H Revert \"c6\"": {
-      "count": 1,
-      "example": "s00432",
-      "detail": "line 1: H c4 | H Revert \"c6\""
-    },
-    "log|text|line 1: H c5 | H Revert \"c6\"": {
-      "count": 1,
-      "example": "s00272",
-      "detail": "line 1: H c5 | H Revert \"c6\""
+      "example": "s00328",
+      "detail": "line 1: H c2 | H c6"
     },
     "log|text|line 1: H c5 | H c6": {
       "count": 1,
-      "example": "s00272",
+      "example": "s00152",
       "detail": "line 1: H c5 | H c6"
+    },
+    "log|text|line 1: H c5 | H moved": {
+      "count": 1,
+      "example": "s00152",
+      "detail": "line 1: H c5 | H moved"
     }
   },
   "coverage": {
     "add|linear": {
-      "runs": 416,
+      "runs": 423,
       "fails": 0
     },
     "branch|linear": {
@@ -89,7 +59,7 @@
       "fails": 0
     },
     "cat-file|linear": {
-      "runs": 30,
+      "runs": 58,
       "fails": 0
     },
     "checkout|linear": {
@@ -101,7 +71,7 @@
       "fails": 0
     },
     "gc|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "init|linear": {
@@ -109,15 +79,15 @@
       "fails": 0
     },
     "log|linear": {
-      "runs": 165,
-      "fails": 18
+      "runs": 152,
+      "fails": 9
     },
     "ls-files|linear": {
-      "runs": 34,
+      "runs": 24,
       "fails": 0
     },
     "ls-tree|linear": {
-      "runs": 72,
+      "runs": 67,
       "fails": 0
     },
     "merge|linear": {
@@ -125,15 +95,15 @@
       "fails": 0
     },
     "mv|linear": {
-      "runs": 20,
+      "runs": 12,
       "fails": 0
     },
     "reflog-expire|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "reset|linear": {
-      "runs": 12,
+      "runs": 14,
       "fails": 0
     },
     "revert|linear": {
@@ -141,15 +111,15 @@
       "fails": 0
     },
     "rm|linear": {
-      "runs": 10,
+      "runs": 11,
       "fails": 0
     },
     "status|linear": {
-      "runs": 30,
+      "runs": 35,
       "fails": 0
     },
     "tag|linear": {
-      "runs": 123,
+      "runs": 128,
       "fails": 0
     }
   }

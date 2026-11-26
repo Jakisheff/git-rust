@@ -61,7 +61,7 @@
     "clone|exit|1|0": {
       "count": 80,
       "example": "s00007",
-      "detail": "mgit 1 (mgit: io error: corrupt deflate stream) vs git 0 (Cloning into 'clone'...)"
+      "detail": "mgit 1 (mgit: pack object: inflated size mismatch) vs git 0 (Cloning into 'clone'...)"
     },
     "clone|log:clone|exit 128 vs 0": {
       "count": 80,
@@ -111,7 +111,7 @@
     "log|exit|1|0": {
       "count": 160,
       "example": "s00007",
-      "detail": "mgit 1 (mgit: object not found: e92724245394f7cf71d1d6fd9f8563bbe3edd9ee) vs git 0 ()"
+      "detail": "mgit 1 (mgit: object not found: 1597b01a240241494efa1ec3c3d91be8da6e595f) vs git 0 ()"
     },
     "log|text|line 1: <eof> | H b5": {
       "count": 19,

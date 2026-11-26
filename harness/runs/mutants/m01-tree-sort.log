@@ -1,7 +1,47 @@
 running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
-done in 146.9s
+done in 126.8s
 
 == run 'mut-m01' ==
-scenarios: 80, failed: 0, divergences: 0, determinism failures: 0
+scenarios: 80, failed: 26, divergences: 72, determinism failures: 0
 mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
-clusters: none (clean run)
+clusters (20):
+     1x  ls-tree|text|line 3: 040000 tree H	lib | 100644 blob H	lib.txt  [s00616]
+        line 3: 040000 tree H	lib | 100644 blob H	lib.txt
+     5x  ls-tree|text|line 2: 040000 tree H	lib | 100644 blob H	lib.txt  [s00048]
+        line 2: 040000 tree H	lib | 100644 blob H	lib.txt
+     2x  ls-tree|text|line 1: 040000 tree H	lib | 100644 blob H	lib.txt  [s00240]
+        line 1: 040000 tree H	lib | 100644 blob H	lib.txt
+     1x  end|objects:repo|H | H run.sh  [s00048]
+        line 3: H | H run.sh
+     1x  end|objects:repo|H | H r.txt  [s00136]
+        line 2: H | H r.txt
+     1x  end|objects:repo|H | H lib/deep  [s00576]
+        line 1: H | H lib/deep
+     1x  end|objects:repo|H | H lib.txt  [s00344]
+        line 3: H | H lib.txt
+     9x  end|objects:repo|H | H   [s00096]
+        line 1: H | H 
+     1x  end|objects:repo|H run.sh | H   [s00400]
+        line 5: H run.sh | H 
+     1x  end|objects:repo|H lib/f.txt | H   [s00240]
+        line 1: H lib/f.txt | H 
+     2x  end|objects:repo|H lib.txt | H  [s00024]
+        line 2: H lib.txt | H
+     1x  end|objects:repo|H  | H run.sh  [s00224]
+        line 3: H  | H run.sh
+     2x  end|objects:repo|H  | H lib/deep  [s00008]
+        line 5: H  | H lib/deep
+     1x  end|objects:repo|H  | H lib  [s00176]
+        line 2: H  | H lib
+     1x  end|objects:repo|H  | H b.txt  [s00328]
+        line 4: H  | H b.txt
+     1x  end|objects:repo|H  | H a.txt  [s00296]
+        line 1: H  | H a.txt
+     3x  end|objects:repo|H  | H  [s00184]
+        line 2: H  | H
+    26x  end|fsck:repo|exit 1 vs 0  [s00008]
+        exit 1 vs 0
+     3x  cat-file|text|line 2: 040000 tree H	lib | 100644 blob H	lib.txt  [s00048]
+        line 2: 040000 tree H	lib | 100644 blob H	lib.txt
+     9x  add|status:repo|A  lib.txt | M  lib.txt  [s00048]
+        line 1: A  lib.txt | M  lib.txt

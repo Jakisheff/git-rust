@@ -1,7 +1,15 @@
 running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
-done in 130.9s
+done in 144.9s
 
 == run 'mut-m14' ==
-scenarios: 80, failed: 0, divergences: 0, determinism failures: 0
+scenarios: 80, failed: 28, divergences: 30, determinism failures: 0
 mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
-clusters: none (clean run)
+clusters (4):
+     3x  cat-file|text|line 1: 100644 blob H|lib.txt | 100644 blob H	lib.txt  [s00024]
+        line 1: 100644 blob H|lib.txt | 100644 blob H	lib.txt
+     9x  cat-file|text|line 1: 100644 blob H|b.txt | 100644 blob H	b.txt  [s00000]
+        line 1: 100644 blob H|b.txt | 100644 blob H	b.txt
+    14x  cat-file|text|line 1: 100644 blob H|a.txt | 100644 blob H	a.txt  [s00032]
+        line 1: 100644 blob H|a.txt | 100644 blob H	a.txt
+     4x  cat-file|text|line 1: 040000 tree H|lib | 040000 tree H	lib  [s00104]
+        line 1: 040000 tree H|lib | 040000 tree H	lib

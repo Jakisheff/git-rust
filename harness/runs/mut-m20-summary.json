@@ -2,81 +2,111 @@
   "label": "mut-m20",
   "total": 80,
   "scenarios_failed": 13,
-  "divergences": 31,
+  "divergences": 33,
   "determinism_failures": 0,
   "duration_sec": 0.0,
   "git": "git version 2.47.1",
   "mgit": "mgit version 0.1.0 (mini git in Rust)",
   "clusters": {
     "add|status:repo|?? b.txt | <eof>": {
-      "count": 3,
-      "example": "s00136",
+      "count": 2,
+      "example": "s00064",
       "detail": "line 2: ?? b.txt | <eof>"
     },
-    "add|status:repo|?? lib/deep/ | <eof>": {
-      "count": 2,
-      "example": "s00088",
-      "detail": "line 2: ?? lib/deep/ | <eof>"
+    "add|status:repo|?? lib.txt | <eof>": {
+      "count": 1,
+      "example": "s00232",
+      "detail": "line 2: ?? lib.txt | <eof>"
+    },
+    "add|status:repo|?? lib/ | <eof>": {
+      "count": 1,
+      "example": "s00472",
+      "detail": "line 2: ?? lib/ | <eof>"
     },
     "add|status:repo|?? run.sh | <eof>": {
-      "count": 1,
+      "count": 2,
       "example": "s00016",
       "detail": "line 2: ?? run.sh | <eof>"
     },
     "checkout|status:repo|?? t.txt | <eof>": {
       "count": 7,
-      "example": "s00024",
+      "example": "s00032",
       "detail": "line 1: ?? t.txt | <eof>"
     },
     "commit|status:repo|?? b.txt | <eof>": {
-      "count": 3,
-      "example": "s00136",
+      "count": 2,
+      "example": "s00064",
       "detail": "line 1: ?? b.txt | <eof>"
     },
-    "commit|status:repo|?? lib/deep/ | <eof>": {
-      "count": 2,
-      "example": "s00088",
-      "detail": "line 1: ?? lib/deep/ | <eof>"
+    "commit|status:repo|?? lib.txt | <eof>": {
+      "count": 1,
+      "example": "s00232",
+      "detail": "line 1: ?? lib.txt | <eof>"
+    },
+    "commit|status:repo|?? lib/ | <eof>": {
+      "count": 1,
+      "example": "s00472",
+      "detail": "line 1: ?? lib/ | <eof>"
     },
     "commit|status:repo|?? run.sh | <eof>": {
-      "count": 1,
+      "count": 2,
       "example": "s00016",
       "detail": "line 1: ?? run.sh | <eof>"
     },
     "end|status:repo|?? b.txt | <eof>": {
-      "count": 3,
-      "example": "s00136",
+      "count": 2,
+      "example": "s00064",
       "detail": "line 1: ?? b.txt | <eof>"
     },
-    "end|status:repo|?? lib/deep/ | <eof>": {
-      "count": 2,
-      "example": "s00088",
-      "detail": "line 1: ?? lib/deep/ | <eof>"
+    "end|status:repo|?? lib.txt | <eof>": {
+      "count": 1,
+      "example": "s00232",
+      "detail": "line 1: ?? lib.txt | <eof>"
+    },
+    "end|status:repo|?? lib/ | <eof>": {
+      "count": 1,
+      "example": "s00472",
+      "detail": "line 1: ?? lib/ | <eof>"
     },
     "end|status:repo|?? run.sh | <eof>": {
-      "count": 1,
+      "count": 2,
       "example": "s00016",
       "detail": "line 1: ?? run.sh | <eof>"
     },
     "reset|status:repo|?? b.txt | <eof>": {
-      "count": 3,
-      "example": "s00136",
+      "count": 2,
+      "example": "s00064",
       "detail": "line 1: ?? b.txt | <eof>"
     },
-    "reset|status:repo|?? lib/deep/ | <eof>": {
-      "count": 2,
-      "example": "s00088",
-      "detail": "line 1: ?? lib/deep/ | <eof>"
+    "reset|status:repo|?? lib.txt | <eof>": {
+      "count": 1,
+      "example": "s00232",
+      "detail": "line 1: ?? lib.txt | <eof>"
+    },
+    "reset|status:repo|?? lib/ | <eof>": {
+      "count": 1,
+      "example": "s00472",
+      "detail": "line 1: ?? lib/ | <eof>"
     },
     "reset|status:repo|?? run.sh | <eof>": {
-      "count": 1,
+      "count": 2,
       "example": "s00016",
+      "detail": "line 1: ?? run.sh | <eof>"
+    },
+    "status|text|line 1: ?? b.txt | <eof>": {
+      "count": 1,
+      "example": "s00448",
+      "detail": "line 1: ?? b.txt | <eof>"
+    },
+    "status|text|line 1: ?? run.sh | <eof>": {
+      "count": 1,
+      "example": "s00088",
       "detail": "line 1: ?? run.sh | <eof>"
     }
   },
   "coverage": {
     "add|linear": {
-      "runs": 416,
+      "runs": 423,
       "fails": 6
     },
     "branch|linear": {
@@ -84,7 +114,7 @@
       "fails": 0
     },
     "cat-file|linear": {
-      "runs": 30,
+      "runs": 58,
       "fails": 0
     },
     "checkout|linear": {
@@ -100,7 +130,7 @@
       "fails": 6
     },
     "gc|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "init|linear": {
@@ -108,15 +138,15 @@
       "fails": 0
     },
     "log|linear": {
-      "runs": 165,
+      "runs": 152,
       "fails": 0
     },
     "ls-files|linear": {
-      "runs": 34,
+      "runs": 24,
       "fails": 0
     },
     "ls-tree|linear": {
-      "runs": 72,
+      "runs": 67,
       "fails": 0
     },
     "merge|linear": {
@@ -124,15 +154,15 @@
       "fails": 0
     },
     "mv|linear": {
-      "runs": 20,
+      "runs": 12,
       "fails": 0
     },
     "reflog-expire|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "reset|linear": {
-      "runs": 12,
+      "runs": 14,
       "fails": 6
     },
     "revert|linear": {
@@ -140,15 +170,15 @@
       "fails": 0
     },
     "rm|linear": {
-      "runs": 10,
+      "runs": 11,
       "fails": 0
     },
     "status|linear": {
-      "runs": 30,
-      "fails": 0
+      "runs": 35,
+      "fails": 2
     },
     "tag|linear": {
-      "runs": 123,
+      "runs": 128,
       "fails": 0
     }
   }

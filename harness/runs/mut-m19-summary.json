@@ -2,41 +2,41 @@
   "label": "mut-m19",
   "total": 80,
   "scenarios_failed": 7,
-  "divergences": 22,
+  "divergences": 24,
   "determinism_failures": 0,
   "duration_sec": 0.0,
   "git": "git version 2.47.1",
   "mgit": "mgit version 0.1.0 (mini git in Rust)",
   "clusters": {
-    "end|log:repo|H Merge branch 'cmccn' | H tail": {
+    "end|log:repo|H Merge branch 'aesnrvf' | H tail": {
       "count": 1,
-      "example": "s00112",
-      "detail": "line 1: H Merge branch 'cmccn' | H tail"
+      "example": "s00032",
+      "detail": "line 1: H Merge branch 'aesnrvf' | H tail"
     },
-    "end|log:repo|H Merge branch 'hfv' | H tail": {
+    "end|log:repo|H Merge branch 'huuep' | H tail": {
       "count": 1,
-      "example": "s00280",
-      "detail": "line 1: H Merge branch 'hfv' | H tail"
+      "example": "s00536",
+      "detail": "line 1: H Merge branch 'huuep' | H tail"
     },
-    "end|log:repo|H Merge branch 'kdjq' | H tail": {
+    "end|log:repo|H Merge branch 'jps' | H tail": {
       "count": 1,
-      "example": "s00472",
-      "detail": "line 1: H Merge branch 'kdjq' | H tail"
+      "example": "s00248",
+      "detail": "line 1: H Merge branch 'jps' | H tail"
     },
-    "end|log:repo|H Merge branch 'spg' | H tail": {
+    "end|log:repo|H Merge branch 'kuka' | H tail": {
       "count": 1,
-      "example": "s00336",
-      "detail": "line 1: H Merge branch 'spg' | H tail"
+      "example": "s00056",
+      "detail": "line 1: H Merge branch 'kuka' | H tail"
     },
-    "end|log:repo|H Merge branch 'thd' | H tail": {
+    "end|log:repo|H Merge branch 'snttfn' | H tail": {
       "count": 1,
-      "example": "s00024",
-      "detail": "line 1: H Merge branch 'thd' | H tail"
+      "example": "s00256",
+      "detail": "line 1: H Merge branch 'snttfn' | H tail"
     },
-    "end|log:repo|H Merge branch 'tmv' | H tail": {
+    "end|log:repo|H Merge branch 'tgj' | H tail": {
       "count": 1,
-      "example": "s00576",
-      "detail": "line 1: H Merge branch 'tmv' | H tail"
+      "example": "s00360",
+      "detail": "line 1: H Merge branch 'tgj' | H tail"
     },
     "end|log:repo|H Merge branch 'xsg' | H tail": {
       "count": 1,
@@ -45,58 +45,63 @@
     },
     "end|objects:repo|H | <eof>": {
       "count": 1,
-      "example": "s00312",
+      "example": "s00032",
       "detail": "line 15: H | <eof>"
     },
     "end|objects:repo|H | H ": {
-      "count": 4,
-      "example": "s00024",
-      "detail": "line 5: H | H "
+      "count": 3,
+      "example": "s00248",
+      "detail": "line 16: H | H "
     },
-    "end|objects:repo|H | H a.txt": {
-      "count": 1,
-      "example": "s00576",
-      "detail": "line 5: H | H a.txt"
+    "end|objects:repo|H | H lib.txt": {
+      "count": 3,
+      "example": "s00056",
+      "detail": "line 2: H | H lib.txt"
     },
-    "end|objects:repo|H | H lib": {
+    "log|text|line 1: H Merge branch 'huuep' | H tail": {
       "count": 1,
-      "example": "s00112",
-      "detail": "line 5: H | H lib"
+      "example": "s00536",
+      "detail": "line 1: H Merge branch 'huuep' | H tail"
     },
-    "log|text|line 1: H Merge branch 'thd' | H tail": {
+    "log|text|line 1: H Merge branch 'kuka' | H tail": {
       "count": 1,
-      "example": "s00024",
-      "detail": "line 1: H Merge branch 'thd' | H tail"
+      "example": "s00056",
+      "detail": "line 1: H Merge branch 'kuka' | H tail"
     },
-    "merge|log:repo|H Merge branch 'cmccn' | H tail": {
+    "log|text|line 1: H Merge branch 'xsg' | H tail": {
       "count": 1,
-      "example": "s00112",
-      "detail": "line 1: H Merge branch 'cmccn' | H tail"
+      "example": "s00312",
+      "detail": "line 1: H Merge branch 'xsg' | H tail"
     },
-    "merge|log:repo|H Merge branch 'hfv' | H tail": {
+    "merge|log:repo|H Merge branch 'aesnrvf' | H tail": {
       "count": 1,
-      "example": "s00280",
-      "detail": "line 1: H Merge branch 'hfv' | H tail"
+      "example": "s00032",
+      "detail": "line 1: H Merge branch 'aesnrvf' | H tail"
     },
-    "merge|log:repo|H Merge branch 'kdjq' | H tail": {
+    "merge|log:repo|H Merge branch 'huuep' | H tail": {
       "count": 1,
-      "example": "s00472",
-      "detail": "line 1: H Merge branch 'kdjq' | H tail"
+      "example": "s00536",
+      "detail": "line 1: H Merge branch 'huuep' | H tail"
     },
-    "merge|log:repo|H Merge branch 'spg' | H tail": {
+    "merge|log:repo|H Merge branch 'jps' | H tail": {
       "count": 1,
-      "example": "s00336",
-      "detail": "line 1: H Merge branch 'spg' | H tail"
+      "example": "s00248",
+      "detail": "line 1: H Merge branch 'jps' | H tail"
     },
-    "merge|log:repo|H Merge branch 'thd' | H tail": {
+    "merge|log:repo|H Merge branch 'kuka' | H tail": {
       "count": 1,
-      "example": "s00024",
-      "detail": "line 1: H Merge branch 'thd' | H tail"
+      "example": "s00056",
+      "detail": "line 1: H Merge branch 'kuka' | H tail"
     },
-    "merge|log:repo|H Merge branch 'tmv' | H tail": {
+    "merge|log:repo|H Merge branch 'snttfn' | H tail": {
       "count": 1,
-      "example": "s00576",
-      "detail": "line 1: H Merge branch 'tmv' | H tail"
+      "example": "s00256",
+      "detail": "line 1: H Merge branch 'snttfn' | H tail"
+    },
+    "merge|log:repo|H Merge branch 'tgj' | H tail": {
+      "count": 1,
+      "example": "s00360",
+      "detail": "line 1: H Merge branch 'tgj' | H tail"
     },
     "merge|log:repo|H Merge branch 'xsg' | H tail": {
       "count": 1,
@@ -106,7 +111,7 @@
   },
   "coverage": {
     "add|linear": {
-      "runs": 416,
+      "runs": 423,
       "fails": 0
     },
     "branch|linear": {
@@ -114,7 +119,7 @@
       "fails": 0
     },
     "cat-file|linear": {
-      "runs": 30,
+      "runs": 58,
       "fails": 0
     },
     "checkout|linear": {
@@ -130,7 +135,7 @@
       "fails": 14
     },
     "gc|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "init|linear": {
@@ -138,15 +143,15 @@
       "fails": 0
     },
     "log|linear": {
-      "runs": 165,
-      "fails": 1
+      "runs": 152,
+      "fails": 3
     },
     "ls-files|linear": {
-      "runs": 34,
+      "runs": 24,
       "fails": 0
     },
     "ls-tree|linear": {
-      "runs": 72,
+      "runs": 67,
       "fails": 0
     },
     "merge|linear": {
@@ -154,15 +159,15 @@
       "fails": 7
     },
     "mv|linear": {
-      "runs": 20,
+      "runs": 12,
       "fails": 0
     },
     "reflog-expire|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "reset|linear": {
-      "runs": 12,
+      "runs": 14,
       "fails": 0
     },
     "revert|linear": {
@@ -170,15 +175,15 @@
       "fails": 0
     },
     "rm|linear": {
-      "runs": 10,
+      "runs": 11,
       "fails": 0
     },
     "status|linear": {
-      "runs": 30,
+      "runs": 35,
       "fails": 0
     },
     "tag|linear": {
-      "runs": 123,
+      "runs": 128,
       "fails": 0
     }
   }

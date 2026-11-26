@@ -2,201 +2,221 @@
   "label": "mut-m06",
   "total": 80,
   "scenarios_failed": 80,
-  "divergences": 261,
+  "divergences": 249,
   "determinism_failures": 0,
   "duration_sec": 0.0,
   "git": "git version 2.47.1",
   "mgit": "mgit version 0.1.0 (mini git in Rust)",
   "clusters": {
     "end|log:repo|H Revert \"c2 \" | H Revert \"c2\"": {
-      "count": 6,
-      "example": "s00032",
+      "count": 5,
+      "example": "s00024",
       "detail": "line 1: H Revert \"c2 \" | H Revert \"c2\""
     },
     "end|log:repo|H Revert \"c4 \" | H Revert \"c4\"": {
-      "count": 4,
+      "count": 7,
       "example": "s00000",
       "detail": "line 1: H Revert \"c4 \" | H Revert \"c4\""
     },
     "end|log:repo|H Revert \"c6 \" | H Revert \"c6\"": {
-      "count": 8,
-      "example": "s00096",
+      "count": 6,
+      "example": "s00240",
       "detail": "line 1: H Revert \"c6 \" | H Revert \"c6\""
     },
     "end|objects:repo|H  | H": {
-      "count": 17,
+      "count": 23,
       "example": "s00016",
       "detail": "line 1: H  | H"
     },
     "end|objects:repo|H a.txt | H": {
-      "count": 4,
-      "example": "s00008",
-      "detail": "line 3: H a.txt | H"
+      "count": 1,
+      "example": "s00480",
+      "detail": "line 5: H a.txt | H"
     },
     "end|objects:repo|H b.txt | H": {
       "count": 1,
-      "example": "s00264",
-      "detail": "line 3: H b.txt | H"
+      "example": "s00552",
+      "detail": "line 2: H b.txt | H"
     },
     "end|objects:repo|H lib | H": {
-      "count": 8,
-      "example": "s00208",
-      "detail": "line 4: H lib | H"
+      "count": 4,
+      "example": "s00008",
+      "detail": "line 1: H lib | H"
+    },
+    "end|objects:repo|H lib.txt | H": {
+      "count": 4,
+      "example": "s00024",
+      "detail": "line 1: H lib.txt | H"
     },
     "end|objects:repo|H lib/deep | H": {
       "count": 3,
-      "example": "s00072",
-      "detail": "line 4: H lib/deep | H"
+      "example": "s00240",
+      "detail": "line 5: H lib/deep | H"
+    },
+    "end|objects:repo|H lib/deep/n.txt | H": {
+      "count": 3,
+      "example": "s00208",
+      "detail": "line 3: H lib/deep/n.txt | H"
     },
     "end|objects:repo|H lib/f.txt | H": {
-      "count": 5,
-      "example": "s00112",
-      "detail": "line 15: H lib/f.txt | H"
+      "count": 1,
+      "example": "s00344",
+      "detail": "line 5: H lib/f.txt | H"
+    },
+    "end|objects:repo|H r.txt | H": {
+      "count": 1,
+      "example": "s00136",
+      "detail": "line 1: H r.txt | H"
     },
     "end|objects:repo|H run.sh | H": {
-      "count": 3,
-      "example": "s00256",
-      "detail": "line 4: H run.sh | H"
+      "count": 7,
+      "example": "s00224",
+      "detail": "line 2: H run.sh | H"
     },
     "end|objects:repo|H | H ": {
       "count": 12,
-      "example": "s00048",
+      "example": "s00088",
       "detail": "line 1: H | H "
     },
     "end|objects:repo|H | H a.txt": {
-      "count": 4,
-      "example": "s00096",
-      "detail": "line 2: H | H a.txt"
+      "count": 5,
+      "example": "s00064",
+      "detail": "line 4: H | H a.txt"
     },
     "end|objects:repo|H | H b.txt": {
-      "count": 4,
-      "example": "s00200",
+      "count": 1,
+      "example": "s00600",
       "detail": "line 6: H | H b.txt"
     },
     "end|objects:repo|H | H lib": {
-      "count": 6,
+      "count": 3,
+      "example": "s00176",
+      "detail": "line 3: H | H lib"
+    },
+    "end|objects:repo|H | H lib.txt": {
+      "count": 3,
       "example": "s00000",
-      "detail": "line 5: H | H lib"
+      "detail": "line 1: H | H lib.txt"
     },
     "end|objects:repo|H | H lib/deep": {
-      "count": 3,
-      "example": "s00160",
-      "detail": "line 2: H | H lib/deep"
-    },
-    "end|objects:repo|H | H lib/deep/n.txt": {
-      "count": 4,
-      "example": "s00240",
-      "detail": "line 1: H | H lib/deep/n.txt"
-    },
-    "end|objects:repo|H | H lib/f.txt": {
-      "count": 3,
-      "example": "s00024",
-      "detail": "line 1: H | H lib/f.txt"
+      "count": 2,
+      "example": "s00392",
+      "detail": "line 3: H | H lib/deep"
     },
     "end|objects:repo|H | H r.txt": {
       "count": 1,
-      "example": "s00088",
-      "detail": "line 2: H | H r.txt"
+      "example": "s00448",
+      "detail": "line 3: H | H r.txt"
     },
     "end|objects:repo|H | H run.sh": {
       "count": 2,
-      "example": "s00056",
-      "detail": "line 3: H | H run.sh"
+      "example": "s00168",
+      "detail": "line 12: H | H run.sh"
+    },
+    "end|objects:repo|H | H t.txt": {
+      "count": 1,
+      "example": "s00032",
+      "detail": "line 1: H | H t.txt"
+    },
+    "end|objects:repo|H | H z.txt": {
+      "count": 2,
+      "example": "s00104",
+      "detail": "line 6: H | H z.txt"
     },
     "log|text|line 1: H Revert \"c2 \" | H Revert \"c2\"": {
-      "count": 2,
-      "example": "s00032",
+      "count": 1,
+      "example": "s00400",
       "detail": "line 1: H Revert \"c2 \" | H Revert \"c2\""
     },
     "log|text|line 1: H Revert \"c4 \" | H Revert \"c4\"": {
-      "count": 1,
-      "example": "s00224",
+      "count": 2,
+      "example": "s00528",
       "detail": "line 1: H Revert \"c4 \" | H Revert \"c4\""
     },
     "log|text|line 1: H Revert \"c6 \" | H Revert \"c6\"": {
-      "count": 3,
-      "example": "s00272",
+      "count": 1,
+      "example": "s00488",
       "detail": "line 1: H Revert \"c6 \" | H Revert \"c6\""
     },
     "log|text|line 1: H after-gc  | H after-gc": {
-      "count": 4,
-      "example": "s00104",
+      "count": 2,
+      "example": "s00208",
       "detail": "line 1: H after-gc  | H after-gc"
     },
     "log|text|line 1: H after-reset  | H after-reset": {
-      "count": 5,
-      "example": "s00016",
+      "count": 1,
+      "example": "s00136",
       "detail": "line 1: H after-reset  | H after-reset"
     },
     "log|text|line 1: H c0  | H c0": {
-      "count": 20,
-      "example": "s00016",
+      "count": 14,
+      "example": "s00040",
       "detail": "line 1: H c0  | H c0"
     },
     "log|text|line 1: H c1  | H c1": {
-      "count": 24,
-      "example": "s00056",
+      "count": 25,
+      "example": "s00024",
       "detail": "line 1: H c1  | H c1"
     },
     "log|text|line 1: H c2  | H c2": {
-      "count": 32,
-      "example": "s00016",
+      "count": 37,
+      "example": "s00008",
       "detail": "line 1: H c2  | H c2"
     },
     "log|text|line 1: H c3  | H c3": {
-      "count": 13,
-      "example": "s00048",
+      "count": 9,
+      "example": "s00104",
       "detail": "line 1: H c3  | H c3"
     },
     "log|text|line 1: H c4  | H c4": {
-      "count": 21,
+      "count": 20,
       "example": "s00000",
       "detail": "line 1: H c4  | H c4"
     },
     "log|text|line 1: H c5  | H c5": {
-      "count": 8,
+      "count": 7,
       "example": "s00040",
       "detail": "line 1: H c5  | H c5"
     },
     "log|text|line 1: H c6  | H c6": {
-      "count": 8,
+      "count": 6,
       "example": "s00048",
       "detail": "line 1: H c6  | H c6"
     },
     "log|text|line 1: H moved  | H moved": {
-      "count": 1,
-      "example": "s00496",
+      "count": 2,
+      "example": "s00152",
       "detail": "line 1: H moved  | H moved"
     },
     "log|text|line 1: H rm-a  | H rm-a": {
-      "count": 2,
-      "example": "s00456",
+      "count": 3,
+      "example": "s00320",
       "detail": "line 1: H rm-a  | H rm-a"
     },
     "log|text|line 1: H tail  | H tail": {
-      "count": 1,
-      "example": "s00024",
+      "count": 3,
+      "example": "s00056",
       "detail": "line 1: H tail  | H tail"
     },
     "revert|log:repo|H Revert \"c2 \" | H Revert \"c2\"": {
-      "count": 6,
-      "example": "s00032",
+      "count": 5,
+      "example": "s00024",
       "detail": "line 1: H Revert \"c2 \" | H Revert \"c2\""
     },
     "revert|log:repo|H Revert \"c4 \" | H Revert \"c4\"": {
-      "count": 4,
+      "count": 7,
       "example": "s00000",
       "detail": "line 1: H Revert \"c4 \" | H Revert \"c4\""
     },
     "revert|log:repo|H Revert \"c6 \" | H Revert \"c6\"": {
-      "count": 8,
-      "example": "s00096",
+      "count": 6,
+      "example": "s00240",
       "detail": "line 1: H Revert \"c6 \" | H Revert \"c6\""
     }
   },
   "coverage": {
     "add|linear": {
-      "runs": 416,
+      "runs": 423,
       "fails": 0
     },
     "branch|linear": {
@@ -204,7 +224,7 @@
       "fails": 0
     },
     "cat-file|linear": {
-      "runs": 30,
+      "runs": 58,
       "fails": 0
     },
     "checkout|linear": {
@@ -220,7 +240,7 @@
       "fails": 98
     },
     "gc|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "init|linear": {
@@ -228,15 +248,15 @@
       "fails": 0
     },
     "log|linear": {
-      "runs": 165,
-      "fails": 145
+      "runs": 152,
+      "fails": 133
     },
     "ls-files|linear": {
-      "runs": 34,
+      "runs": 24,
       "fails": 0
     },
     "ls-tree|linear": {
-      "runs": 72,
+      "runs": 67,
       "fails": 0
     },
     "merge|linear": {
@@ -244,15 +264,15 @@
       "fails": 0
     },
     "mv|linear": {
-      "runs": 20,
+      "runs": 12,
       "fails": 0
     },
     "reflog-expire|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "reset|linear": {
-      "runs": 12,
+      "runs": 14,
       "fails": 0
     },
     "revert|linear": {
@@ -260,15 +280,15 @@
       "fails": 18
     },
     "rm|linear": {
-      "runs": 10,
+      "runs": 11,
       "fails": 0
     },
     "status|linear": {
-      "runs": 30,
+      "runs": 35,
       "fails": 0
     },
     "tag|linear": {
-      "runs": 123,
+      "runs": 128,
       "fails": 0
     }
   }

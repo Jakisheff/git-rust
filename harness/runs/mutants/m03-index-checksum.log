@@ -1,87 +1,87 @@
 running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
-done in 131.7s
+done in 134.1s
 
 == run 'mut-m03' ==
-scenarios: 80, failed: 80, divergences: 2015, determinism failures: 79
+scenarios: 80, failed: 80, divergences: 2102, determinism failures: 78
 mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
-clusters (243):
-    86x  tag|replay  [s00024]
+clusters (288):
+    91x  tag|replay  [s00008]
         exit 0 vs 128
-     1x  tag|exit|128|0  [s00440]
+     4x  tag|exit|128|0  [s00224]
         mgit 128 (fatal: your current branch 'main' does not have any commits yet) vs git 0 ()
-    22x  status|replay  [s00032]
+    31x  status|replay  [s00040]
         exit 0 vs 1
-     8x  status|exit|1|0  [s00072]
+     4x  status|exit|1|0  [s00176]
         mgit 1 (mgit: index: checksum mismatch) vs git 0 ()
-    10x  rm|replay  [s00056]
+    11x  rm|replay  [s00072]
         exit 0 vs 1
-    18x  revert|replay  [s00000]
+     1x  revert|status:repo|A  run.sh | <eof>  [s00224]
+        line 1: A  run.sh | <eof>
+    17x  revert|replay  [s00000]
         exit 0 vs 128
-     1x  reset|status:repo|MM run.sh | <eof>  [s00136]
-        line 1: MM run.sh | <eof>
-    12x  reset|replay  [s00016]
+     1x  revert|refs:repo|<eof> | H commit refs/heads/main  [s00224]
+        line 1: <eof> | H commit refs/heads/main
+     1x  revert|log:repo|<eof> | H Revert "c4"  [s00224]
+        line 1: <eof> | H Revert "c4"
+     1x  revert|exit|128|0  [s00224]
+        mgit 128 (fatal: your current branch 'main' does not have any commits yet) vs git 0 ()
+     1x  reset|status:repo|AM b.txt | <eof>  [s00568]
+        line 1: AM b.txt | <eof>
+    14x  reset|replay  [s00016]
         exit 0 vs 128
-     1x  reset|log:repo|H c0 | H c6  [s00136]
-        line 1: H c0 | H c6
-     1x  reset|exit|1|0  [s00136]
-        mgit 1 (mgit: revision a05fa6ae229a8578a1b50f5e89267c494dc67f26 has no parent #1) vs git 0 ()
-     1x  replay|status:repo|R  a.txt -> lib/moved.txt | AM run.sh  [s00344]
-        line 1: R  a.txt -> lib/moved.txt | AM run.sh
-     3x  replay|status:repo|R  a.txt -> lib/moved.txt | AM lib/deep/n.txt  [s00152]
-        line 1: R  a.txt -> lib/moved.txt | AM lib/deep/n.txt
-     1x  replay|status:repo|R  a.txt -> lib/moved.txt | AM b.txt  [s00240]
-        line 1: R  a.txt -> lib/moved.txt | AM b.txt
-     1x  replay|status:repo|R  a.txt -> lib/moved.txt | A  a.txt  [s00080]
-        line 1: R  a.txt -> lib/moved.txt | A  a.txt
-     1x  replay|status:repo|MM run.sh | AM run.sh  [s00136]
-        line 1: MM run.sh | AM run.sh
-     1x  replay|status:repo|M  lib/deep/n.txt | AM a.txt  [s00488]
-        line 1: M  lib/deep/n.txt | AM a.txt
-     1x  replay|status:repo|D  a.txt | AM lib/deep/n.txt  [s00056]
-        line 1: D  a.txt | AM lib/deep/n.txt
-     2x  replay|status:repo|D  a.txt | AM a.txt  [s00288]
-        line 1: D  a.txt | AM a.txt
-     2x  replay|status:repo|D  a.txt | A  lib/deep/n.txt  [s00072]
+     1x  reset|log:repo|H c1 | H c5  [s00568]
+        line 1: H c1 | H c5
+     1x  reset|exit|1|0  [s00568]
+        mgit 1 (mgit: index: checksum mismatch) vs git 0 ()
+     1x  replay|status:repo|R  a.txt -> lib/moved.txt | AM lib/f.txt  [s00432]
+        line 1: R  a.txt -> lib/moved.txt | AM lib/f.txt
+     1x  replay|status:repo|R  a.txt -> lib/moved.txt | AM a.txt  [s00152]
+        line 1: R  a.txt -> lib/moved.txt | AM a.txt
+     1x  replay|status:repo|R  a.txt -> lib/moved.txt | A  lib/deep/n.txt  [s00144]
+        line 1: R  a.txt -> lib/moved.txt | A  lib/deep/n.txt
+     1x  replay|status:repo|R  a.txt -> lib/moved.txt | A  b.txt  [s00176]
+        line 1: R  a.txt -> lib/moved.txt | A  b.txt
+     1x  replay|status:repo|M  lib.txt | AM lib.txt  [s00216]
+        line 1: M  lib.txt | AM lib.txt
+     1x  replay|status:repo|M  b.txt | AM b.txt  [s00328]
+        line 1: M  b.txt | AM b.txt
+     1x  replay|status:repo|D  a.txt | AM run.sh  [s00320]
+        line 1: D  a.txt | AM run.sh
+     2x  replay|status:repo|D  a.txt | AM b.txt  [s00336]
+        line 1: D  a.txt | AM b.txt
+     1x  replay|status:repo|D  a.txt | A  lib/deep/n.txt  [s00072]
         line 1: D  a.txt | A  lib/deep/n.txt
-     2x  replay|status:repo|D  a.txt | A  a.txt  [s00464]
+     1x  replay|status:repo|D  a.txt | A  lib.txt  [s00160]
+        line 1: D  a.txt | A  lib.txt
+     1x  replay|status:repo|D  a.txt | A  b.txt  [s00456]
+        line 1: D  a.txt | A  b.txt
+     1x  replay|status:repo|D  a.txt | A  a.txt  [s00280]
         line 1: D  a.txt | A  a.txt
-     1x  replay|status:repo|AM lib/deep/n.txt | AM lib/f.txt  [s00280]
-        line 1: AM lib/deep/n.txt | AM lib/f.txt
-     1x  replay|status:repo|AM a.txt | A  run.sh  [s00120]
-        line 1: AM a.txt | A  run.sh
-     1x  replay|status:repo|A  t.txt | A  b.txt  [s00336]
-        line 1: A  t.txt | A  b.txt
-     5x  replay|status:repo|<eof> | AM run.sh  [s00160]
+     1x  replay|status:repo|AM lib.txt | A  lib/deep/n.txt  [s00048]
+        line 1: AM lib.txt | A  lib/deep/n.txt
+     1x  replay|status:repo|AM b.txt | AM run.sh  [s00568]
+        line 1: AM b.txt | AM run.sh
+     1x  replay|status:repo|AM b.txt | AM lib.txt  [s00056]
+        line 1: AM b.txt | AM lib.txt
+     7x  replay|status:repo|<eof> | AM run.sh  [s00120]
         line 1: <eof> | AM run.sh
-     4x  replay|status:repo|<eof> | AM lib/f.txt  [s00000]
+     6x  replay|status:repo|<eof> | AM lib/f.txt  [s00040]
         line 1: <eof> | AM lib/f.txt
-     9x  replay|status:repo|<eof> | AM lib/deep/n.txt  [s00048]
+     5x  replay|status:repo|<eof> | AM lib/deep/n.txt  [s00080]
         line 1: <eof> | AM lib/deep/n.txt
-     8x  replay|status:repo|<eof> | AM b.txt  [s00016]
+     8x  replay|status:repo|<eof> | AM lib.txt  [s00000]
+        line 1: <eof> | AM lib.txt
+     6x  replay|status:repo|<eof> | AM b.txt  [s00016]
         line 1: <eof> | AM b.txt
-     6x  replay|status:repo|<eof> | AM a.txt  [s00008]
+     4x  replay|status:repo|<eof> | AM a.txt  [s00064]
         line 1: <eof> | AM a.txt
-     6x  replay|status:repo|<eof> | A  run.sh  [s00184]
+     6x  replay|status:repo|<eof> | A  run.sh  [s00024]
         line 1: <eof> | A  run.sh
-     8x  replay|status:repo|<eof> | A  lib/f.txt  [s00176]
+     2x  replay|status:repo|<eof> | A  lib/f.txt  [s00296]
         line 1: <eof> | A  lib/f.txt
-     1x  replay|status:repo|<eof> | A  lib/deep/n.txt  [s00624]
+     6x  replay|status:repo|<eof> | A  lib/deep/n.txt  [s00112]
         line 1: <eof> | A  lib/deep/n.txt
-     3x  replay|status:repo|<eof> | A  b.txt  [s00024]
+     1x  replay|status:repo|<eof> | A  lib.txt  [s00608]
+        line 1: <eof> | A  lib.txt
+     5x  replay|status:repo|<eof> | A  b.txt  [s00008]
         line 1: <eof> | A  b.txt
-    11x  replay|status:repo|<eof> | A  a.txt  [s00040]
-        line 1: <eof> | A  a.txt
-    76x  replay|refs:repo|H commit refs/heads/main | <eof>  [s00000]
-        line 1: H commit refs/heads/main | <eof>
-     1x  replay|refs:repo|H commit refs/heads/kdjq | <eof>  [s00472]
-        line 1: H commit refs/heads/kdjq | <eof>
-     1x  replay|refs:repo|H commit refs/heads/hfv | <eof>  [s00280]
-        line 1: H commit refs/heads/hfv | <eof>
-     1x  replay|refs:repo|H commit refs/heads/cmccn | <eof>  [s00112]
-        line 1: H commit refs/heads/cmccn | <eof>
-    79x  replay|reflog:repo|exit 0 vs 128  [s00000]
-        exit 0 vs 128
-    24x  replay|objects:repo|H | <eof>  [s00008]
-        line 1: H | <eof>
-     1x  replay|objects:repo|H t.txt | <eof>  [s00112]
-        line 1: H t.txt | <eof>

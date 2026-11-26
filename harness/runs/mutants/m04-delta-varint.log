@@ -1,5 +1,5 @@
 running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
-done in 158.2s
+done in 155.9s
 
 == run 'mut-m04' ==
 scenarios: 80, failed: 80, divergences: 2240, determinism failures: 0
@@ -26,7 +26,7 @@ clusters (31):
     19x  log|text|line 1: <eof> | H b5  [s00023]
         line 1: <eof> | H b5
    160x  log|exit|1|0  [s00007]
-        mgit 1 (mgit: object not found: d6b023499bf89739518c94e000c306364a5e5b85) vs git 0 ()
+        mgit 1 (mgit: object not found: 1e0e3faccc103a903bd99952a4b1874c08c3ff57) vs git 0 ()
     80x  end|status:clone|exit 128 vs 0  [s00007]
         exit 128 vs 0
     80x  end|refs:clone|H commit refs/heads/main | H commit refs/heads/greet  [s00007]

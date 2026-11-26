@@ -2,12 +2,17 @@
   "label": "mut-m18",
   "total": 80,
   "scenarios_failed": 80,
-  "divergences": 376,
+  "divergences": 392,
   "determinism_failures": 0,
   "duration_sec": 0.0,
   "git": "git version 2.47.1",
   "mgit": "mgit version 0.1.0 (mini git in Rust)",
   "clusters": {
+    "cat-file|text|line 3: author Agent Harness <harness@local> H +0000 | parent H": {
+      "count": 16,
+      "example": "s00009",
+      "detail": "line 3: author Agent Harness <harness@local> H +0000 | parent H"
+    },
     "checkout-ours|status:repo|AA a.txt | UU a.txt": {
       "count": 56,
       "example": "s00001",
@@ -121,7 +126,7 @@
     },
     "cat-file|branches": {
       "runs": 43,
-      "fails": 0
+      "fails": 16
     },
     "checkout-b|branches": {
       "runs": 80,

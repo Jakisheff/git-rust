@@ -1,16 +1,37 @@
 {
   "label": "mut-m13",
   "total": 80,
-  "scenarios_failed": 0,
-  "divergences": 0,
+  "scenarios_failed": 20,
+  "divergences": 23,
   "determinism_failures": 0,
   "duration_sec": 0.0,
   "git": "git version 2.47.1",
   "mgit": "mgit version 0.1.0 (mini git in Rust)",
-  "clusters": {},
+  "clusters": {
+    "ls-tree|text|line 1: 40000 tree H\tlib | 040000 tree H\tlib": {
+      "count": 3,
+      "example": "s00072",
+      "detail": "line 1: 40000 tree H\tlib | 040000 tree H\tlib"
+    },
+    "ls-tree|text|line 2: 40000 tree H\tlib | 040000 tree H\tlib": {
+      "count": 11,
+      "example": "s00088",
+      "detail": "line 2: 40000 tree H\tlib | 040000 tree H\tlib"
+    },
+    "ls-tree|text|line 3: 40000 tree H\tlib | 040000 tree H\tlib": {
+      "count": 8,
+      "example": "s00048",
+      "detail": "line 3: 40000 tree H\tlib | 040000 tree H\tlib"
+    },
+    "ls-tree|text|line 4: 40000 tree H\tlib | 040000 tree H\tlib": {
+      "count": 1,
+      "example": "s00616",
+      "detail": "line 4: 40000 tree H\tlib | 040000 tree H\tlib"
+    }
+  },
   "coverage": {
     "add|linear": {
-      "runs": 416,
+      "runs": 423,
       "fails": 0
     },
     "branch|linear": {
@@ -18,7 +39,7 @@
       "fails": 0
     },
     "cat-file|linear": {
-      "runs": 30,
+      "runs": 58,
       "fails": 0
     },
     "checkout|linear": {
@@ -30,7 +51,7 @@
       "fails": 0
     },
     "gc|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "init|linear": {
@@ -38,31 +59,31 @@
       "fails": 0
     },
     "log|linear": {
-      "runs": 165,
+      "runs": 152,
       "fails": 0
     },
     "ls-files|linear": {
-      "runs": 34,
+      "runs": 24,
       "fails": 0
     },
     "ls-tree|linear": {
-      "runs": 72,
-      "fails": 0
+      "runs": 67,
+      "fails": 23
     },
     "merge|linear": {
       "runs": 7,
       "fails": 0
     },
     "mv|linear": {
-      "runs": 20,
+      "runs": 12,
       "fails": 0
     },
     "reflog-expire|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "reset|linear": {
-      "runs": 12,
+      "runs": 14,
       "fails": 0
     },
     "revert|linear": {
@@ -70,15 +91,15 @@
       "fails": 0
     },
     "rm|linear": {
-      "runs": 10,
+      "runs": 11,
       "fails": 0
     },
     "status|linear": {
-      "runs": 30,
+      "runs": 35,
       "fails": 0
     },
     "tag|linear": {
-      "runs": 123,
+      "runs": 128,
       "fails": 0
     }
   }

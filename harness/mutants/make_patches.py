@@ -46,7 +46,7 @@ MUTANTS = [
     ]),
     ("m09-tag-points-to-parent", "src/commands/history.rs", [
         ("    let id = walk::resolve_rev(&repo, &rev)?;\n    let refname = format!(\"refs/tags/{}\", name);",
-         "    let id = walk::resolve_rev(&repo, &rev)?;\n    let id = match odb.read(&id) {\n        Ok(crate::object::Object::Commit(ref c)) if !c.parents.is_empty() => c.parents[0],\n        _ => id,\n    };\n    let refname = format!(\"refs/tags/{}\", name);"),
+         "    let id = walk::resolve_rev(&repo, &rev)?;\n    let id = match repo.odb().read(&id) {\n        Ok(crate::object::Object::Commit(ref c)) if !c.parents.is_empty() => c.parents[0],\n        _ => id,\n    };\n    let refname = format!(\"refs/tags/{}\", name);"),
     ]),
     ("m10-ref-resolution-order", "src/walk.rs", [
         ('        format!("refs/tags/{}", base),\n        format!("refs/heads/{}", base),',

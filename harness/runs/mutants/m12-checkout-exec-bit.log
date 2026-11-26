@@ -1,21 +1,31 @@
 running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
-done in 131.0s
+done in 136.1s
 
 == run 'mut-m12' ==
-scenarios: 80, failed: 5, divergences: 21, determinism failures: 0
+scenarios: 80, failed: 6, divergences: 27, determinism failures: 0
 mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
-clusters (7):
-     4x  reset|status:repo|M  run.sh | <eof>  [s00048]
+clusters (12):
+     4x  reset|status:repo|M  run.sh | <eof>  [s00136]
         line 1: M  run.sh | <eof>
-     4x  end|objects:repo|H | H   [s00048]
-        line 10: H | H 
-     1x  end|objects:repo|H  | H lib/deep/n.txt  [s00136]
-        line 11: H  | H lib/deep/n.txt
-     5x  end|index:repo|100644 H 0	run.sh | 100755 H 0	run.sh  [s00048]
-        line 4: 100644 H 0	run.sh | 100755 H 0	run.sh
-     2x  checkout|status:repo|M  run.sh | <eof>  [s00112]
+     1x  ls-tree|text|line 4: 100644 blob H	run.sh | 100755 blob H	run.sh  [s00168]
+        line 4: 100644 blob H	run.sh | 100755 blob H	run.sh
+     1x  end|objects:repo|H run.sh | H  [s00312]
+        line 2: H run.sh | H
+     1x  end|objects:repo|H r.txt | H  [s00448]
+        line 2: H r.txt | H
+     1x  end|objects:repo|H lib | H   [s00248]
+        line 2: H lib | H 
+     1x  end|objects:repo|H b.txt | H  [s00136]
+        line 7: H b.txt | H
+     1x  end|objects:repo|H  | H lib/deep  [s00168]
+        line 1: H  | H lib/deep
+     1x  end|objects:repo|H  | H  [s00472]
+        line 5: H  | H
+     6x  end|index:repo|100644 H 0	run.sh | 100755 H 0	run.sh  [s00136]
+        line 6: 100644 H 0	run.sh | 100755 H 0	run.sh
+     4x  checkout|status:repo|M  run.sh | <eof>  [s00248]
         line 1: M  run.sh | <eof>
-     1x  add|status:repo|M  run.sh | A  t.txt  [s00112]
+     2x  add|status:repo|M  run.sh | A  t.txt  [s00248]
         line 1: M  run.sh | A  t.txt
-     4x  add|status:repo|M  run.sh | <eof>  [s00048]
+     4x  add|status:repo|M  run.sh | <eof>  [s00136]
         line 2: M  run.sh | <eof>

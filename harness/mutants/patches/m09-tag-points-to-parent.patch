@@ -1,12 +1,12 @@
 diff --git a/src/commands/history.rs b/src/commands/history.rs
-index cfd1a0f..8a34bd6 100644
+index cfd1a0f..5d7ba20 100644
 --- a/src/commands/history.rs
 +++ b/src/commands/history.rs
 @@ -494,6 +494,10 @@ pub fn tag(args: &[String]) -> Result<i32> {
      let name = &pos[0];
      let rev = pos.get(1).cloned().unwrap_or_else(|| "HEAD".to_string());
      let id = walk::resolve_rev(&repo, &rev)?;
-+    let id = match odb.read(&id) {
++    let id = match repo.odb().read(&id) {
 +        Ok(crate::object::Object::Commit(ref c)) if !c.parents.is_empty() => c.parents[0],
 +        _ => id,
 +    };

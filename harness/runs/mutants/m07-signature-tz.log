@@ -1,39 +1,47 @@
 running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
-done in 129.4s
+done in 134.9s
 
 == run 'mut-m07' ==
-scenarios: 80, failed: 78, divergences: 78, determinism failures: 0
+scenarios: 80, failed: 79, divergences: 79, determinism failures: 0
 mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
-clusters (16):
-     1x  end|objects:repo|H | H z.txt  [s00120]
-        line 1: H | H z.txt
-     4x  end|objects:repo|H | H run.sh  [s00080]
-        line 1: H | H run.sh
-     1x  end|objects:repo|H | H r.txt  [s00088]
-        line 2: H | H r.txt
-     4x  end|objects:repo|H | H lib/f.txt  [s00360]
-        line 3: H | H lib/f.txt
-     7x  end|objects:repo|H | H lib  [s00000]
-        line 5: H | H lib
-     5x  end|objects:repo|H | H b.txt  [s00064]
+clusters (20):
+     1x  end|objects:repo|H | H z.txt  [s00208]
+        line 10: H | H z.txt
+     1x  end|objects:repo|H | H run.sh  [s00544]
+        line 4: H | H run.sh
+     2x  end|objects:repo|H | H r.txt  [s00064]
+        line 5: H | H r.txt
+     1x  end|objects:repo|H | H lib/moved.txt  [s00144]
+        line 12: H | H lib/moved.txt
+     3x  end|objects:repo|H | H lib/f.txt  [s00344]
+        line 6: H | H lib/f.txt
+     2x  end|objects:repo|H | H lib/deep/n.txt  [s00328]
+        line 2: H | H lib/deep/n.txt
+     4x  end|objects:repo|H | H lib/deep  [s00008]
+        line 5: H | H lib/deep
+     2x  end|objects:repo|H | H lib.txt  [s00000]
+        line 1: H | H lib.txt
+     5x  end|objects:repo|H | H lib  [s00176]
+        line 3: H | H lib
+     2x  end|objects:repo|H | H b.txt  [s00272]
         line 3: H | H b.txt
-     1x  end|objects:repo|H | H a.txt  [s00560]
+     4x  end|objects:repo|H | H a.txt  [s00296]
         line 1: H | H a.txt
-    17x  end|objects:repo|H | H   [s00024]
-        line 2: H | H 
-     1x  end|objects:repo|H z.txt | H  [s00352]
-        line 5: H z.txt | H
-     2x  end|objects:repo|H run.sh | H  [s00056]
-        line 2: H run.sh | H
-     2x  end|objects:repo|H lib/f.txt | H  [s00136]
-        line 1: H lib/f.txt | H
-     3x  end|objects:repo|H lib/deep | H  [s00240]
-        line 2: H lib/deep | H
-     7x  end|objects:repo|H lib | H  [s00096]
-        line 5: H lib | H
-     1x  end|objects:repo|H b.txt | H  [s00624]
-        line 3: H b.txt | H
-     3x  end|objects:repo|H a.txt | H  [s00320]
-        line 1: H a.txt | H
-    19x  end|objects:repo|H  | H  [s00008]
+    17x  end|objects:repo|H | H   [s00040]
+        line 6: H | H 
+     8x  end|objects:repo|H run.sh | H  [s00072]
+        line 1: H run.sh | H
+     3x  end|objects:repo|H r.txt | H  [s00136]
+        line 1: H r.txt | H
+     1x  end|objects:repo|H lib/deep/n.txt | H  [s00536]
+        line 1: H lib/deep/n.txt | H
+     3x  end|objects:repo|H lib.txt | H  [s00216]
+        line 1: H lib.txt | H
+     3x  end|objects:repo|H lib | H  [s00032]
+        line 9: H lib | H
+     1x  end|objects:repo|H b.txt | H  [s00552]
+        line 2: H b.txt | H
+     1x  end|objects:repo|H a.txt | H  [s00376]
+        line 8: H a.txt | H
+    15x  end|objects:repo|H  | H  [s00016]
         line 1: H  | H

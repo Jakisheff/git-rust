@@ -1,16 +1,16 @@
 {
   "label": "mut-m15",
   "total": 80,
-  "scenarios_failed": 47,
-  "divergences": 69,
+  "scenarios_failed": 50,
+  "divergences": 72,
   "determinism_failures": 0,
   "duration_sec": 0.0,
   "git": "git version 2.47.1",
   "mgit": "mgit version 0.1.0 (mini git in Rust)",
   "clusters": {
     "log|text|line 1: H c0 | <eof>": {
-      "count": 4,
-      "example": "s00032",
+      "count": 6,
+      "example": "s00024",
       "detail": "line 1: H c0 | <eof>"
     },
     "log|text|line 1: H c1 | <eof>": {
@@ -19,33 +19,38 @@
       "detail": "line 1: H c1 | <eof>"
     },
     "log|text|line 1: H c2 | <eof>": {
-      "count": 3,
+      "count": 2,
       "example": "s00144",
       "detail": "line 1: H c2 | <eof>"
     },
     "log|text|line 1: H c3 | <eof>": {
       "count": 4,
-      "example": "s00152",
+      "example": "s00112",
       "detail": "line 1: H c3 | <eof>"
     },
     "log|text|line 1: H c4 | <eof>": {
-      "count": 3,
-      "example": "s00160",
+      "count": 1,
+      "example": "s00200",
       "detail": "line 1: H c4 | <eof>"
     },
     "log|text|line 2: H c0 | <eof>": {
-      "count": 9,
+      "count": 12,
       "example": "s00056",
       "detail": "line 2: H c0 | <eof>"
     },
     "log|text|line 2: H c1 | <eof>": {
-      "count": 8,
+      "count": 10,
       "example": "s00016",
       "detail": "line 2: H c1 | <eof>"
     },
+    "log|text|line 2: H c2 | <eof>": {
+      "count": 2,
+      "example": "s00136",
+      "detail": "line 2: H c2 | <eof>"
+    },
     "log|text|line 2: H c3 | <eof>": {
       "count": 3,
-      "example": "s00000",
+      "example": "s00168",
       "detail": "line 2: H c3 | <eof>"
     },
     "log|text|line 2: H c4 | <eof>": {
@@ -53,65 +58,55 @@
       "example": "s00040",
       "detail": "line 2: H c4 | <eof>"
     },
-    "log|text|line 2: H c5 | <eof>": {
-      "count": 2,
-      "example": "s00048",
-      "detail": "line 2: H c5 | <eof>"
-    },
     "log|text|line 3: H c0 | <eof>": {
-      "count": 5,
-      "example": "s00184",
+      "count": 9,
+      "example": "s00008",
       "detail": "line 3: H c0 | <eof>"
     },
     "log|text|line 3: H c1 | <eof>": {
       "count": 1,
-      "example": "s00408",
+      "example": "s00632",
       "detail": "line 3: H c1 | <eof>"
     },
-    "log|text|line 3: H c2 | <eof>": {
-      "count": 3,
-      "example": "s00152",
-      "detail": "line 3: H c2 | <eof>"
-    },
-    "log|text|line 3: H c3 | <eof>": {
-      "count": 2,
-      "example": "s00152",
-      "detail": "line 3: H c3 | <eof>"
-    },
     "log|text|line 4: H c0 | <eof>": {
-      "count": 3,
+      "count": 1,
       "example": "s00216",
       "detail": "line 4: H c0 | <eof>"
     },
     "log|text|line 4: H c1 | <eof>": {
       "count": 4,
-      "example": "s00112",
+      "example": "s00280",
       "detail": "line 4: H c1 | <eof>"
     },
-    "log|text|line 4: H c3 | <eof>": {
+    "log|text|line 4: H c2 | <eof>": {
       "count": 1,
       "example": "s00320",
-      "detail": "line 4: H c3 | <eof>"
+      "detail": "line 4: H c2 | <eof>"
     },
     "log|text|line 5: H c0 | <eof>": {
       "count": 4,
       "example": "s00040",
       "detail": "line 5: H c0 | <eof>"
     },
-    "log|text|line 6: H c1 | <eof>": {
+    "log|text|line 5: H c1 | <eof>": {
+      "count": 2,
+      "example": "s00096",
+      "detail": "line 5: H c1 | <eof>"
+    },
+    "log|text|line 6: H c0 | <eof>": {
       "count": 1,
-      "example": "s00512",
-      "detail": "line 6: H c1 | <eof>"
+      "example": "s00136",
+      "detail": "line 6: H c0 | <eof>"
     },
     "log|text|line 7: H c0 | <eof>": {
       "count": 1,
-      "example": "s00384",
+      "example": "s00048",
       "detail": "line 7: H c0 | <eof>"
     }
   },
   "coverage": {
     "add|linear": {
-      "runs": 416,
+      "runs": 423,
       "fails": 0
     },
     "branch|linear": {
@@ -119,7 +114,7 @@
       "fails": 0
     },
     "cat-file|linear": {
-      "runs": 30,
+      "runs": 58,
       "fails": 0
     },
     "checkout|linear": {
@@ -131,7 +126,7 @@
       "fails": 0
     },
     "gc|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "init|linear": {
@@ -139,15 +134,15 @@
       "fails": 0
     },
     "log|linear": {
-      "runs": 165,
-      "fails": 69
+      "runs": 152,
+      "fails": 72
     },
     "ls-files|linear": {
-      "runs": 34,
+      "runs": 24,
       "fails": 0
     },
     "ls-tree|linear": {
-      "runs": 72,
+      "runs": 67,
       "fails": 0
     },
     "merge|linear": {
@@ -155,15 +150,15 @@
       "fails": 0
     },
     "mv|linear": {
-      "runs": 20,
+      "runs": 12,
       "fails": 0
     },
     "reflog-expire|linear": {
-      "runs": 13,
+      "runs": 18,
       "fails": 0
     },
     "reset|linear": {
-      "runs": 12,
+      "runs": 14,
       "fails": 0
     },
     "revert|linear": {
@@ -171,15 +166,15 @@
       "fails": 0
     },
     "rm|linear": {
-      "runs": 10,
+      "runs": 11,
       "fails": 0
     },
     "status|linear": {
-      "runs": 30,
+      "runs": 35,
       "fails": 0
     },
     "tag|linear": {
-      "runs": 123,
+      "runs": 128,
       "fails": 0
     }
   }

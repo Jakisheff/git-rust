@@ -1,5 +1,5 @@
 running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
-done in 145.0s
+done in 155.1s
 
 == run 'mut-m05' ==
 scenarios: 80, failed: 80, divergences: 2240, determinism failures: 0
@@ -26,7 +26,7 @@ clusters (31):
     19x  log|text|line 1: <eof> | H b5  [s00023]
         line 1: <eof> | H b5
    160x  log|exit|1|0  [s00007]
-        mgit 1 (mgit: object not found: e92724245394f7cf71d1d6fd9f8563bbe3edd9ee) vs git 0 ()
+        mgit 1 (mgit: object not found: 1597b01a240241494efa1ec3c3d91be8da6e595f) vs git 0 ()
     80x  end|status:clone|exit 128 vs 0  [s00007]
         exit 128 vs 0
     80x  end|refs:clone|H commit refs/heads/main | H commit refs/heads/greet  [s00007]
@@ -46,7 +46,7 @@ clusters (31):
     80x  clone|log:clone|exit 128 vs 0  [s00007]
         exit 128 vs 0
     80x  clone|exit|1|0  [s00007]
-        mgit 1 (mgit: io error: corrupt deflate stream) vs git 0 (Cloning into 'clone'...)
+        mgit 1 (mgit: pack object: inflated size mismatch) vs git 0 (Cloning into 'clone'...)
    160x  checkout|status:clone|exit 128 vs 0  [s00007]
         exit 128 vs 0
    160x  checkout|refs:clone|H commit refs/heads/main | H commit refs/heads/greet  [s00007]

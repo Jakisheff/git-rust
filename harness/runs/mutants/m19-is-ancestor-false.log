@@ -1,45 +1,47 @@
 running 80 scenarios with 8 jobs (mgit: /Users/amir/Downloads/git-rust/target/debug/mgit, git: git version 2.47.1)
-done in 113.3s
+done in 136.7s
 
 == run 'mut-m19' ==
-scenarios: 80, failed: 7, divergences: 22, determinism failures: 0
+scenarios: 80, failed: 7, divergences: 24, determinism failures: 0
 mgit: mgit version 0.1.0 (mini git in Rust) | git version 2.47.1
-clusters (19):
+clusters (20):
      1x  merge|log:repo|H Merge branch 'xsg' | H tail  [s00312]
         line 1: H Merge branch 'xsg' | H tail
-     1x  merge|log:repo|H Merge branch 'tmv' | H tail  [s00576]
-        line 1: H Merge branch 'tmv' | H tail
-     1x  merge|log:repo|H Merge branch 'thd' | H tail  [s00024]
-        line 1: H Merge branch 'thd' | H tail
-     1x  merge|log:repo|H Merge branch 'spg' | H tail  [s00336]
-        line 1: H Merge branch 'spg' | H tail
-     1x  merge|log:repo|H Merge branch 'kdjq' | H tail  [s00472]
-        line 1: H Merge branch 'kdjq' | H tail
-     1x  merge|log:repo|H Merge branch 'hfv' | H tail  [s00280]
-        line 1: H Merge branch 'hfv' | H tail
-     1x  merge|log:repo|H Merge branch 'cmccn' | H tail  [s00112]
-        line 1: H Merge branch 'cmccn' | H tail
-     1x  log|text|line 1: H Merge branch 'thd' | H tail  [s00024]
-        line 1: H Merge branch 'thd' | H tail
-     1x  end|objects:repo|H | H lib  [s00112]
-        line 5: H | H lib
-     1x  end|objects:repo|H | H a.txt  [s00576]
-        line 5: H | H a.txt
-     4x  end|objects:repo|H | H   [s00024]
-        line 5: H | H 
-     1x  end|objects:repo|H | <eof>  [s00312]
+     1x  merge|log:repo|H Merge branch 'tgj' | H tail  [s00360]
+        line 1: H Merge branch 'tgj' | H tail
+     1x  merge|log:repo|H Merge branch 'snttfn' | H tail  [s00256]
+        line 1: H Merge branch 'snttfn' | H tail
+     1x  merge|log:repo|H Merge branch 'kuka' | H tail  [s00056]
+        line 1: H Merge branch 'kuka' | H tail
+     1x  merge|log:repo|H Merge branch 'jps' | H tail  [s00248]
+        line 1: H Merge branch 'jps' | H tail
+     1x  merge|log:repo|H Merge branch 'huuep' | H tail  [s00536]
+        line 1: H Merge branch 'huuep' | H tail
+     1x  merge|log:repo|H Merge branch 'aesnrvf' | H tail  [s00032]
+        line 1: H Merge branch 'aesnrvf' | H tail
+     1x  log|text|line 1: H Merge branch 'xsg' | H tail  [s00312]
+        line 1: H Merge branch 'xsg' | H tail
+     1x  log|text|line 1: H Merge branch 'kuka' | H tail  [s00056]
+        line 1: H Merge branch 'kuka' | H tail
+     1x  log|text|line 1: H Merge branch 'huuep' | H tail  [s00536]
+        line 1: H Merge branch 'huuep' | H tail
+     3x  end|objects:repo|H | H lib.txt  [s00056]
+        line 2: H | H lib.txt
+     3x  end|objects:repo|H | H   [s00248]
+        line 16: H | H 
+     1x  end|objects:repo|H | <eof>  [s00032]
         line 15: H | <eof>
      1x  end|log:repo|H Merge branch 'xsg' | H tail  [s00312]
         line 1: H Merge branch 'xsg' | H tail
-     1x  end|log:repo|H Merge branch 'tmv' | H tail  [s00576]
-        line 1: H Merge branch 'tmv' | H tail
-     1x  end|log:repo|H Merge branch 'thd' | H tail  [s00024]
-        line 1: H Merge branch 'thd' | H tail
-     1x  end|log:repo|H Merge branch 'spg' | H tail  [s00336]
-        line 1: H Merge branch 'spg' | H tail
-     1x  end|log:repo|H Merge branch 'kdjq' | H tail  [s00472]
-        line 1: H Merge branch 'kdjq' | H tail
-     1x  end|log:repo|H Merge branch 'hfv' | H tail  [s00280]
-        line 1: H Merge branch 'hfv' | H tail
-     1x  end|log:repo|H Merge branch 'cmccn' | H tail  [s00112]
-        line 1: H Merge branch 'cmccn' | H tail
+     1x  end|log:repo|H Merge branch 'tgj' | H tail  [s00360]
+        line 1: H Merge branch 'tgj' | H tail
+     1x  end|log:repo|H Merge branch 'snttfn' | H tail  [s00256]
+        line 1: H Merge branch 'snttfn' | H tail
+     1x  end|log:repo|H Merge branch 'kuka' | H tail  [s00056]
+        line 1: H Merge branch 'kuka' | H tail
+     1x  end|log:repo|H Merge branch 'jps' | H tail  [s00248]
+        line 1: H Merge branch 'jps' | H tail
+     1x  end|log:repo|H Merge branch 'huuep' | H tail  [s00536]
+        line 1: H Merge branch 'huuep' | H tail
+     1x  end|log:repo|H Merge branch 'aesnrvf' | H tail  [s00032]
+        line 1: H Merge branch 'aesnrvf' | H tail

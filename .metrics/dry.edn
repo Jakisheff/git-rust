@@ -1,0 +1,32 @@
+{:candidates [
+ {:score 1.0
+  :language "rust"
+  :left {:file "harness/src/grammar.rs", :start-line 42, :end-line 49}
+  :right {:file "harness/src/grammar.rs", :start-line 51, :end-line 58}
+  :left-nodes 162
+  :right-nodes 162}
+ {:score 1.0
+  :language "rust"
+  :left {:file "src/config.rs", :start-line 130, :end-line 155}
+  :right {:file "src/config.rs", :start-line 158, :end-line 183}
+  :left-nodes 472
+  :right-nodes 472}
+ {:score 0.961904761905
+  :language "rust"
+  :left {:file "harness/src/main.rs", :start-line 37, :end-line 47}
+  :right {:file "src/cli.rs", :start-line 96, :end-line 106}
+  :left-nodes 174
+  :right-nodes 176}
+ {:score 0.951807228916
+  :language "rust"
+  :left {:file "harness/src/grammar.rs", :start-line 475, :end-line 486}
+  :right {:file "src/dates.rs", :start-line 26, :end-line 37}
+  :left-nodes 330
+  :right-nodes 332}
+ {:score 0.883116883117
+  :language "rust"
+  :left {:file "harness/src/grammar.rs", :start-line 375, :end-line 395}
+  :right {:file "harness/src/grammar.rs", :start-line 397, :end-line 426}
+  :left-nodes 442
+  :right-nodes 649}
+]}
