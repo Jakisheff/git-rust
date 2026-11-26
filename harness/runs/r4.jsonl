@@ -1,0 +1,1 @@
+{"scenario":"s00007","step":33,"template":"clone","layer":"exit","detail":"mgit 1 (mgit: not a git repository: base) vs git 128 (fatal: repository 'base' does not exist)","cluster":"clone|exit|1|128"}

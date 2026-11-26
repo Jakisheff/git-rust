@@ -1,0 +1,8 @@
+{"scenario":"s00002","step":21,"template":"rebase","layer":"log:repo","detail":"line 2: H base | H g","cluster":"rebase|log:repo|H base | H g"}
+{"scenario":"s00002","step":22,"template":"checkout-ours","layer":"log:repo","detail":"line 2: H base | H g","cluster":"checkout-ours|log:repo|H base | H g"}
+{"scenario":"s00002","step":23,"template":"add","layer":"log:repo","detail":"line 2: H base | H g","cluster":"add|log:repo|H base | H g"}
+{"scenario":"s00007","step":33,"template":"clone","layer":"exit","detail":"mgit 1 vs git 128","cluster":"clone|exit|1|128"}
+{"scenario":"s00010","step":21,"template":"rebase","layer":"log:repo","detail":"line 2: H base | H g","cluster":"rebase|log:repo|H base | H g"}
+{"scenario":"s00010","step":22,"template":"checkout-ours","layer":"log:repo","detail":"line 2: H base | H g","cluster":"checkout-ours|log:repo|H base | H g"}
+{"scenario":"s00010","step":23,"template":"add","layer":"log:repo","detail":"line 2: H base | H g","cluster":"add|log:repo|H base | H g"}
+{"scenario":"s00015","step":30,"template":"clone","layer":"exit","detail":"mgit 1 vs git 128","cluster":"clone|exit|1|128"}

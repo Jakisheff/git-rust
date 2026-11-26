@@ -1,0 +1,13 @@
+diff --git a/src/worktree.rs b/src/worktree.rs
+index 93aefce..9aa5efe 100644
+--- a/src/worktree.rs
++++ b/src/worktree.rs
+@@ -41,7 +41,7 @@ pub fn write_file(workdir: &Path, path: &[u8], mode: u32, content: &[u8]) -> Res
+     #[cfg(unix)]
+     {
+         use std::os::unix::fs::PermissionsExt;
+-        let perms = if mode == MODE_EXECUTABLE { 0o755 } else { 0o644 };
++        let perms = 0o644;
+         fs::set_permissions(&abs, fs::Permissions::from_mode(perms))?;
+     }
+     Ok(())

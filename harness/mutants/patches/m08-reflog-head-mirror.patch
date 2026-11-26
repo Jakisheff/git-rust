@@ -1,0 +1,13 @@
+diff --git a/src/refs.rs b/src/refs.rs
+index f82d2b3..a310da9 100644
+--- a/src/refs.rs
++++ b/src/refs.rs
+@@ -96,7 +96,7 @@ pub fn update_ref(
+     atomic_write(&gitdir.join(name), format!("{}\n", id).as_bytes())?;
+     append_reflog(gitdir, name, old, id, log_msg, committer);
+     if let Ok(Head::Branch(h)) = head_target(gitdir) {
+-        if h == name {
++        if false {
+             append_reflog(gitdir, "HEAD", old, id, log_msg, committer);
+         }
+     }

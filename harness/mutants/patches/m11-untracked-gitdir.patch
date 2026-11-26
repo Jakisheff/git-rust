@@ -1,0 +1,13 @@
+diff --git a/src/worktree.rs b/src/worktree.rs
+index 93aefce..f3fe738 100644
+--- a/src/worktree.rs
++++ b/src/worktree.rs
+@@ -261,7 +261,7 @@ fn collect_untracked(
+     for e in fs::read_dir(dir)? {
+         let e = e?;
+         let name = e.file_name();
+-        if name == ".git" {
++        if name == ".never-git" {
+             continue;
+         }
+         let p = e.path();

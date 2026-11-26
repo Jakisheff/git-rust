@@ -1,0 +1,3 @@
+{"scenario":"s00002","step":21,"template":"rebase","layer":"log:repo","detail":"line 2: H base | H g","cluster":"rebase|log:repo|H base | H g"}
+{"scenario":"s00002","step":22,"template":"checkout-ours","layer":"log:repo","detail":"line 2: H base | H g","cluster":"checkout-ours|log:repo|H base | H g"}
+{"scenario":"s00002","step":23,"template":"add","layer":"log:repo","detail":"line 2: H base | H g","cluster":"add|log:repo|H base | H g"}

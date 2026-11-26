@@ -1,0 +1,926 @@
+{
+  "label": "full1",
+  "total": 1000,
+  "scenarios_failed": 117,
+  "divergences": 690,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "add|log:repo|H orphan | <eof>": {
+      "count": 9,
+      "example": "s00107",
+      "detail": "line 1: H orphan | <eof>"
+    },
+    "add|refs:repo|H commit refs/heads/dqf | <eof>": {
+      "count": 1,
+      "example": "s00659",
+      "detail": "line 1: H commit refs/heads/dqf | <eof>"
+    },
+    "add|refs:repo|H commit refs/heads/main | <eof>": {
+      "count": 7,
+      "example": "s00107",
+      "detail": "line 1: H commit refs/heads/main | <eof>"
+    },
+    "add|refs:repo|H commit refs/heads/tqsxx | <eof>": {
+      "count": 1,
+      "example": "s00475",
+      "detail": "line 1: H commit refs/heads/tqsxx | <eof>"
+    },
+    "branch|exit|0|128": {
+      "count": 13,
+      "example": "s00059",
+      "detail": "mgit 0 () vs git 128 (fatal: not a valid object name: 'main')"
+    },
+    "branch|log:repo|H orphan | <eof>": {
+      "count": 13,
+      "example": "s00059",
+      "detail": "line 1: H orphan | <eof>"
+    },
+    "branch|refs:repo|H commit refs/heads/bysvnzr | <eof>": {
+      "count": 1,
+      "example": "s00827",
+      "detail": "line 1: H commit refs/heads/bysvnzr | <eof>"
+    },
+    "branch|refs:repo|H commit refs/heads/cdjw | <eof>": {
+      "count": 1,
+      "example": "s00435",
+      "detail": "line 1: H commit refs/heads/cdjw | <eof>"
+    },
+    "branch|refs:repo|H commit refs/heads/dqf | <eof>": {
+      "count": 1,
+      "example": "s00659",
+      "detail": "line 1: H commit refs/heads/dqf | <eof>"
+    },
+    "branch|refs:repo|H commit refs/heads/dzaaqs | <eof>": {
+      "count": 1,
+      "example": "s00083",
+      "detail": "line 1: H commit refs/heads/dzaaqs | <eof>"
+    },
+    "branch|refs:repo|H commit refs/heads/fbqgwhx | <eof>": {
+      "count": 1,
+      "example": "s00371",
+      "detail": "line 1: H commit refs/heads/fbqgwhx | <eof>"
+    },
+    "branch|refs:repo|H commit refs/heads/ffk | <eof>": {
+      "count": 1,
+      "example": "s00411",
+      "detail": "line 1: H commit refs/heads/ffk | <eof>"
+    },
+    "branch|refs:repo|H commit refs/heads/gpkkv | <eof>": {
+      "count": 1,
+      "example": "s00667",
+      "detail": "line 1: H commit refs/heads/gpkkv | <eof>"
+    },
+    "branch|refs:repo|H commit refs/heads/main | <eof>": {
+      "count": 6,
+      "example": "s00059",
+      "detail": "line 1: H commit refs/heads/main | <eof>"
+    },
+    "cat-file|exit|1|128": {
+      "count": 2,
+      "example": "s00344",
+      "detail": "mgit 1 (mgit: path 'a.txt' not found) vs git 128 (fatal: path 'a.txt' does not exist in 'HEAD')"
+    },
+    "checkout-b|log:repo|H orphan | <eof>": {
+      "count": 16,
+      "example": "s00035",
+      "detail": "line 1: H orphan | <eof>"
+    },
+    "checkout-b|refs:repo|H commit refs/heads/bpjhfan | <eof>": {
+      "count": 1,
+      "example": "s00715",
+      "detail": "line 1: H commit refs/heads/bpjhfan | <eof>"
+    },
+    "checkout-b|refs:repo|H commit refs/heads/bysvnzr | <eof>": {
+      "count": 1,
+      "example": "s00827",
+      "detail": "line 1: H commit refs/heads/bysvnzr | <eof>"
+    },
+    "checkout-b|refs:repo|H commit refs/heads/cdjw | <eof>": {
+      "count": 1,
+      "example": "s00435",
+      "detail": "line 1: H commit refs/heads/cdjw | <eof>"
+    },
+    "checkout-b|refs:repo|H commit refs/heads/cvkqqg | <eof>": {
+      "count": 1,
+      "example": "s00355",
+      "detail": "line 1: H commit refs/heads/cvkqqg | <eof>"
+    },
+    "checkout-b|refs:repo|H commit refs/heads/dawx | <eof>": {
+      "count": 1,
+      "example": "s00419",
+      "detail": "line 1: H commit refs/heads/dawx | <eof>"
+    },
+    "checkout-b|refs:repo|H commit refs/heads/dqf | <eof>": {
+      "count": 1,
+      "example": "s00659",
+      "detail": "line 1: H commit refs/heads/dqf | <eof>"
+    },
+    "checkout-b|refs:repo|H commit refs/heads/eba | <eof>": {
+      "count": 1,
+      "example": "s00499",
+      "detail": "line 1: H commit refs/heads/eba | <eof>"
+    },
+    "checkout-b|refs:repo|H commit refs/heads/fadj | <eof>": {
+      "count": 1,
+      "example": "s00395",
+      "detail": "line 1: H commit refs/heads/fadj | <eof>"
+    },
+    "checkout-b|refs:repo|H commit refs/heads/gpkkv | <eof>": {
+      "count": 1,
+      "example": "s00667",
+      "detail": "line 1: H commit refs/heads/gpkkv | <eof>"
+    },
+    "checkout-b|refs:repo|H commit refs/heads/gzmu | <eof>": {
+      "count": 1,
+      "example": "s00395",
+      "detail": "line 1: H commit refs/heads/gzmu | <eof>"
+    },
+    "checkout-b|refs:repo|H commit refs/heads/main | <eof>": {
+      "count": 4,
+      "example": "s00035",
+      "detail": "line 1: H commit refs/heads/main | <eof>"
+    },
+    "checkout-b|refs:repo|H commit refs/heads/wdkpx | <eof>": {
+      "count": 1,
+      "example": "s00067",
+      "detail": "line 1: H commit refs/heads/wdkpx | <eof>"
+    },
+    "checkout-b|status:repo|?? u.txt | <eof>": {
+      "count": 2,
+      "example": "s00091",
+      "detail": "line 1: ?? u.txt | <eof>"
+    },
+    "checkout|log:repo|H orphan | <eof>": {
+      "count": 26,
+      "example": "s00067",
+      "detail": "line 1: H orphan | <eof>"
+    },
+    "checkout|refs:repo|H commit refs/heads/cbmue | <eof>": {
+      "count": 1,
+      "example": "s00283",
+      "detail": "line 1: H commit refs/heads/cbmue | <eof>"
+    },
+    "checkout|refs:repo|H commit refs/heads/cdjw | <eof>": {
+      "count": 2,
+      "example": "s00435",
+      "detail": "line 1: H commit refs/heads/cdjw | <eof>"
+    },
+    "checkout|refs:repo|H commit refs/heads/dqf | <eof>": {
+      "count": 2,
+      "example": "s00659",
+      "detail": "line 1: H commit refs/heads/dqf | <eof>"
+    },
+    "checkout|refs:repo|H commit refs/heads/eba | <eof>": {
+      "count": 1,
+      "example": "s00499",
+      "detail": "line 1: H commit refs/heads/eba | <eof>"
+    },
+    "checkout|refs:repo|H commit refs/heads/main | <eof>": {
+      "count": 15,
+      "example": "s00107",
+      "detail": "line 1: H commit refs/heads/main | <eof>"
+    },
+    "checkout|refs:repo|H commit refs/heads/ttsmp | <eof>": {
+      "count": 1,
+      "example": "s00499",
+      "detail": "line 1: H commit refs/heads/ttsmp | <eof>"
+    },
+    "checkout|refs:repo|H commit refs/heads/wdkpx | <eof>": {
+      "count": 1,
+      "example": "s00067",
+      "detail": "line 1: H commit refs/heads/wdkpx | <eof>"
+    },
+    "checkout|status:repo| M src/treebuild.rs |  M src/walk.rs": {
+      "count": 1,
+      "example": "s00055",
+      "detail": "line 11:  M src/treebuild.rs |  M src/walk.rs"
+    },
+    "checkout|status:repo|<eof> | ?? harness/mutants/run.sh": {
+      "count": 1,
+      "example": "s00559",
+      "detail": "line 73: <eof> | ?? harness/mutants/run.sh"
+    },
+    "checkout|status:repo|?? u.txt | <eof>": {
+      "count": 7,
+      "example": "s00091",
+      "detail": "line 1: ?? u.txt | <eof>"
+    },
+    "clone|status:repo| M src/index.rs |  M src/main.rs": {
+      "count": 1,
+      "example": "s00055",
+      "detail": "line 10:  M src/index.rs |  M src/main.rs"
+    },
+    "commit|exit|0|1": {
+      "count": 50,
+      "example": "s00035",
+      "detail": "mgit 0 () vs git 1 ()"
+    },
+    "commit|log:repo|H orphan | <eof>": {
+      "count": 62,
+      "example": "s00035",
+      "detail": "line 1: H orphan | <eof>"
+    },
+    "commit|refs:repo|H commit refs/heads/ayetx | <eof>": {
+      "count": 1,
+      "example": "s00771",
+      "detail": "line 1: H commit refs/heads/ayetx | <eof>"
+    },
+    "commit|refs:repo|H commit refs/heads/cbmue | <eof>": {
+      "count": 1,
+      "example": "s00283",
+      "detail": "line 1: H commit refs/heads/cbmue | <eof>"
+    },
+    "commit|refs:repo|H commit refs/heads/ffk | <eof>": {
+      "count": 2,
+      "example": "s00411",
+      "detail": "line 1: H commit refs/heads/ffk | <eof>"
+    },
+    "commit|refs:repo|H commit refs/heads/gnbj | <eof>": {
+      "count": 1,
+      "example": "s00899",
+      "detail": "line 1: H commit refs/heads/gnbj | <eof>"
+    },
+    "commit|refs:repo|H commit refs/heads/gpkkv | <eof>": {
+      "count": 1,
+      "example": "s00667",
+      "detail": "line 1: H commit refs/heads/gpkkv | <eof>"
+    },
+    "commit|refs:repo|H commit refs/heads/main | <eof>": {
+      "count": 50,
+      "example": "s00035",
+      "detail": "line 1: H commit refs/heads/main | <eof>"
+    },
+    "commit|refs:repo|H commit refs/heads/tqsxx | <eof>": {
+      "count": 1,
+      "example": "s00475",
+      "detail": "line 1: H commit refs/heads/tqsxx | <eof>"
+    },
+    "commit|refs:repo|H commit refs/heads/ttsmp | <eof>": {
+      "count": 1,
+      "example": "s00499",
+      "detail": "line 1: H commit refs/heads/ttsmp | <eof>"
+    },
+    "commit|refs:repo|H commit refs/heads/wdkpx | <eof>": {
+      "count": 1,
+      "example": "s00067",
+      "detail": "line 1: H commit refs/heads/wdkpx | <eof>"
+    },
+    "commit|status:repo|?? u.txt | <eof>": {
+      "count": 2,
+      "example": "s00283",
+      "detail": "line 1: ?? u.txt | <eof>"
+    },
+    "end|fsck:repo|exit 0 vs 2": {
+      "count": 37,
+      "example": "s00051",
+      "detail": "exit 0 vs 2"
+    },
+    "end|log:repo|H orphan | <eof>": {
+      "count": 50,
+      "example": "s00035",
+      "detail": "line 1: H orphan | <eof>"
+    },
+    "end|objects:repo|H  | <eof>": {
+      "count": 35,
+      "example": "s00035",
+      "detail": "line 1: H  | <eof>"
+    },
+    "end|objects:repo|H  | H": {
+      "count": 2,
+      "example": "s00107",
+      "detail": "line 2: H  | H"
+    },
+    "end|objects:repo|H | <eof>": {
+      "count": 13,
+      "example": "s00059",
+      "detail": "line 1: H | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/ayetx | <eof>": {
+      "count": 1,
+      "example": "s00771",
+      "detail": "line 1: H commit refs/heads/ayetx | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/bpjhfan | <eof>": {
+      "count": 1,
+      "example": "s00715",
+      "detail": "line 1: H commit refs/heads/bpjhfan | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/bysvnzr | <eof>": {
+      "count": 1,
+      "example": "s00827",
+      "detail": "line 1: H commit refs/heads/bysvnzr | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/cbmue | <eof>": {
+      "count": 1,
+      "example": "s00283",
+      "detail": "line 1: H commit refs/heads/cbmue | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/cdjw | <eof>": {
+      "count": 1,
+      "example": "s00435",
+      "detail": "line 1: H commit refs/heads/cdjw | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/cvkqqg | <eof>": {
+      "count": 1,
+      "example": "s00355",
+      "detail": "line 1: H commit refs/heads/cvkqqg | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/dawx | <eof>": {
+      "count": 1,
+      "example": "s00419",
+      "detail": "line 1: H commit refs/heads/dawx | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/dqf | <eof>": {
+      "count": 1,
+      "example": "s00659",
+      "detail": "line 1: H commit refs/heads/dqf | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/dzaaqs | <eof>": {
+      "count": 1,
+      "example": "s00083",
+      "detail": "line 1: H commit refs/heads/dzaaqs | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/eba | <eof>": {
+      "count": 1,
+      "example": "s00499",
+      "detail": "line 1: H commit refs/heads/eba | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/fadj | <eof>": {
+      "count": 1,
+      "example": "s00395",
+      "detail": "line 1: H commit refs/heads/fadj | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/fbqgwhx | <eof>": {
+      "count": 1,
+      "example": "s00371",
+      "detail": "line 1: H commit refs/heads/fbqgwhx | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/ffk | <eof>": {
+      "count": 1,
+      "example": "s00411",
+      "detail": "line 1: H commit refs/heads/ffk | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/gnbj | <eof>": {
+      "count": 1,
+      "example": "s00899",
+      "detail": "line 1: H commit refs/heads/gnbj | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/gpkkv | <eof>": {
+      "count": 1,
+      "example": "s00667",
+      "detail": "line 1: H commit refs/heads/gpkkv | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/main | <eof>": {
+      "count": 31,
+      "example": "s00035",
+      "detail": "line 1: H commit refs/heads/main | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/tqsxx | <eof>": {
+      "count": 1,
+      "example": "s00475",
+      "detail": "line 1: H commit refs/heads/tqsxx | <eof>"
+    },
+    "end|refs:repo|H commit refs/heads/wdkpx | <eof>": {
+      "count": 1,
+      "example": "s00067",
+      "detail": "line 1: H commit refs/heads/wdkpx | <eof>"
+    },
+    "end|status:repo|<eof> | ?? harness/mutants/run.sh": {
+      "count": 1,
+      "example": "s00183",
+      "detail": "line 73: <eof> | ?? harness/mutants/run.sh"
+    },
+    "end|status:repo|?? u.txt | <eof>": {
+      "count": 8,
+      "example": "s00091",
+      "detail": "line 1: ?? u.txt | <eof>"
+    },
+    "end|status:repo|A  harness/src/oracle.rs | AM harness/src/oracle.rs": {
+      "count": 1,
+      "example": "s00063",
+      "detail": "line 62: A  harness/src/oracle.rs | AM harness/src/oracle.rs"
+    },
+    "log|exit|0|128": {
+      "count": 15,
+      "example": "s00059",
+      "detail": "mgit 0 () vs git 128 (fatal: your current branch 'main' does not have any commits yet)"
+    },
+    "log|text|line 1: <eof> | H c0": {
+      "count": 5,
+      "example": "s00296",
+      "detail": "line 1: <eof> | H c0"
+    },
+    "log|text|line 1: <eof> | H c1": {
+      "count": 4,
+      "example": "s00480",
+      "detail": "line 1: <eof> | H c1"
+    },
+    "log|text|line 1: <eof> | H c2": {
+      "count": 2,
+      "example": "s00032",
+      "detail": "line 1: <eof> | H c2"
+    },
+    "log|text|line 1: <eof> | H c5": {
+      "count": 2,
+      "example": "s00040",
+      "detail": "line 1: <eof> | H c5"
+    },
+    "log|text|line 1: <eof> | H c6": {
+      "count": 1,
+      "example": "s00240",
+      "detail": "line 1: <eof> | H c6"
+    },
+    "log|text|line 1: H orphan | <eof>": {
+      "count": 36,
+      "example": "s00059",
+      "detail": "line 1: H orphan | <eof>"
+    },
+    "log|text|line 2: <eof> | H c0": {
+      "count": 3,
+      "example": "s00128",
+      "detail": "line 2: <eof> | H c0"
+    },
+    "log|text|line 2: <eof> | H c2": {
+      "count": 3,
+      "example": "s00408",
+      "detail": "line 2: <eof> | H c2"
+    },
+    "log|text|line 2: <eof> | H c3": {
+      "count": 1,
+      "example": "s00152",
+      "detail": "line 2: <eof> | H c3"
+    },
+    "log|text|line 2: H orphan | <eof>": {
+      "count": 1,
+      "example": "s00243",
+      "detail": "line 2: H orphan | <eof>"
+    },
+    "log|text|line 3: <eof> | H c0": {
+      "count": 5,
+      "example": "s00120",
+      "detail": "line 3: <eof> | H c0"
+    },
+    "log|text|line 3: <eof> | H c1": {
+      "count": 2,
+      "example": "s00216",
+      "detail": "line 3: <eof> | H c1"
+    },
+    "log|text|line 4: <eof> | H c0": {
+      "count": 5,
+      "example": "s00104",
+      "detail": "line 4: <eof> | H c0"
+    },
+    "log|text|line 4: <eof> | H c1": {
+      "count": 2,
+      "example": "s00688",
+      "detail": "line 4: <eof> | H c1"
+    },
+    "log|text|line 5: <eof> | H c0": {
+      "count": 2,
+      "example": "s00864",
+      "detail": "line 5: <eof> | H c0"
+    },
+    "replay|status:repo|<eof> | ?? harness/mutants/run.sh": {
+      "count": 1,
+      "example": "s00183",
+      "detail": "line 73: <eof> | ?? harness/mutants/run.sh"
+    },
+    "replay|status:repo|?? harness/mutants/patches/m08-reflog-head-mirror.patch | ??": {
+      "count": 1,
+      "example": "s00951",
+      "detail": "line 73: ?? harness/mutants/patches/m08-reflog-head-mirror.patch | ?? AGENTS.md"
+    },
+    "replay|status:repo|A  harness/src/oracle.rs | AM harness/src/oracle.rs": {
+      "count": 1,
+      "example": "s00063",
+      "detail": "line 62: A  harness/src/oracle.rs | AM harness/src/oracle.rs"
+    },
+    "reset|log:repo|H orphan | <eof>": {
+      "count": 25,
+      "example": "s00067",
+      "detail": "line 1: H orphan | <eof>"
+    },
+    "reset|refs:repo|H commit refs/heads/bysvnzr | <eof>": {
+      "count": 3,
+      "example": "s00827",
+      "detail": "line 1: H commit refs/heads/bysvnzr | <eof>"
+    },
+    "reset|refs:repo|H commit refs/heads/cvkqqg | <eof>": {
+      "count": 2,
+      "example": "s00355",
+      "detail": "line 1: H commit refs/heads/cvkqqg | <eof>"
+    },
+    "reset|refs:repo|H commit refs/heads/gzmu | <eof>": {
+      "count": 1,
+      "example": "s00395",
+      "detail": "line 1: H commit refs/heads/gzmu | <eof>"
+    },
+    "reset|refs:repo|H commit refs/heads/main | <eof>": {
+      "count": 16,
+      "example": "s00099",
+      "detail": "line 1: H commit refs/heads/main | <eof>"
+    },
+    "reset|refs:repo|H commit refs/heads/ttsmp | <eof>": {
+      "count": 1,
+      "example": "s00499",
+      "detail": "line 1: H commit refs/heads/ttsmp | <eof>"
+    },
+    "reset|refs:repo|H commit refs/heads/wdkpx | <eof>": {
+      "count": 1,
+      "example": "s00067",
+      "detail": "line 1: H commit refs/heads/wdkpx | <eof>"
+    },
+    "reset|status:repo|?? u.txt | <eof>": {
+      "count": 9,
+      "example": "s00091",
+      "detail": "line 1: ?? u.txt | <eof>"
+    },
+    "status|text|line 1: ?? u.txt | <eof>": {
+      "count": 9,
+      "example": "s00091",
+      "detail": "line 1: ?? u.txt | <eof>"
+    },
+    "tag|exit|0|128": {
+      "count": 12,
+      "example": "s00131",
+      "detail": "mgit 0 () vs git 128 (fatal: Failed to resolve 'HEAD' as a valid ref.)"
+    }
+  },
+  "coverage": {
+    "add|branches": {
+      "runs": 797,
+      "fails": 0
+    },
+    "add|detached": {
+      "runs": 500,
+      "fails": 0
+    },
+    "add|gcreflog": {
+      "runs": 625,
+      "fails": 0
+    },
+    "add|linear": {
+      "runs": 679,
+      "fails": 0
+    },
+    "add|rebase": {
+      "runs": 750,
+      "fails": 0
+    },
+    "add|remote": {
+      "runs": 625,
+      "fails": 0
+    },
+    "add|unborn": {
+      "runs": 45,
+      "fails": 18
+    },
+    "branch|linear": {
+      "runs": 21,
+      "fails": 0
+    },
+    "branch|unborn": {
+      "runs": 69,
+      "fails": 39
+    },
+    "cat-file|branches": {
+      "runs": 70,
+      "fails": 0
+    },
+    "cat-file|linear": {
+      "runs": 51,
+      "fails": 2
+    },
+    "cat-file|packed": {
+      "runs": 125,
+      "fails": 0
+    },
+    "checkout-b|branches": {
+      "runs": 125,
+      "fails": 0
+    },
+    "checkout-b|rebase": {
+      "runs": 125,
+      "fails": 0
+    },
+    "checkout-b|remote": {
+      "runs": 125,
+      "fails": 0
+    },
+    "checkout-b|unborn": {
+      "runs": 55,
+      "fails": 33
+    },
+    "checkout-ours|branches": {
+      "runs": 86,
+      "fails": 0
+    },
+    "checkout-ours|rebase": {
+      "runs": 250,
+      "fails": 0
+    },
+    "checkout|branches": {
+      "runs": 265,
+      "fails": 0
+    },
+    "checkout|detached": {
+      "runs": 366,
+      "fails": 0
+    },
+    "checkout|linear": {
+      "runs": 42,
+      "fails": 0
+    },
+    "checkout|packed": {
+      "runs": 250,
+      "fails": 2
+    },
+    "checkout|rebase": {
+      "runs": 375,
+      "fails": 0
+    },
+    "checkout|remote": {
+      "runs": 250,
+      "fails": 0
+    },
+    "checkout|unborn": {
+      "runs": 93,
+      "fails": 56
+    },
+    "clone-bare|remote": {
+      "runs": 125,
+      "fails": 0
+    },
+    "clone|packed": {
+      "runs": 125,
+      "fails": 1
+    },
+    "clone|remote": {
+      "runs": 125,
+      "fails": 0
+    },
+    "commit|branches": {
+      "runs": 797,
+      "fails": 0
+    },
+    "commit|detached": {
+      "runs": 500,
+      "fails": 0
+    },
+    "commit|gcreflog": {
+      "runs": 625,
+      "fails": 0
+    },
+    "commit|linear": {
+      "runs": 719,
+      "fails": 0
+    },
+    "commit|rebase": {
+      "runs": 625,
+      "fails": 0
+    },
+    "commit|remote": {
+      "runs": 625,
+      "fails": 0
+    },
+    "commit|unborn": {
+      "runs": 70,
+      "fails": 173
+    },
+    "end|packed": {
+      "runs": 0,
+      "fails": 2
+    },
+    "end|unborn": {
+      "runs": 0,
+      "fails": 193
+    },
+    "fetch|remote": {
+      "runs": 125,
+      "fails": 0
+    },
+    "gc|gcreflog": {
+      "runs": 125,
+      "fails": 0
+    },
+    "gc|linear": {
+      "runs": 21,
+      "fails": 0
+    },
+    "init|branches": {
+      "runs": 125,
+      "fails": 0
+    },
+    "init|detached": {
+      "runs": 125,
+      "fails": 0
+    },
+    "init|gcreflog": {
+      "runs": 125,
+      "fails": 0
+    },
+    "init|linear": {
+      "runs": 125,
+      "fails": 0
+    },
+    "init|rebase": {
+      "runs": 125,
+      "fails": 0
+    },
+    "init|remote": {
+      "runs": 125,
+      "fails": 0
+    },
+    "init|unborn": {
+      "runs": 125,
+      "fails": 0
+    },
+    "log|branches": {
+      "runs": 125,
+      "fails": 0
+    },
+    "log|detached": {
+      "runs": 250,
+      "fails": 0
+    },
+    "log|gcreflog": {
+      "runs": 125,
+      "fails": 0
+    },
+    "log|linear": {
+      "runs": 268,
+      "fails": 37
+    },
+    "log|packed": {
+      "runs": 250,
+      "fails": 0
+    },
+    "log|rebase": {
+      "runs": 125,
+      "fails": 0
+    },
+    "log|remote": {
+      "runs": 250,
+      "fails": 0
+    },
+    "log|unborn": {
+      "runs": 145,
+      "fails": 52
+    },
+    "ls-files|linear": {
+      "runs": 52,
+      "fails": 0
+    },
+    "ls-files|packed": {
+      "runs": 125,
+      "fails": 0
+    },
+    "ls-files|unborn": {
+      "runs": 87,
+      "fails": 0
+    },
+    "ls-tree|branches": {
+      "runs": 125,
+      "fails": 0
+    },
+    "ls-tree|linear": {
+      "runs": 119,
+      "fails": 0
+    },
+    "ls-tree|packed": {
+      "runs": 125,
+      "fails": 0
+    },
+    "merge|branches": {
+      "runs": 125,
+      "fails": 0
+    },
+    "merge|linear": {
+      "runs": 21,
+      "fails": 0
+    },
+    "merge|rebase": {
+      "runs": 250,
+      "fails": 0
+    },
+    "merge|remote": {
+      "runs": 125,
+      "fails": 0
+    },
+    "mv|linear": {
+      "runs": 24,
+      "fails": 0
+    },
+    "pull|remote": {
+      "runs": 125,
+      "fails": 0
+    },
+    "push|remote": {
+      "runs": 250,
+      "fails": 0
+    },
+    "rebase-continue|rebase": {
+      "runs": 125,
+      "fails": 0
+    },
+    "rebase|rebase": {
+      "runs": 125,
+      "fails": 0
+    },
+    "reflog-expire|gcreflog": {
+      "runs": 125,
+      "fails": 0
+    },
+    "reflog-expire|linear": {
+      "runs": 21,
+      "fails": 0
+    },
+    "remote-add|remote": {
+      "runs": 250,
+      "fails": 0
+    },
+    "remote-v|remote": {
+      "runs": 125,
+      "fails": 0
+    },
+    "replay|packed": {
+      "runs": 0,
+      "fails": 3
+    },
+    "reset|gcreflog": {
+      "runs": 125,
+      "fails": 0
+    },
+    "reset|linear": {
+      "runs": 18,
+      "fails": 0
+    },
+    "reset|rebase": {
+      "runs": 125,
+      "fails": 0
+    },
+    "reset|unborn": {
+      "runs": 142,
+      "fails": 58
+    },
+    "revert|gcreflog": {
+      "runs": 125,
+      "fails": 0
+    },
+    "revert|linear": {
+      "runs": 25,
+      "fails": 0
+    },
+    "rm|linear": {
+      "runs": 16,
+      "fails": 0
+    },
+    "status|branches": {
+      "runs": 125,
+      "fails": 0
+    },
+    "status|detached": {
+      "runs": 125,
+      "fails": 0
+    },
+    "status|gcreflog": {
+      "runs": 125,
+      "fails": 0
+    },
+    "status|linear": {
+      "runs": 43,
+      "fails": 0
+    },
+    "status|packed": {
+      "runs": 125,
+      "fails": 0
+    },
+    "status|unborn": {
+      "runs": 199,
+      "fails": 9
+    },
+    "tag|branches": {
+      "runs": 70,
+      "fails": 0
+    },
+    "tag|detached": {
+      "runs": 125,
+      "fails": 0
+    },
+    "tag|gcreflog": {
+      "runs": 375,
+      "fails": 0
+    },
+    "tag|linear": {
+      "runs": 206,
+      "fails": 0
+    },
+    "tag|unborn": {
+      "runs": 144,
+      "fails": 12
+    }
+  }
+}

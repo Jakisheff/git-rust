@@ -1,0 +1,45 @@
+{
+  "label": "fix3-s00296",
+  "total": 1,
+  "scenarios_failed": 0,
+  "divergences": 0,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {},
+  "coverage": {
+    "add|linear": {
+      "runs": 5,
+      "fails": 0
+    },
+    "commit|linear": {
+      "runs": 5,
+      "fails": 0
+    },
+    "init|linear": {
+      "runs": 1,
+      "fails": 0
+    },
+    "log|linear": {
+      "runs": 3,
+      "fails": 0
+    },
+    "ls-files|linear": {
+      "runs": 1,
+      "fails": 0
+    },
+    "revert|linear": {
+      "runs": 1,
+      "fails": 0
+    },
+    "status|linear": {
+      "runs": 2,
+      "fails": 0
+    },
+    "tag|linear": {
+      "runs": 1,
+      "fails": 0
+    }
+  }
+}

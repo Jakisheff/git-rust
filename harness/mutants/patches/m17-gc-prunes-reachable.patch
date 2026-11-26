@@ -1,0 +1,13 @@
+diff --git a/src/commands/plumbing.rs b/src/commands/plumbing.rs
+index a2cee08..f03c937 100644
+--- a/src/commands/plumbing.rs
++++ b/src/commands/plumbing.rs
+@@ -210,7 +210,7 @@ pub fn gc(args: &[String]) -> Result<i32> {
+ 
+     let mut removed = 0usize;
+     for id in odb.loose_ids()? {
+-        if !live.contains(&id) {
++        if true {
+             let hex = id.to_hex();
+             let path = odb.dir.join(&hex[..2]).join(&hex[2..]);
+             if std::fs::remove_file(&path).is_ok() {

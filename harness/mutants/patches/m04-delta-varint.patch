@@ -1,0 +1,13 @@
+diff --git a/src/pack.rs b/src/pack.rs
+index 472f078..83381c2 100644
+--- a/src/pack.rs
++++ b/src/pack.rs
+@@ -289,7 +289,7 @@ fn read_size_varint(d: &[u8], pos: &mut usize) -> Result<u64> {
+         let b = d[*pos];
+         *pos += 1;
+         v |= ((b & 0x7f) as u64) << shift;
+-        shift += 7;
++        shift += 8;
+         if b & 0x80 == 0 {
+             break;
+         }

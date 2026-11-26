@@ -1,0 +1,14 @@
+diff --git a/src/walk.rs b/src/walk.rs
+index f86353d..37c63d5 100644
+--- a/src/walk.rs
++++ b/src/walk.rs
+@@ -161,8 +161,8 @@ fn resolve_base(repo: &Repo, base: &str) -> Result<ObjectId> {
+     let candidates = [
+         base.to_string(),
+         format!("refs/{}", base),
+-        format!("refs/tags/{}", base),
+         format!("refs/heads/{}", base),
++        format!("refs/tags/{}", base),
+         format!("refs/remotes/{}", base),
+         format!("refs/remotes/{}/HEAD", base),
+     ];

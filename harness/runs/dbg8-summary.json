@@ -1,0 +1,82 @@
+{
+  "label": "dbg8",
+  "total": 1,
+  "scenarios_failed": 1,
+  "divergences": 8,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "commit|exit|0|1": {
+      "count": 1,
+      "example": "s00008",
+      "detail": "mgit 0 vs git 1"
+    },
+    "commit|log:repo|H moved | H c2": {
+      "count": 1,
+      "example": "s00008",
+      "detail": "line 1: H moved | H c2"
+    },
+    "end|index:repo|100644 H 0\tlib/moved.txt | 100644 H 0\ta.txt": {
+      "count": 1,
+      "example": "s00008",
+      "detail": "line 1: 100644 H 0\tlib/moved.txt | 100644 H 0\ta.txt"
+    },
+    "end|log:repo|H moved | H c2": {
+      "count": 1,
+      "example": "s00008",
+      "detail": "line 1: H moved | H c2"
+    },
+    "end|objects:repo|H tree 37 | H commit 209": {
+      "count": 1,
+      "example": "s00008",
+      "detail": "line 1: H tree 37 | H commit 209"
+    },
+    "ls-tree|text|line 1: 100644 blob H\tlib/moved.txt | 100644 blob H\ta.txt": {
+      "count": 1,
+      "example": "s00008",
+      "detail": "line 1: 100644 blob H\tlib/moved.txt | 100644 blob H\ta.txt"
+    },
+    "mv|exit|0|128": {
+      "count": 1,
+      "example": "s00008",
+      "detail": "mgit 0 vs git 128"
+    },
+    "mv|status:repo|R  a.txt -> lib/moved.txt | <eof>": {
+      "count": 1,
+      "example": "s00008",
+      "detail": "line 1: R  a.txt -> lib/moved.txt | <eof>"
+    }
+  },
+  "coverage": {
+    "add|linear": {
+      "runs": 3,
+      "fails": 0
+    },
+    "commit|linear": {
+      "runs": 4,
+      "fails": 2
+    },
+    "end|linear": {
+      "runs": 0,
+      "fails": 3
+    },
+    "init|linear": {
+      "runs": 1,
+      "fails": 0
+    },
+    "ls-tree|linear": {
+      "runs": 2,
+      "fails": 1
+    },
+    "mv|linear": {
+      "runs": 1,
+      "fails": 2
+    },
+    "tag|linear": {
+      "runs": 1,
+      "fails": 0
+    }
+  }
+}

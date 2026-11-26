@@ -1,0 +1,15 @@
+diff --git a/src/walk.rs b/src/walk.rs
+index f86353d..e882986 100644
+--- a/src/walk.rs
++++ b/src/walk.rs
+@@ -213,8 +213,8 @@ impl Ord for QItem {
+     fn cmp(&self, other: &Self) -> std::cmp::Ordering {
+         // Max-heap by committer time; ties broken by insertion order (older first
+         // out, matching git's "newest first, FIFO for equal times").
+-        self.time
+-            .cmp(&other.time)
++        other.time
++            .cmp(&self.time)
+             .then(other.seq.cmp(&self.seq))
+     }
+ }

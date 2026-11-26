@@ -1,0 +1,81 @@
+{
+  "label": "dbg",
+  "total": 1,
+  "scenarios_failed": 1,
+  "divergences": 3,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "checkout-ours|status:repo|A  lib/greeter.txt | UU a.txt": {
+      "count": 1,
+      "example": "s00001",
+      "detail": "line 1: A  lib/greeter.txt | UU a.txt"
+    },
+    "end|fsck:repo|<eof> | dangling tree H": {
+      "count": 1,
+      "example": "s00001",
+      "detail": "line 1: <eof> | dangling tree H"
+    },
+    "end|objects:repo|H tree 66 | H tree 133": {
+      "count": 1,
+      "example": "s00001",
+      "detail": "line 10: H tree 66 | H tree 133"
+    }
+  },
+  "coverage": {
+    "add|branches": {
+      "runs": 7,
+      "fails": 0
+    },
+    "cat-file|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "checkout-b|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "checkout-ours|branches": {
+      "runs": 1,
+      "fails": 1
+    },
+    "checkout|branches": {
+      "runs": 3,
+      "fails": 0
+    },
+    "commit|branches": {
+      "runs": 7,
+      "fails": 0
+    },
+    "end|branches": {
+      "runs": 0,
+      "fails": 2
+    },
+    "init|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "log|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "ls-tree|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "merge|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "status|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "tag|branches": {
+      "runs": 1,
+      "fails": 0
+    }
+  }
+}

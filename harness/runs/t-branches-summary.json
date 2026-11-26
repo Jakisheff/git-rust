@@ -1,0 +1,61 @@
+{
+  "label": "t-branches",
+  "total": 1,
+  "scenarios_failed": 0,
+  "divergences": 0,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {},
+  "coverage": {
+    "add|branches": {
+      "runs": 7,
+      "fails": 0
+    },
+    "cat-file|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "checkout-b|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "checkout-ours|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "checkout|branches": {
+      "runs": 3,
+      "fails": 0
+    },
+    "commit|branches": {
+      "runs": 7,
+      "fails": 0
+    },
+    "init|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "log|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "ls-tree|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "merge|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "status|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "tag|branches": {
+      "runs": 1,
+      "fails": 0
+    }
+  }
+}

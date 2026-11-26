@@ -1,0 +1,690 @@
+{"scenario":"s00032","step":12,"template":"log","layer":"text","detail":"line 1: <eof> | H c2","cluster":"log|text|line 1: <eof> | H c2"}
+{"scenario":"s00035","step":4,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00035","step":4,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00035","step":4,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00035","step":5,"template":"checkout-b","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout-b|log:repo|H orphan | <eof>"}
+{"scenario":"s00035","step":5,"template":"checkout-b","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout-b|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00035","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00035","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00035","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00040","step":25,"template":"log","layer":"text","detail":"line 1: <eof> | H c5","cluster":"log|text|line 1: <eof> | H c5"}
+{"scenario":"s00051","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00055","step":30,"template":"clone","layer":"status:repo","detail":"line 10:  M src/index.rs |  M src/main.rs","cluster":"clone|status:repo| M src/index.rs |  M src/main.rs"}
+{"scenario":"s00055","step":35,"template":"checkout","layer":"status:repo","detail":"line 11:  M src/treebuild.rs |  M src/walk.rs","cluster":"checkout|status:repo| M src/treebuild.rs |  M src/walk.rs"}
+{"scenario":"s00059","step":2,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00059","step":2,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00059","step":2,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00059","step":3,"template":"branch","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: not a valid object name: 'main')","cluster":"branch|exit|0|128"}
+{"scenario":"s00059","step":3,"template":"branch","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"branch|log:repo|H orphan | <eof>"}
+{"scenario":"s00059","step":3,"template":"branch","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"branch|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00059","step":4,"template":"log","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: your current branch 'main' does not have any commits yet)","cluster":"log|exit|0|128"}
+{"scenario":"s00059","step":4,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00059","step":5,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00059","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00059","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | <eof>","cluster":"end|objects:repo|H | <eof>"}
+{"scenario":"s00059","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00063","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 62: A  harness/src/oracle.rs | AM harness/src/oracle.rs","cluster":"end|status:repo|A  harness/src/oracle.rs | AM harness/src/oracle.rs"}
+{"scenario":"s00063","step":18446744073709551615,"template":"replay","layer":"status:repo","detail":"line 62: A  harness/src/oracle.rs | AM harness/src/oracle.rs","cluster":"replay|status:repo|A  harness/src/oracle.rs | AM harness/src/oracle.rs"}
+{"scenario":"s00067","step":5,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00067","step":5,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00067","step":5,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/wdkpx | <eof>","cluster":"commit|refs:repo|H commit refs/heads/wdkpx | <eof>"}
+{"scenario":"s00067","step":6,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00067","step":6,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/wdkpx | <eof>","cluster":"reset|refs:repo|H commit refs/heads/wdkpx | <eof>"}
+{"scenario":"s00067","step":8,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00067","step":8,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/wdkpx | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/wdkpx | <eof>"}
+{"scenario":"s00067","step":9,"template":"checkout-b","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout-b|log:repo|H orphan | <eof>"}
+{"scenario":"s00067","step":9,"template":"checkout-b","layer":"refs:repo","detail":"line 1: H commit refs/heads/wdkpx | <eof>","cluster":"checkout-b|refs:repo|H commit refs/heads/wdkpx | <eof>"}
+{"scenario":"s00067","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00067","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00067","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/wdkpx | <eof>","cluster":"end|refs:repo|H commit refs/heads/wdkpx | <eof>"}
+{"scenario":"s00083","step":4,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00083","step":4,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00083","step":4,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00083","step":5,"template":"branch","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: not a valid object name: 'main')","cluster":"branch|exit|0|128"}
+{"scenario":"s00083","step":5,"template":"branch","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"branch|log:repo|H orphan | <eof>"}
+{"scenario":"s00083","step":5,"template":"branch","layer":"refs:repo","detail":"line 1: H commit refs/heads/dzaaqs | <eof>","cluster":"branch|refs:repo|H commit refs/heads/dzaaqs | <eof>"}
+{"scenario":"s00083","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00083","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | <eof>","cluster":"end|objects:repo|H | <eof>"}
+{"scenario":"s00083","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/dzaaqs | <eof>","cluster":"end|refs:repo|H commit refs/heads/dzaaqs | <eof>"}
+{"scenario":"s00091","step":9,"template":"reset","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"reset|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00091","step":10,"template":"checkout","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"checkout|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00091","step":11,"template":"checkout-b","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"checkout-b|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00091","step":12,"template":"checkout","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"checkout|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00091","step":13,"template":"status","layer":"text","detail":"line 1: ?? u.txt | <eof>","cluster":"status|text|line 1: ?? u.txt | <eof>"}
+{"scenario":"s00091","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00091","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"end|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00099","step":5,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00099","step":5,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00099","step":5,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00099","step":6,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00099","step":6,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"reset|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00099","step":9,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00099","step":9,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"reset|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00099","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00099","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00099","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | <eof>","cluster":"end|objects:repo|H | <eof>"}
+{"scenario":"s00099","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00104","step":17,"template":"log","layer":"text","detail":"line 4: <eof> | H c0","cluster":"log|text|line 4: <eof> | H c0"}
+{"scenario":"s00107","step":3,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00107","step":3,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00107","step":3,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00107","step":4,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00107","step":4,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00107","step":6,"template":"add","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"add|log:repo|H orphan | <eof>"}
+{"scenario":"s00107","step":6,"template":"add","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"add|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00107","step":7,"template":"commit","layer":"log:repo","detail":"line 2: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00107","step":8,"template":"checkout-b","layer":"log:repo","detail":"line 2: H orphan | <eof>","cluster":"checkout-b|log:repo|H orphan | <eof>"}
+{"scenario":"s00107","step":9,"template":"checkout","layer":"log:repo","detail":"line 2: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00107","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 2: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00107","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 2: H  | H","cluster":"end|objects:repo|H  | H"}
+{"scenario":"s00120","step":12,"template":"log","layer":"text","detail":"line 3: <eof> | H c0","cluster":"log|text|line 3: <eof> | H c0"}
+{"scenario":"s00128","step":7,"template":"log","layer":"text","detail":"line 2: <eof> | H c0","cluster":"log|text|line 2: <eof> | H c0"}
+{"scenario":"s00131","step":2,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00131","step":2,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00131","step":2,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00131","step":3,"template":"branch","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: not a valid object name: 'main')","cluster":"branch|exit|0|128"}
+{"scenario":"s00131","step":3,"template":"branch","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"branch|log:repo|H orphan | <eof>"}
+{"scenario":"s00131","step":3,"template":"branch","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"branch|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00131","step":4,"template":"tag","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: Failed to resolve 'HEAD' as a valid ref.)","cluster":"tag|exit|0|128"}
+{"scenario":"s00131","step":5,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00131","step":5,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"reset|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00131","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00131","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00131","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00139","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00147","step":3,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00147","step":3,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00147","step":3,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00147","step":4,"template":"tag","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: Failed to resolve 'HEAD' as a valid ref.)","cluster":"tag|exit|0|128"}
+{"scenario":"s00147","step":6,"template":"add","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"add|log:repo|H orphan | <eof>"}
+{"scenario":"s00147","step":6,"template":"add","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"add|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00147","step":7,"template":"log","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: your current branch 'main' does not have any commits yet)","cluster":"log|exit|0|128"}
+{"scenario":"s00147","step":7,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00147","step":8,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00147","step":11,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00147","step":11,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00147","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00147","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00147","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00152","step":20,"template":"log","layer":"text","detail":"line 2: <eof> | H c3","cluster":"log|text|line 2: <eof> | H c3"}
+{"scenario":"s00155","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00163","step":2,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00163","step":2,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00163","step":2,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00163","step":3,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00163","step":3,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00163","step":4,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00163","step":4,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"reset|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00163","step":5,"template":"tag","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: Failed to resolve 'HEAD' as a valid ref.)","cluster":"tag|exit|0|128"}
+{"scenario":"s00163","step":7,"template":"add","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"add|log:repo|H orphan | <eof>"}
+{"scenario":"s00163","step":7,"template":"add","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"add|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00163","step":10,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00163","step":10,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"reset|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00163","step":11,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00163","step":11,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00163","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00163","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00163","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00183","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 73: <eof> | ?? harness/mutants/run.sh","cluster":"end|status:repo|<eof> | ?? harness/mutants/run.sh"}
+{"scenario":"s00183","step":18446744073709551615,"template":"replay","layer":"status:repo","detail":"line 73: <eof> | ?? harness/mutants/run.sh","cluster":"replay|status:repo|<eof> | ?? harness/mutants/run.sh"}
+{"scenario":"s00187","step":7,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00187","step":7,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00187","step":7,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00187","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00187","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00187","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | <eof>","cluster":"end|objects:repo|H | <eof>"}
+{"scenario":"s00187","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00216","step":17,"template":"log","layer":"text","detail":"line 3: <eof> | H c1","cluster":"log|text|line 3: <eof> | H c1"}
+{"scenario":"s00240","step":30,"template":"log","layer":"text","detail":"line 1: <eof> | H c6","cluster":"log|text|line 1: <eof> | H c6"}
+{"scenario":"s00243","step":2,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00243","step":2,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00243","step":2,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00243","step":4,"template":"add","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"add|log:repo|H orphan | <eof>"}
+{"scenario":"s00243","step":4,"template":"add","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"add|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00243","step":5,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00243","step":5,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00243","step":6,"template":"commit","layer":"log:repo","detail":"line 2: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00243","step":7,"template":"checkout","layer":"log:repo","detail":"line 2: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00243","step":9,"template":"commit","layer":"log:repo","detail":"line 2: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00243","step":11,"template":"log","layer":"text","detail":"line 2: H orphan | <eof>","cluster":"log|text|line 2: H orphan | <eof>"}
+{"scenario":"s00243","step":12,"template":"checkout","layer":"log:repo","detail":"line 2: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00243","step":13,"template":"reset","layer":"log:repo","detail":"line 2: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00243","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 2: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00243","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 3: H  | H","cluster":"end|objects:repo|H  | H"}
+{"scenario":"s00251","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00259","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00267","step":7,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00267","step":7,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00267","step":7,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00267","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00267","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | <eof>","cluster":"end|objects:repo|H | <eof>"}
+{"scenario":"s00267","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00275","step":5,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00275","step":5,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00275","step":5,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00275","step":6,"template":"log","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: your current branch 'main' does not have any commits yet)","cluster":"log|exit|0|128"}
+{"scenario":"s00275","step":6,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00275","step":7,"template":"branch","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: not a valid object name: 'main')","cluster":"branch|exit|0|128"}
+{"scenario":"s00275","step":7,"template":"branch","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"branch|log:repo|H orphan | <eof>"}
+{"scenario":"s00275","step":7,"template":"branch","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"branch|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00275","step":8,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00275","step":8,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00275","step":9,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00275","step":10,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00275","step":10,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00275","step":12,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00275","step":12,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00275","step":13,"template":"tag","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: Failed to resolve 'HEAD' as a valid ref.)","cluster":"tag|exit|0|128"}
+{"scenario":"s00275","step":14,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00275","step":14,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00275","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00275","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00275","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00283","step":4,"template":"reset","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"reset|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00283","step":5,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00283","step":5,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00283","step":5,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/cbmue | <eof>","cluster":"commit|refs:repo|H commit refs/heads/cbmue | <eof>"}
+{"scenario":"s00283","step":5,"template":"commit","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"commit|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00283","step":6,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00283","step":6,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/cbmue | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/cbmue | <eof>"}
+{"scenario":"s00283","step":6,"template":"checkout","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"checkout|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00283","step":9,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00283","step":10,"template":"status","layer":"text","detail":"line 1: ?? u.txt | <eof>","cluster":"status|text|line 1: ?? u.txt | <eof>"}
+{"scenario":"s00283","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00283","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00283","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00283","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/cbmue | <eof>","cluster":"end|refs:repo|H commit refs/heads/cbmue | <eof>"}
+{"scenario":"s00283","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"end|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00291","step":12,"template":"reset","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"reset|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00291","step":13,"template":"status","layer":"text","detail":"line 1: ?? u.txt | <eof>","cluster":"status|text|line 1: ?? u.txt | <eof>"}
+{"scenario":"s00291","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00291","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"end|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00296","step":4,"template":"log","layer":"text","detail":"line 1: <eof> | H c0","cluster":"log|text|line 1: <eof> | H c0"}
+{"scenario":"s00296","step":17,"template":"log","layer":"text","detail":"line 4: <eof> | H c0","cluster":"log|text|line 4: <eof> | H c0"}
+{"scenario":"s00299","step":5,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00299","step":5,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00299","step":5,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00299","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00299","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00299","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00304","step":13,"template":"log","layer":"text","detail":"line 3: <eof> | H c0","cluster":"log|text|line 3: <eof> | H c0"}
+{"scenario":"s00307","step":6,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00307","step":6,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00307","step":6,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00307","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00307","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00307","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | <eof>","cluster":"end|objects:repo|H | <eof>"}
+{"scenario":"s00307","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00315","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00331","step":6,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00331","step":6,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00331","step":6,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00331","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00331","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00331","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00331","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00344","step":29,"template":"cat-file","layer":"exit","detail":"mgit 1 (mgit: path 'a.txt' not found) vs git 128 (fatal: path 'a.txt' does not exist in 'HEAD')","cluster":"cat-file|exit|1|128"}
+{"scenario":"s00347","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00352","step":9,"template":"log","layer":"text","detail":"line 2: <eof> | H c0","cluster":"log|text|line 2: <eof> | H c0"}
+{"scenario":"s00355","step":2,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00355","step":2,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00355","step":2,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00355","step":3,"template":"checkout-b","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout-b|log:repo|H orphan | <eof>"}
+{"scenario":"s00355","step":3,"template":"checkout-b","layer":"refs:repo","detail":"line 1: H commit refs/heads/cvkqqg | <eof>","cluster":"checkout-b|refs:repo|H commit refs/heads/cvkqqg | <eof>"}
+{"scenario":"s00355","step":4,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00355","step":4,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/cvkqqg | <eof>","cluster":"reset|refs:repo|H commit refs/heads/cvkqqg | <eof>"}
+{"scenario":"s00355","step":5,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00355","step":6,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00355","step":6,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/cvkqqg | <eof>","cluster":"reset|refs:repo|H commit refs/heads/cvkqqg | <eof>"}
+{"scenario":"s00355","step":7,"template":"log","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: your current branch 'cvkqqg' does not have any commits yet)","cluster":"log|exit|0|128"}
+{"scenario":"s00355","step":7,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00355","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00355","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00355","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/cvkqqg | <eof>","cluster":"end|refs:repo|H commit refs/heads/cvkqqg | <eof>"}
+{"scenario":"s00363","step":12,"template":"reset","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"reset|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00363","step":13,"template":"checkout","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"checkout|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00363","step":14,"template":"status","layer":"text","detail":"line 1: ?? u.txt | <eof>","cluster":"status|text|line 1: ?? u.txt | <eof>"}
+{"scenario":"s00363","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00363","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"end|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00371","step":1,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00371","step":1,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00371","step":1,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00371","step":3,"template":"add","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"add|log:repo|H orphan | <eof>"}
+{"scenario":"s00371","step":3,"template":"add","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"add|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00371","step":4,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00371","step":4,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"reset|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00371","step":5,"template":"branch","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: not a valid object name: 'main')","cluster":"branch|exit|0|128"}
+{"scenario":"s00371","step":5,"template":"branch","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"branch|log:repo|H orphan | <eof>"}
+{"scenario":"s00371","step":5,"template":"branch","layer":"refs:repo","detail":"line 1: H commit refs/heads/fbqgwhx | <eof>","cluster":"branch|refs:repo|H commit refs/heads/fbqgwhx | <eof>"}
+{"scenario":"s00371","step":6,"template":"log","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: your current branch 'main' does not have any commits yet)","cluster":"log|exit|0|128"}
+{"scenario":"s00371","step":6,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00371","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00371","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | <eof>","cluster":"end|objects:repo|H | <eof>"}
+{"scenario":"s00371","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/fbqgwhx | <eof>","cluster":"end|refs:repo|H commit refs/heads/fbqgwhx | <eof>"}
+{"scenario":"s00379","step":9,"template":"reset","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"reset|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00379","step":10,"template":"checkout","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"checkout|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00379","step":11,"template":"reset","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"reset|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00379","step":12,"template":"checkout","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"checkout|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00379","step":13,"template":"status","layer":"text","detail":"line 1: ?? u.txt | <eof>","cluster":"status|text|line 1: ?? u.txt | <eof>"}
+{"scenario":"s00379","step":14,"template":"status","layer":"text","detail":"line 1: ?? u.txt | <eof>","cluster":"status|text|line 1: ?? u.txt | <eof>"}
+{"scenario":"s00379","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00379","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"end|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00387","step":2,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00387","step":2,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00387","step":2,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00387","step":4,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00387","step":4,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"reset|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00387","step":5,"template":"log","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: your current branch 'main' does not have any commits yet)","cluster":"log|exit|0|128"}
+{"scenario":"s00387","step":5,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00387","step":7,"template":"add","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"add|log:repo|H orphan | <eof>"}
+{"scenario":"s00387","step":7,"template":"add","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"add|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00387","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00387","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00387","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00395","step":1,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00395","step":1,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00395","step":1,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00395","step":2,"template":"checkout-b","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout-b|log:repo|H orphan | <eof>"}
+{"scenario":"s00395","step":2,"template":"checkout-b","layer":"refs:repo","detail":"line 1: H commit refs/heads/gzmu | <eof>","cluster":"checkout-b|refs:repo|H commit refs/heads/gzmu | <eof>"}
+{"scenario":"s00395","step":4,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00395","step":4,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/gzmu | <eof>","cluster":"reset|refs:repo|H commit refs/heads/gzmu | <eof>"}
+{"scenario":"s00395","step":5,"template":"checkout-b","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout-b|log:repo|H orphan | <eof>"}
+{"scenario":"s00395","step":5,"template":"checkout-b","layer":"refs:repo","detail":"line 1: H commit refs/heads/fadj | <eof>","cluster":"checkout-b|refs:repo|H commit refs/heads/fadj | <eof>"}
+{"scenario":"s00395","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00395","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00395","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/fadj | <eof>","cluster":"end|refs:repo|H commit refs/heads/fadj | <eof>"}
+{"scenario":"s00408","step":17,"template":"log","layer":"text","detail":"line 2: <eof> | H c2","cluster":"log|text|line 2: <eof> | H c2"}
+{"scenario":"s00411","step":4,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00411","step":4,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00411","step":4,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/ffk | <eof>","cluster":"commit|refs:repo|H commit refs/heads/ffk | <eof>"}
+{"scenario":"s00411","step":6,"template":"log","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: your current branch 'ffk' does not have any commits yet)","cluster":"log|exit|0|128"}
+{"scenario":"s00411","step":6,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00411","step":7,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00411","step":7,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/ffk | <eof>","cluster":"commit|refs:repo|H commit refs/heads/ffk | <eof>"}
+{"scenario":"s00411","step":9,"template":"branch","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: not a valid object name: 'ffk')","cluster":"branch|exit|0|128"}
+{"scenario":"s00411","step":9,"template":"branch","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"branch|log:repo|H orphan | <eof>"}
+{"scenario":"s00411","step":9,"template":"branch","layer":"refs:repo","detail":"line 1: H commit refs/heads/ffk | <eof>","cluster":"branch|refs:repo|H commit refs/heads/ffk | <eof>"}
+{"scenario":"s00411","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00411","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00411","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/ffk | <eof>","cluster":"end|refs:repo|H commit refs/heads/ffk | <eof>"}
+{"scenario":"s00419","step":4,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00419","step":4,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00419","step":4,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00419","step":5,"template":"checkout-b","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout-b|log:repo|H orphan | <eof>"}
+{"scenario":"s00419","step":5,"template":"checkout-b","layer":"refs:repo","detail":"line 1: H commit refs/heads/dawx | <eof>","cluster":"checkout-b|refs:repo|H commit refs/heads/dawx | <eof>"}
+{"scenario":"s00419","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00419","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00419","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/dawx | <eof>","cluster":"end|refs:repo|H commit refs/heads/dawx | <eof>"}
+{"scenario":"s00427","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00435","step":1,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00435","step":1,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00435","step":1,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00435","step":2,"template":"tag","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: Failed to resolve 'HEAD' as a valid ref.)","cluster":"tag|exit|0|128"}
+{"scenario":"s00435","step":3,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00435","step":3,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"reset|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00435","step":4,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00435","step":4,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00435","step":5,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00435","step":5,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00435","step":6,"template":"checkout-b","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout-b|log:repo|H orphan | <eof>"}
+{"scenario":"s00435","step":6,"template":"checkout-b","layer":"refs:repo","detail":"line 1: H commit refs/heads/cdjw | <eof>","cluster":"checkout-b|refs:repo|H commit refs/heads/cdjw | <eof>"}
+{"scenario":"s00435","step":8,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00435","step":8,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/cdjw | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/cdjw | <eof>"}
+{"scenario":"s00435","step":9,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00435","step":10,"template":"branch","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: not a valid object name: 'cdjw')","cluster":"branch|exit|0|128"}
+{"scenario":"s00435","step":10,"template":"branch","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"branch|log:repo|H orphan | <eof>"}
+{"scenario":"s00435","step":10,"template":"branch","layer":"refs:repo","detail":"line 1: H commit refs/heads/cdjw | <eof>","cluster":"branch|refs:repo|H commit refs/heads/cdjw | <eof>"}
+{"scenario":"s00435","step":11,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00435","step":11,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/cdjw | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/cdjw | <eof>"}
+{"scenario":"s00435","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00435","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00435","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/cdjw | <eof>","cluster":"end|refs:repo|H commit refs/heads/cdjw | <eof>"}
+{"scenario":"s00448","step":13,"template":"log","layer":"text","detail":"line 1: <eof> | H c2","cluster":"log|text|line 1: <eof> | H c2"}
+{"scenario":"s00448","step":18,"template":"cat-file","layer":"exit","detail":"mgit 1 (mgit: path 'b.txt' not found) vs git 128 (fatal: path 'b.txt' does not exist in 'HEAD')","cluster":"cat-file|exit|1|128"}
+{"scenario":"s00451","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00459","step":7,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00459","step":7,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00459","step":7,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00459","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00459","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00459","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00467","step":4,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00467","step":4,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00467","step":4,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00467","step":6,"template":"add","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"add|log:repo|H orphan | <eof>"}
+{"scenario":"s00467","step":6,"template":"add","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"add|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00467","step":7,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00467","step":7,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00467","step":8,"template":"tag","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: Failed to resolve 'HEAD' as a valid ref.)","cluster":"tag|exit|0|128"}
+{"scenario":"s00467","step":10,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00467","step":10,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00467","step":11,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00467","step":11,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"reset|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00467","step":12,"template":"checkout-b","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout-b|log:repo|H orphan | <eof>"}
+{"scenario":"s00467","step":12,"template":"checkout-b","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout-b|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00467","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00467","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00467","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00475","step":4,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00475","step":4,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00475","step":4,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/tqsxx | <eof>","cluster":"commit|refs:repo|H commit refs/heads/tqsxx | <eof>"}
+{"scenario":"s00475","step":5,"template":"tag","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: Failed to resolve 'HEAD' as a valid ref.)","cluster":"tag|exit|0|128"}
+{"scenario":"s00475","step":6,"template":"log","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: your current branch 'tqsxx' does not have any commits yet)","cluster":"log|exit|0|128"}
+{"scenario":"s00475","step":6,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00475","step":9,"template":"add","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"add|log:repo|H orphan | <eof>"}
+{"scenario":"s00475","step":9,"template":"add","layer":"refs:repo","detail":"line 1: H commit refs/heads/tqsxx | <eof>","cluster":"add|refs:repo|H commit refs/heads/tqsxx | <eof>"}
+{"scenario":"s00475","step":10,"template":"log","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: your current branch 'tqsxx' does not have any commits yet)","cluster":"log|exit|0|128"}
+{"scenario":"s00475","step":10,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00475","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00475","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | <eof>","cluster":"end|objects:repo|H | <eof>"}
+{"scenario":"s00475","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/tqsxx | <eof>","cluster":"end|refs:repo|H commit refs/heads/tqsxx | <eof>"}
+{"scenario":"s00480","step":9,"template":"log","layer":"text","detail":"line 1: <eof> | H c1","cluster":"log|text|line 1: <eof> | H c1"}
+{"scenario":"s00488","step":17,"template":"log","layer":"text","detail":"line 4: <eof> | H c0","cluster":"log|text|line 4: <eof> | H c0"}
+{"scenario":"s00499","step":8,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00499","step":8,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00499","step":8,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/ttsmp | <eof>","cluster":"commit|refs:repo|H commit refs/heads/ttsmp | <eof>"}
+{"scenario":"s00499","step":9,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00499","step":9,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/ttsmp | <eof>","cluster":"reset|refs:repo|H commit refs/heads/ttsmp | <eof>"}
+{"scenario":"s00499","step":10,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00499","step":10,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/ttsmp | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/ttsmp | <eof>"}
+{"scenario":"s00499","step":11,"template":"checkout-b","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout-b|log:repo|H orphan | <eof>"}
+{"scenario":"s00499","step":11,"template":"checkout-b","layer":"refs:repo","detail":"line 1: H commit refs/heads/eba | <eof>","cluster":"checkout-b|refs:repo|H commit refs/heads/eba | <eof>"}
+{"scenario":"s00499","step":13,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00499","step":13,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/eba | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/eba | <eof>"}
+{"scenario":"s00499","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00499","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | <eof>","cluster":"end|objects:repo|H | <eof>"}
+{"scenario":"s00499","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/eba | <eof>","cluster":"end|refs:repo|H commit refs/heads/eba | <eof>"}
+{"scenario":"s00515","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00523","step":1,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00523","step":1,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00523","step":1,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00523","step":2,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00523","step":4,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00523","step":4,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00523","step":5,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00523","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00523","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00523","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00531","step":3,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00531","step":3,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00531","step":3,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00531","step":4,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00531","step":4,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"reset|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00531","step":6,"template":"log","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: your current branch 'main' does not have any commits yet)","cluster":"log|exit|0|128"}
+{"scenario":"s00531","step":6,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00531","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00531","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00531","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00536","step":18,"template":"log","layer":"text","detail":"line 3: <eof> | H c1","cluster":"log|text|line 3: <eof> | H c1"}
+{"scenario":"s00552","step":4,"template":"log","layer":"text","detail":"line 1: <eof> | H c0","cluster":"log|text|line 1: <eof> | H c0"}
+{"scenario":"s00559","step":32,"template":"checkout","layer":"status:repo","detail":"line 73: <eof> | ?? harness/mutants/run.sh","cluster":"checkout|status:repo|<eof> | ?? harness/mutants/run.sh"}
+{"scenario":"s00563","step":1,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00563","step":1,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00563","step":1,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00563","step":2,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00563","step":2,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"reset|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00563","step":4,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00563","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00563","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00563","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00571","step":3,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00571","step":3,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00571","step":3,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00571","step":4,"template":"log","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: your current branch 'main' does not have any commits yet)","cluster":"log|exit|0|128"}
+{"scenario":"s00571","step":4,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00571","step":5,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00571","step":5,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"reset|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00571","step":6,"template":"branch","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: not a valid object name: 'main')","cluster":"branch|exit|0|128"}
+{"scenario":"s00571","step":6,"template":"branch","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"branch|log:repo|H orphan | <eof>"}
+{"scenario":"s00571","step":6,"template":"branch","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"branch|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00571","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00571","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00571","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00579","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00592","step":5,"template":"log","layer":"text","detail":"line 1: <eof> | H c0","cluster":"log|text|line 1: <eof> | H c0"}
+{"scenario":"s00600","step":8,"template":"log","layer":"text","detail":"line 1: <eof> | H c1","cluster":"log|text|line 1: <eof> | H c1"}
+{"scenario":"s00643","step":6,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00643","step":6,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00643","step":6,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00643","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00643","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00643","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00643","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00651","step":1,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00651","step":1,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00651","step":1,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00651","step":2,"template":"checkout-b","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout-b|log:repo|H orphan | <eof>"}
+{"scenario":"s00651","step":2,"template":"checkout-b","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout-b|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00651","step":3,"template":"log","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: your current branch 'mdfvmbz' does not have any commits yet)","cluster":"log|exit|0|128"}
+{"scenario":"s00651","step":3,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00651","step":6,"template":"tag","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: Failed to resolve 'HEAD' as a valid ref.)","cluster":"tag|exit|0|128"}
+{"scenario":"s00651","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00651","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00651","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00656","step":8,"template":"log","layer":"text","detail":"line 1: <eof> | H c1","cluster":"log|text|line 1: <eof> | H c1"}
+{"scenario":"s00659","step":3,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00659","step":3,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00659","step":3,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00659","step":4,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00659","step":4,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00659","step":5,"template":"checkout-b","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout-b|log:repo|H orphan | <eof>"}
+{"scenario":"s00659","step":5,"template":"checkout-b","layer":"refs:repo","detail":"line 1: H commit refs/heads/dqf | <eof>","cluster":"checkout-b|refs:repo|H commit refs/heads/dqf | <eof>"}
+{"scenario":"s00659","step":8,"template":"add","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"add|log:repo|H orphan | <eof>"}
+{"scenario":"s00659","step":8,"template":"add","layer":"refs:repo","detail":"line 1: H commit refs/heads/dqf | <eof>","cluster":"add|refs:repo|H commit refs/heads/dqf | <eof>"}
+{"scenario":"s00659","step":9,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00659","step":9,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/dqf | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/dqf | <eof>"}
+{"scenario":"s00659","step":10,"template":"branch","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: not a valid object name: 'dqf')","cluster":"branch|exit|0|128"}
+{"scenario":"s00659","step":10,"template":"branch","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"branch|log:repo|H orphan | <eof>"}
+{"scenario":"s00659","step":10,"template":"branch","layer":"refs:repo","detail":"line 1: H commit refs/heads/dqf | <eof>","cluster":"branch|refs:repo|H commit refs/heads/dqf | <eof>"}
+{"scenario":"s00659","step":11,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00659","step":11,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/dqf | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/dqf | <eof>"}
+{"scenario":"s00659","step":13,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00659","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00659","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00659","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/dqf | <eof>","cluster":"end|refs:repo|H commit refs/heads/dqf | <eof>"}
+{"scenario":"s00667","step":6,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00667","step":6,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00667","step":6,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/gpkkv | <eof>","cluster":"commit|refs:repo|H commit refs/heads/gpkkv | <eof>"}
+{"scenario":"s00667","step":8,"template":"checkout-b","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout-b|log:repo|H orphan | <eof>"}
+{"scenario":"s00667","step":8,"template":"checkout-b","layer":"refs:repo","detail":"line 1: H commit refs/heads/gpkkv | <eof>","cluster":"checkout-b|refs:repo|H commit refs/heads/gpkkv | <eof>"}
+{"scenario":"s00667","step":9,"template":"branch","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: not a valid object name: 'zjyfrw')","cluster":"branch|exit|0|128"}
+{"scenario":"s00667","step":9,"template":"branch","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"branch|log:repo|H orphan | <eof>"}
+{"scenario":"s00667","step":9,"template":"branch","layer":"refs:repo","detail":"line 1: H commit refs/heads/gpkkv | <eof>","cluster":"branch|refs:repo|H commit refs/heads/gpkkv | <eof>"}
+{"scenario":"s00667","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00667","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00667","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00667","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/gpkkv | <eof>","cluster":"end|refs:repo|H commit refs/heads/gpkkv | <eof>"}
+{"scenario":"s00675","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00683","step":2,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00683","step":2,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00683","step":2,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00683","step":7,"template":"log","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: your current branch 'main' does not have any commits yet)","cluster":"log|exit|0|128"}
+{"scenario":"s00683","step":7,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00683","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00683","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00683","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00688","step":18,"template":"log","layer":"text","detail":"line 4: <eof> | H c1","cluster":"log|text|line 4: <eof> | H c1"}
+{"scenario":"s00691","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00699","step":8,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00699","step":8,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00699","step":8,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00699","step":9,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00699","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00699","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | <eof>","cluster":"end|objects:repo|H | <eof>"}
+{"scenario":"s00699","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00704","step":16,"template":"log","layer":"text","detail":"line 4: <eof> | H c0","cluster":"log|text|line 4: <eof> | H c0"}
+{"scenario":"s00707","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00715","step":1,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00715","step":1,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00715","step":1,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00715","step":2,"template":"log","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: your current branch 'main' does not have any commits yet)","cluster":"log|exit|0|128"}
+{"scenario":"s00715","step":2,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00715","step":4,"template":"branch","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: not a valid object name: 'main')","cluster":"branch|exit|0|128"}
+{"scenario":"s00715","step":4,"template":"branch","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"branch|log:repo|H orphan | <eof>"}
+{"scenario":"s00715","step":4,"template":"branch","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"branch|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00715","step":5,"template":"checkout-b","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout-b|log:repo|H orphan | <eof>"}
+{"scenario":"s00715","step":5,"template":"checkout-b","layer":"refs:repo","detail":"line 1: H commit refs/heads/bpjhfan | <eof>","cluster":"checkout-b|refs:repo|H commit refs/heads/bpjhfan | <eof>"}
+{"scenario":"s00715","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00715","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00715","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/bpjhfan | <eof>","cluster":"end|refs:repo|H commit refs/heads/bpjhfan | <eof>"}
+{"scenario":"s00720","step":9,"template":"log","layer":"text","detail":"line 1: <eof> | H c1","cluster":"log|text|line 1: <eof> | H c1"}
+{"scenario":"s00720","step":19,"template":"log","layer":"text","detail":"line 2: <eof> | H c2","cluster":"log|text|line 2: <eof> | H c2"}
+{"scenario":"s00731","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00739","step":3,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00739","step":3,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00739","step":3,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00739","step":7,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00739","step":7,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00739","step":8,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00739","step":8,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00739","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00739","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00739","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00747","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00755","step":1,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00755","step":1,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00755","step":1,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00755","step":4,"template":"branch","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: not a valid object name: 'main')","cluster":"branch|exit|0|128"}
+{"scenario":"s00755","step":4,"template":"branch","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"branch|log:repo|H orphan | <eof>"}
+{"scenario":"s00755","step":4,"template":"branch","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"branch|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00755","step":5,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00755","step":5,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00755","step":6,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00755","step":7,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00755","step":7,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"reset|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00755","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00755","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | <eof>","cluster":"end|objects:repo|H | <eof>"}
+{"scenario":"s00755","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00760","step":10,"template":"log","layer":"text","detail":"line 3: <eof> | H c0","cluster":"log|text|line 3: <eof> | H c0"}
+{"scenario":"s00771","step":9,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00771","step":9,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00771","step":9,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/ayetx | <eof>","cluster":"commit|refs:repo|H commit refs/heads/ayetx | <eof>"}
+{"scenario":"s00771","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00771","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00771","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/ayetx | <eof>","cluster":"end|refs:repo|H commit refs/heads/ayetx | <eof>"}
+{"scenario":"s00779","step":1,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00779","step":1,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00779","step":1,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00779","step":2,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00779","step":2,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"reset|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00779","step":5,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00779","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00779","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00779","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00787","step":5,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00787","step":5,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00787","step":5,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00787","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00787","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00787","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00787","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00792","step":13,"template":"log","layer":"text","detail":"line 3: <eof> | H c0","cluster":"log|text|line 3: <eof> | H c0"}
+{"scenario":"s00795","step":2,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00795","step":2,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00795","step":2,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00795","step":3,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00795","step":4,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00795","step":5,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00795","step":5,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"reset|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00795","step":6,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00795","step":6,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"reset|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00795","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00795","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00795","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00795","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00800","step":9,"template":"log","layer":"text","detail":"line 2: <eof> | H c0","cluster":"log|text|line 2: <eof> | H c0"}
+{"scenario":"s00803","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00819","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00827","step":2,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00827","step":2,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00827","step":2,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00827","step":3,"template":"tag","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: Failed to resolve 'HEAD' as a valid ref.)","cluster":"tag|exit|0|128"}
+{"scenario":"s00827","step":4,"template":"checkout-b","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout-b|log:repo|H orphan | <eof>"}
+{"scenario":"s00827","step":4,"template":"checkout-b","layer":"refs:repo","detail":"line 1: H commit refs/heads/bysvnzr | <eof>","cluster":"checkout-b|refs:repo|H commit refs/heads/bysvnzr | <eof>"}
+{"scenario":"s00827","step":5,"template":"branch","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: not a valid object name: 'bysvnzr')","cluster":"branch|exit|0|128"}
+{"scenario":"s00827","step":5,"template":"branch","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"branch|log:repo|H orphan | <eof>"}
+{"scenario":"s00827","step":5,"template":"branch","layer":"refs:repo","detail":"line 1: H commit refs/heads/bysvnzr | <eof>","cluster":"branch|refs:repo|H commit refs/heads/bysvnzr | <eof>"}
+{"scenario":"s00827","step":6,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00827","step":6,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/bysvnzr | <eof>","cluster":"reset|refs:repo|H commit refs/heads/bysvnzr | <eof>"}
+{"scenario":"s00827","step":7,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00827","step":7,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/bysvnzr | <eof>","cluster":"reset|refs:repo|H commit refs/heads/bysvnzr | <eof>"}
+{"scenario":"s00827","step":8,"template":"reset","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"reset|log:repo|H orphan | <eof>"}
+{"scenario":"s00827","step":8,"template":"reset","layer":"refs:repo","detail":"line 1: H commit refs/heads/bysvnzr | <eof>","cluster":"reset|refs:repo|H commit refs/heads/bysvnzr | <eof>"}
+{"scenario":"s00827","step":9,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00827","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00827","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00827","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/bysvnzr | <eof>","cluster":"end|refs:repo|H commit refs/heads/bysvnzr | <eof>"}
+{"scenario":"s00835","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00843","step":1,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00843","step":1,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00843","step":1,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00843","step":3,"template":"tag","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: Failed to resolve 'HEAD' as a valid ref.)","cluster":"tag|exit|0|128"}
+{"scenario":"s00843","step":4,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00843","step":4,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00843","step":6,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00843","step":6,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00843","step":7,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00843","step":9,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00843","step":9,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00843","step":11,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00843","step":12,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00843","step":12,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00843","step":13,"template":"log","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: your current branch 'main' does not have any commits yet)","cluster":"log|exit|0|128"}
+{"scenario":"s00843","step":13,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00843","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00843","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00843","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00848","step":20,"template":"log","layer":"text","detail":"line 2: <eof> | H c2","cluster":"log|text|line 2: <eof> | H c2"}
+{"scenario":"s00851","step":10,"template":"reset","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"reset|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00851","step":12,"template":"status","layer":"text","detail":"line 1: ?? u.txt | <eof>","cluster":"status|text|line 1: ?? u.txt | <eof>"}
+{"scenario":"s00851","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00851","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"end|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00856","step":17,"template":"log","layer":"text","detail":"line 4: <eof> | H c0","cluster":"log|text|line 4: <eof> | H c0"}
+{"scenario":"s00856","step":25,"template":"log","layer":"text","detail":"line 1: <eof> | H c5","cluster":"log|text|line 1: <eof> | H c5"}
+{"scenario":"s00864","step":22,"template":"log","layer":"text","detail":"line 5: <eof> | H c0","cluster":"log|text|line 5: <eof> | H c0"}
+{"scenario":"s00872","step":13,"template":"log","layer":"text","detail":"line 3: <eof> | H c0","cluster":"log|text|line 3: <eof> | H c0"}
+{"scenario":"s00891","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00899","step":5,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00899","step":5,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00899","step":5,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/gnbj | <eof>","cluster":"commit|refs:repo|H commit refs/heads/gnbj | <eof>"}
+{"scenario":"s00899","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00899","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | <eof>","cluster":"end|objects:repo|H | <eof>"}
+{"scenario":"s00899","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/gnbj | <eof>","cluster":"end|refs:repo|H commit refs/heads/gnbj | <eof>"}
+{"scenario":"s00904","step":23,"template":"log","layer":"text","detail":"line 4: <eof> | H c1","cluster":"log|text|line 4: <eof> | H c1"}
+{"scenario":"s00912","step":5,"template":"log","layer":"text","detail":"line 1: <eof> | H c0","cluster":"log|text|line 1: <eof> | H c0"}
+{"scenario":"s00931","step":7,"template":"reset","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"reset|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00931","step":9,"template":"checkout","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"checkout|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00931","step":10,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00931","step":10,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00931","step":10,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00931","step":10,"template":"commit","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"commit|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00931","step":11,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00931","step":12,"template":"checkout-b","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout-b|log:repo|H orphan | <eof>"}
+{"scenario":"s00931","step":12,"template":"checkout-b","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout-b|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00931","step":12,"template":"checkout-b","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"checkout-b|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00931","step":13,"template":"status","layer":"text","detail":"line 1: ?? u.txt | <eof>","cluster":"status|text|line 1: ?? u.txt | <eof>"}
+{"scenario":"s00931","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00931","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00931","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"s00931","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00931","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"end|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00936","step":19,"template":"log","layer":"text","detail":"line 5: <eof> | H c0","cluster":"log|text|line 5: <eof> | H c0"}
+{"scenario":"s00947","step":1,"template":"commit","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"commit|exit|0|1"}
+{"scenario":"s00947","step":1,"template":"commit","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"commit|log:repo|H orphan | <eof>"}
+{"scenario":"s00947","step":1,"template":"commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00947","step":2,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00947","step":3,"template":"log","layer":"text","detail":"line 1: H orphan | <eof>","cluster":"log|text|line 1: H orphan | <eof>"}
+{"scenario":"s00947","step":5,"template":"tag","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: Failed to resolve 'HEAD' as a valid ref.)","cluster":"tag|exit|0|128"}
+{"scenario":"s00947","step":7,"template":"tag","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: Failed to resolve 'HEAD' as a valid ref.)","cluster":"tag|exit|0|128"}
+{"scenario":"s00947","step":8,"template":"checkout","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"checkout|log:repo|H orphan | <eof>"}
+{"scenario":"s00947","step":8,"template":"checkout","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"checkout|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00947","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H orphan | <eof>","cluster":"end|log:repo|H orphan | <eof>"}
+{"scenario":"s00947","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | <eof>","cluster":"end|objects:repo|H | <eof>"}
+{"scenario":"s00947","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"s00951","step":18446744073709551615,"template":"replay","layer":"status:repo","detail":"line 73: ?? harness/mutants/patches/m08-reflog-head-mirror.patch | ?? AGENTS.md","cluster":"replay|status:repo|?? harness/mutants/patches/m08-reflog-head-mirror.patch | ??"}
+{"scenario":"s00952","step":5,"template":"log","layer":"text","detail":"line 1: <eof> | H c0","cluster":"log|text|line 1: <eof> | H c0"}
+{"scenario":"s00987","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00995","step":9,"template":"reset","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"reset|status:repo|?? u.txt | <eof>"}
+{"scenario":"s00995","step":10,"template":"status","layer":"text","detail":"line 1: ?? u.txt | <eof>","cluster":"status|text|line 1: ?? u.txt | <eof>"}
+{"scenario":"s00995","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 0 vs 2","cluster":"end|fsck:repo|exit 0 vs 2"}
+{"scenario":"s00995","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: ?? u.txt | <eof>","cluster":"end|status:repo|?? u.txt | <eof>"}

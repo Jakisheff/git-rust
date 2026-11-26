@@ -16,3 +16,7 @@ path = "src/main.rs"
 [lib]
 name = "mgit"
 path = "src/lib.rs"
+
+[workspace]
+members = [".", "harness"]
+resolver = "2"

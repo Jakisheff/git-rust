@@ -18,6 +18,18 @@ fn ensure_newline(m: &str) -> String {
     m
 }
 
+/// git's default merge message: "Merge branch 'X'", with " into <branch>"
+/// unless the current branch is master or main.
+fn merge_msg_default(repo: &Repo, label: &str) -> String {
+    let cur = refs::current_branch(&repo.gitdir).unwrap_or(None);
+    match cur.as_deref() {
+        Some(b) if b != "main" && b != "master" => {
+            format!("Merge branch '{}' into {}\n", label, b)
+        }
+        _ => format!("Merge branch '{}'\n", label),
+    }
+}
+
 fn merge_msg_for(rev: &str, custom: Option<String>) -> String {
     match custom {
         Some(c) => ensure_newline(&c),
@@ -86,7 +98,7 @@ pub fn merge_into_head(
         let committer = repo.committer()?;
         let message = match message {
             Some(m) => ensure_newline(&m),
-            None => format!("Merge branch '{}'\n", label),
+            None => merge_msg_default(repo, label),
         };
         let commit_obj = Object::Commit(CommitObject {
             tree,
@@ -145,7 +157,14 @@ pub fn merge(args: &[String]) -> Result<i32> {
     let rev = pos
         .first()
         .ok_or_else(|| Error::msg("merge: a revision is required"))?;
-    let theirs = walk::resolve_commit(&repo, rev)?;
+    // Unknown merge source is a soft error in git (exit 1).
+    let theirs = match walk::resolve_commit(&repo, rev) {
+        Ok(t) => t,
+        Err(_) => {
+            eprintln!("merge: {} - not something we can merge", rev);
+            return Ok(1);
+        }
+    };
     merge_into_head(&repo, theirs, rev, message)
 }
 
@@ -261,7 +280,18 @@ fn replay_commit(repo: &Repo, c_id: &ObjectId) -> Result<bool> {
     let head = repo
         .head_commit()?
         .ok_or_else(|| Error::msg("rebase: no HEAD commit"))?;
+    let head_tree = treebuild::commit_tree(&odb, &head)?;
     let tree = treebuild::write_tree_from_index(&odb, &index)?;
+    if tree == head_tree {
+        // The pick became empty (e.g., conflict resolved to the upstream
+        // version): git drops such commits during rebase.
+        println!(
+            "dropping {} {} -- patch contents already upstream",
+            c_id.short(),
+            commit.message.lines().next().unwrap_or("")
+        );
+        return Ok(true);
+    }
     let committer = repo.committer()?;
     let subject = commit.message.lines().next().unwrap_or("").to_string();
     let new_commit = Object::Commit(CommitObject {
@@ -332,11 +362,17 @@ pub fn rebase(args: &[String]) -> Result<i32> {
 
     write_state(&repo, upstream, &head_name, &order, head)?;
 
-    // Reset the branch to upstream.
+    // Detach HEAD at upstream, like git: the branch ref only moves at the end.
     let mut index = repo.index()?;
     worktree::checkout_tree(&repo, &upstream, &mut index)?;
     index.write(&repo.gitdir)?;
-    update_head_ref(&repo, upstream, &format!("rebase: started {} onto {}", head_name, upstream_rev))?;
+    let committer = repo.committer()?;
+    refs::set_head_detached(
+        &repo.gitdir,
+        upstream,
+        &format!("rebase: started {} onto {}", head_name, upstream_rev),
+        &committer,
+    )?;
 
     replay_remaining(&repo)
 }
@@ -350,6 +386,21 @@ fn replay_remaining(repo: &Repo) -> Result<i32> {
         let _ = onto;
         if remaining.is_empty() {
             clear_state(repo)?;
+            // Move the branch to the final commit and re-attach HEAD.
+            if head_name != "detached" {
+                let final_commit = repo
+                    .head_commit()?
+                    .ok_or_else(|| Error::msg("rebase: no HEAD commit"))?;
+                let committer = repo.committer()?;
+                refs::update_ref(
+                    &repo.gitdir,
+                    &head_name,
+                    final_commit,
+                    &format!("rebase finished: {} onto {}", head_name, final_commit),
+                    &committer,
+                )?;
+                refs::set_head_branch(&repo.gitdir, &head_name)?;
+            }
             println!("Successfully rebased and updated {}.", head_name);
             return Ok(0);
         }
@@ -384,6 +435,13 @@ fn rebase_continue(repo: &Repo) -> Result<i32> {
         let head = repo
             .head_commit()?
             .ok_or_else(|| Error::msg("rebase: no HEAD commit"))?;
+        let head_tree = treebuild::commit_tree(&odb, &head)?;
+        if tree == head_tree {
+            // Conflict resolved to the upstream content: empty pick, drop it.
+            let _ = std::fs::remove_file(&stopped_author);
+            let _ = std::fs::remove_file(dir.join("stopped-msg"));
+            return replay_remaining(repo);
+        }
         let committer = repo.committer()?;
         let subject = message.lines().next().unwrap_or("").to_string();
         let new_commit = Object::Commit(CommitObject {

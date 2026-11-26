@@ -1,0 +1,13 @@
+diff --git a/src/object.rs b/src/object.rs
+index 4029ce2..9b42bcc 100644
+--- a/src/object.rs
++++ b/src/object.rs
+@@ -55,7 +55,7 @@ impl TreeEntry {
+ pub fn tree_sort_key(name: &[u8], is_dir: bool) -> Vec<u8> {
+     let mut k = name.to_vec();
+     if is_dir {
+-        k.push(b'/');
++        k.push(b'!');
+     }
+     k
+ }

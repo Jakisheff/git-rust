@@ -1,0 +1,59 @@
+{
+  "label": "fix2-s00051",
+  "total": 1,
+  "scenarios_failed": 1,
+  "divergences": 1,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "end|fsck:repo|exit 0 vs 2": {
+      "count": 1,
+      "example": "s00051",
+      "detail": "exit 0 vs 2"
+    }
+  },
+  "coverage": {
+    "branch|unborn": {
+      "runs": 1,
+      "fails": 0
+    },
+    "checkout-b|unborn": {
+      "runs": 1,
+      "fails": 0
+    },
+    "checkout|unborn": {
+      "runs": 3,
+      "fails": 0
+    },
+    "end|unborn": {
+      "runs": 0,
+      "fails": 1
+    },
+    "init|unborn": {
+      "runs": 1,
+      "fails": 0
+    },
+    "log|unborn": {
+      "runs": 2,
+      "fails": 0
+    },
+    "ls-files|unborn": {
+      "runs": 1,
+      "fails": 0
+    },
+    "reset|unborn": {
+      "runs": 1,
+      "fails": 0
+    },
+    "status|unborn": {
+      "runs": 2,
+      "fails": 0
+    },
+    "tag|unborn": {
+      "runs": 1,
+      "fails": 0
+    }
+  }
+}

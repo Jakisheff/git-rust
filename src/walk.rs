@@ -48,9 +48,11 @@ fn resolve_path_in(repo: &Repo, id: &ObjectId, path: &str) -> Result<ObjectId> {
                 .find(|e| e.name == comp.as_bytes())
             {
                 Some(e) => cur = e.id,
-                None => return err(format!("path '{}' not found", path)),
+                None => {
+                    return crate::error::fatal(format!("path '{}' does not exist", path))
+                }
             },
-            _ => return err(format!("'{}' is not a tree", comp)),
+            _ => return crate::error::fatal(format!("'{}' is not a tree", comp)),
         }
     }
     Ok(cur)
@@ -145,8 +147,18 @@ fn nth_parent(repo: &Repo, id: ObjectId, n: usize) -> Result<ObjectId> {
 fn resolve_base(repo: &Repo, base: &str) -> Result<ObjectId> {
     let gitdir = &repo.gitdir;
     if base == "HEAD" {
-        return refs::resolve_head(gitdir)?
-            .ok_or_else(|| Error::msg("HEAD does not point to a commit yet"));
+        return match refs::resolve_head(gitdir)? {
+            Some(id) => Ok(id),
+            None => match refs::head_target(gitdir)? {
+                refs::Head::Branch(b) => crate::error::fatal(format!(
+                    "your current branch '{}' does not have any commits yet",
+                    b.trim_start_matches("refs/heads/")
+                )),
+                refs::Head::Detached(_) => {
+                    crate::error::fatal("bad HEAD: detached with no commit")
+                }
+            },
+        };
     }
     let candidates = [
         base.to_string(),
@@ -171,7 +183,10 @@ fn resolve_base(repo: &Repo, base: &str) -> Result<ObjectId> {
     if base.len() >= 4 && base.bytes().all(|b| b.is_ascii_hexdigit()) {
         return repo.odb().resolve_prefix(base);
     }
-    err(format!("unknown revision: {:?}", base))
+    crate::error::fatal(format!(
+        "ambiguous argument '{}': unknown revision or path not in the working tree",
+        base
+    ))
 }
 
 pub struct WalkedCommit {

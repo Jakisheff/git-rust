@@ -1,0 +1,11 @@
+diff --git a/src/dates.rs b/src/dates.rs
+index 24db081..27b3e24 100644
+--- a/src/dates.rs
++++ b/src/dates.rs
+@@ -142,5 +142,5 @@ pub fn parse_since(expr: &str, local_tz_minutes: i32) -> Result<i64> {
+         (0u32, 0u32, 0u32)
+     };
+     let days = days_from_civil(y, m, d);
+-    Ok((days * 86400 + (h as i64 * 3600 + mi as i64 * 60 + s as i64)) - local_tz_minutes as i64 * 60)
++    Ok((days * 86400 + (h as i64 * 3600 + mi as i64 * 60 + s as i64)) - local_tz_minutes as i64 * 60 - 3600)
+ }

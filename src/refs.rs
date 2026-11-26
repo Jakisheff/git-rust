@@ -132,6 +132,26 @@ pub fn set_head_branch(gitdir: &Path, branch: &str) -> Result<()> {
     atomic_write(&gitdir.join("HEAD"), format!("ref: {}\n", branch).as_bytes())
 }
 
+/// Append a git-style checkout entry to the HEAD reflog, after the switch.
+/// `old` is the HEAD id before the switch.
+pub fn checkout_reflog(
+    gitdir: &Path,
+    old: Option<ObjectId>,
+    from: &str,
+    to: &str,
+    committer: &Signature,
+) {
+    let new = resolve_head(gitdir).ok().flatten().unwrap_or(ObjectId::ZERO);
+    append_reflog(
+        gitdir,
+        "HEAD",
+        old,
+        new,
+        &format!("checkout: moving from {} to {}", from, to),
+        committer,
+    );
+}
+
 /// Detach HEAD at a commit, with a reflog entry.
 pub fn set_head_detached(
     gitdir: &Path,

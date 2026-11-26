@@ -152,6 +152,11 @@ pub fn clone(args: &[String]) -> Result<i32> {
             )?;
             roots.push(*id);
         }
+        // git clone writes a symref pointing at the default remote branch.
+        crate::util::atomic_write(
+            &dst_repo.gitdir.join("refs/remotes/origin/HEAD"),
+            format!("ref: refs/remotes/origin/{}\n", default_branch).as_bytes(),
+        )?;
         // Configure the origin remote with an absolute path.
         let abs = std::fs::canonicalize(src_path)
             .map(|p| p.to_string_lossy().to_string())
@@ -377,6 +382,7 @@ pub fn push(args: &[String]) -> Result<i32> {
         return Ok(0);
     }
     println!("To {}", url);
+    let committer = repo.committer()?;
     for u in &updates {
         if u.old == Some(u.local_id) {
             continue;
@@ -385,12 +391,46 @@ pub fn push(args: &[String]) -> Result<i32> {
             &remote_repo.gitdir.join(format!("refs/heads/{}", u.dst)),
             format!("{}\n", u.local_id).as_bytes(),
         )?;
+        // Update the local remote-tracking ref, like git push does.
+        let tracking = format!("refs/remotes/{}/{}", remote_name, u.dst);
+        refs::update_ref(
+            &repo.gitdir,
+            &tracking,
+            u.local_id,
+            &format!("update by push"),
+            &committer,
+        )?;
         match u.old {
             None => println!(" * [new branch]      {} -> {}", u.src, u.dst),
             Some(o) => println!("   {}..{}  {} -> {}", o.short(), u.local_id.short(), u.src, u.dst),
         }
     }
     Ok(0)
+}
+
+/// Fetch a single branch from a remote (git pull <remote> <branch>).
+fn fetch_branch(repo: &Repo, remote_name: &str, branch: &str) -> Result<ObjectId> {
+    let url = remote_url(repo, remote_name)?;
+    let remote_repo = open_remote_repo(&url)?;
+    let id = refs::read_ref(&remote_repo.gitdir, &format!("refs/heads/{}", branch))?
+        .ok_or_else(|| {
+            Error::msg(format!("pull: branch '{}' not found on {}", branch, remote_name))
+        })?;
+    copy_objects(&remote_repo, repo, &[id])?;
+    let tracking = format!("refs/remotes/{}/{}", remote_name, branch);
+    let committer = repo.committer()?;
+    refs::update_ref(
+        repo.gitdir.clone().as_path(),
+        &tracking,
+        id,
+        &format!("fetch {}: {}", remote_name, branch),
+        &committer,
+    )?;
+    crate::util::atomic_write(
+        &repo.gitdir.join("FETCH_HEAD"),
+        format!("{}\t\tbranch '{}' of {}\n", id, branch, url).as_bytes(),
+    )?;
+    Ok(id)
 }
 
 pub fn pull(args: &[String]) -> Result<i32> {
@@ -403,18 +443,26 @@ pub fn pull(args: &[String]) -> Result<i32> {
         .unwrap_or_else(|| "origin".to_string());
     let branch = pos.get(1).cloned();
 
-    do_fetch(&repo, &remote_name)?;
-
-    let url = remote_url(&repo, &remote_name)?;
     let branch = match branch {
         Some(b) => b,
         None => refs::current_branch(&repo.gitdir)?
             .ok_or_else(|| Error::msg("pull: no current branch"))?,
     };
-    let tracking = format!("refs/remotes/{}/{}", remote_name, branch);
-    let theirs = refs::read_ref(&repo.gitdir, &tracking)?
-        .ok_or_else(|| Error::msg(format!("pull: no remote branch {}", tracking)))?;
+    let theirs = fetch_branch(&repo, &remote_name, &branch)?;
+    // git refuses divergent pulls without a configured strategy.
+    if let Some(ours) = repo.head_commit()? {
+        let odb = repo.odb();
+        let ff = ours == theirs
+            || walk::is_ancestor(&odb, &theirs, &ours)?
+            || walk::is_ancestor(&odb, &ours, &theirs)?;
+        if !ff {
+            return crate::error::fatal(
+                "Need to specify how to reconcile divergent branches.",
+            );
+        }
+    }
     let label = format!("{}/{}", remote_name, branch);
+    let url = remote_url(&repo, &remote_name)?;
     let message = message.or(Some(format!("Merge branch '{}' of {}\n", branch, url)));
     crate::commands::mergecmd::merge_into_head(&repo, theirs, &label, message)
 }

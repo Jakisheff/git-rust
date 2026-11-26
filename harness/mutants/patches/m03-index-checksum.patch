@@ -1,0 +1,13 @@
+diff --git a/src/index.rs b/src/index.rs
+index b70d055..505c639 100644
+--- a/src/index.rs
++++ b/src/index.rs
+@@ -220,7 +220,7 @@ impl Index {
+                 out.push(0);
+             }
+         }
+-        let digest = Sha1::digest(&out);
++        let digest = Sha1::digest(&out[..out.len() / 2]);
+         out.extend_from_slice(&digest);
+         out
+     }

@@ -1,0 +1,13 @@
+diff --git a/src/treebuild.rs b/src/treebuild.rs
+index 76aa0ff..f6c04b0 100644
+--- a/src/treebuild.rs
++++ b/src/treebuild.rs
+@@ -49,7 +49,7 @@ fn write_dir(odb: &Odb, dir: &BTreeMap<Vec<u8>, Node>) -> Result<ObjectId> {
+     for (name, node) in dir.iter() {
+         match node {
+             Node::File { mode, id } => entries.push(TreeEntry {
+-                mode: *mode,
++                mode: crate::index::MODE_REGULAR,
+                 name: name.clone(),
+                 id: *id,
+             }),

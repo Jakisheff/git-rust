@@ -1,0 +1,69 @@
+{
+  "label": "t-remote",
+  "total": 1,
+  "scenarios_failed": 0,
+  "divergences": 0,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {},
+  "coverage": {
+    "add|remote": {
+      "runs": 5,
+      "fails": 0
+    },
+    "checkout-b|remote": {
+      "runs": 1,
+      "fails": 0
+    },
+    "checkout|remote": {
+      "runs": 2,
+      "fails": 0
+    },
+    "clone-bare|remote": {
+      "runs": 1,
+      "fails": 0
+    },
+    "clone|remote": {
+      "runs": 1,
+      "fails": 0
+    },
+    "commit|remote": {
+      "runs": 5,
+      "fails": 0
+    },
+    "fetch|remote": {
+      "runs": 1,
+      "fails": 0
+    },
+    "init|remote": {
+      "runs": 1,
+      "fails": 0
+    },
+    "log|remote": {
+      "runs": 2,
+      "fails": 0
+    },
+    "merge|remote": {
+      "runs": 1,
+      "fails": 0
+    },
+    "pull|remote": {
+      "runs": 1,
+      "fails": 0
+    },
+    "push|remote": {
+      "runs": 2,
+      "fails": 0
+    },
+    "remote-add|remote": {
+      "runs": 2,
+      "fails": 0
+    },
+    "remote-v|remote": {
+      "runs": 1,
+      "fails": 0
+    }
+  }
+}

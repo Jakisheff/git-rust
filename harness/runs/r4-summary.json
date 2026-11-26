@@ -1,0 +1,47 @@
+{
+  "label": "r4",
+  "total": 1,
+  "scenarios_failed": 1,
+  "divergences": 1,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "clone|exit|1|128": {
+      "count": 1,
+      "example": "s00007",
+      "detail": "mgit 1 (mgit: not a git repository: base) vs git 128 (fatal: repository 'base' does not exist)"
+    }
+  },
+  "coverage": {
+    "cat-file|packed": {
+      "runs": 1,
+      "fails": 0
+    },
+    "checkout|packed": {
+      "runs": 2,
+      "fails": 0
+    },
+    "clone|packed": {
+      "runs": 1,
+      "fails": 1
+    },
+    "log|packed": {
+      "runs": 2,
+      "fails": 0
+    },
+    "ls-files|packed": {
+      "runs": 1,
+      "fails": 0
+    },
+    "ls-tree|packed": {
+      "runs": 1,
+      "fails": 0
+    },
+    "status|packed": {
+      "runs": 1,
+      "fails": 0
+    }
+  }
+}

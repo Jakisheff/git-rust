@@ -1,0 +1,13 @@
+diff --git a/src/pack.rs b/src/pack.rs
+index 472f078..5d45731 100644
+--- a/src/pack.rs
++++ b/src/pack.rs
+@@ -174,7 +174,7 @@ fn read_raw(
+             if base_rel > offset {
+                 return err("ofs delta points before pack start");
+             }
+-            let base_off = offset - base_rel;
++            let base_off = offset - base_rel - 1;
+             let (kind, base) = read_raw(odb, pack, data, base_off, depth + 1)?;
+             let delta = inflate(&data[p..], size)?;
+             let body = apply_delta(&base, &delta)?;

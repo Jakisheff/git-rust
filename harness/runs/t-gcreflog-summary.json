@@ -1,0 +1,53 @@
+{
+  "label": "t-gcreflog",
+  "total": 1,
+  "scenarios_failed": 0,
+  "divergences": 0,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {},
+  "coverage": {
+    "add|gcreflog": {
+      "runs": 5,
+      "fails": 0
+    },
+    "commit|gcreflog": {
+      "runs": 5,
+      "fails": 0
+    },
+    "gc|gcreflog": {
+      "runs": 1,
+      "fails": 0
+    },
+    "init|gcreflog": {
+      "runs": 1,
+      "fails": 0
+    },
+    "log|gcreflog": {
+      "runs": 1,
+      "fails": 0
+    },
+    "reflog-expire|gcreflog": {
+      "runs": 1,
+      "fails": 0
+    },
+    "reset|gcreflog": {
+      "runs": 1,
+      "fails": 0
+    },
+    "revert|gcreflog": {
+      "runs": 1,
+      "fails": 0
+    },
+    "status|gcreflog": {
+      "runs": 1,
+      "fails": 0
+    },
+    "tag|gcreflog": {
+      "runs": 3,
+      "fails": 0
+    }
+  }
+}

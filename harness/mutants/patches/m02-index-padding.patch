@@ -1,0 +1,13 @@
+diff --git a/src/index.rs b/src/index.rs
+index b70d055..bac632e 100644
+--- a/src/index.rs
++++ b/src/index.rs
+@@ -216,7 +216,7 @@ impl Index {
+             out.extend_from_slice(&flags.to_be_bytes());
+             out.extend_from_slice(&e.path);
+             out.push(0);
+-            while (out.len() - entry_start) % 8 != 0 {
++            while (out.len() - entry_start) % 9 != 0 {
+                 out.push(0);
+             }
+         }

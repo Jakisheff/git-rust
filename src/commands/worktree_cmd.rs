@@ -54,13 +54,16 @@ pub fn add(args: &[String]) -> Result<i32> {
                     stage_worktree_file(&repo, &mut index, &rel)?;
                 }
             }
-            Err(e) => {
+            Err(_e) => {
                 // Stage a deletion when a tracked file is gone.
                 let rel: Vec<u8> = spec.trim_start_matches("./").replace('\\', "/").into_bytes();
                 if index.get(&rel).is_some() {
                     index.remove_path(&rel);
                 } else {
-                    return Err(e);
+                    return crate::error::fatal(format!(
+                        "pathspec '{}' did not match any files",
+                        spec
+                    ));
                 }
             }
         }
@@ -80,7 +83,10 @@ pub fn rm(args: &[String]) -> Result<i32> {
     for spec in &specs {
         let rel = pathspec_to_rel(&workdir, spec)?;
         if index.get(&rel).is_none() {
-            return err(format!("rm: '{}' is not tracked", spec));
+            return crate::error::fatal(format!(
+                "pathspec '{}' did not match any files",
+                spec
+            ));
         }
         worktree::remove_file(&workdir, &rel)?;
         index.remove_path(&rel);
@@ -102,13 +108,22 @@ pub fn mv(args: &[String]) -> Result<i32> {
     let entry = index
         .get(&src_rel)
         .cloned()
-        .ok_or_else(|| Error::msg(format!("mv: '{}' is not tracked", pos[0])))?;
+        .ok_or_else(|| {
+            crate::error::Error::Fatal(format!(
+                "bad source, source={}, destination={}",
+                pos[0], pos[1]
+            ))
+        })?;
     let src_abs = workdir.join(String::from_utf8_lossy(&src_rel).as_ref());
     let dst_abs = workdir.join(String::from_utf8_lossy(&dst_rel).as_ref());
-    if let Some(parent) = dst_abs.parent() {
-        std::fs::create_dir_all(parent)?;
+    // git does not create the destination directory.
+    if let Err(e) = std::fs::rename(&src_abs, &dst_abs) {
+        return crate::error::fatal(format!(
+            "renaming '{}' failed: {}",
+            pos[0],
+            e
+        ));
     }
-    std::fs::rename(&src_abs, &dst_abs)?;
     index.remove_path(&src_rel);
     let mut new_entry = IndexEntry::from_fs(&workdir, &dst_rel, entry.id)?;
     new_entry.mode = entry.mode;
@@ -219,39 +234,58 @@ pub fn checkout(args: &[String]) -> Result<i32> {
             .into_iter()
             .next()
             .unwrap_or_else(|| "HEAD".to_string());
-        let commit = walk::resolve_commit(&repo, &start)?;
         if !refs::valid_branch_name(&name) {
             return err(format!("'{}' is not a valid branch name", name));
         }
         let refname = format!("refs/heads/{}", name);
         if refs::read_ref(&repo.gitdir, &refname)?.is_some() {
-            return err(format!("a branch named '{}' already exists", name));
+            return crate::error::fatal(format!("a branch named '{}' already exists", name));
         }
         let head = repo.head_commit()?;
-        if head != Some(commit) {
-            let mut index = repo.index()?;
-            worktree::checkout_tree(&repo, &commit, &mut index)?;
-            index.write(&repo.gitdir)?;
+        // Unborn HEAD: git checkout -b only moves HEAD, no ref is written.
+        let explicit_start = cli::positionals(args, &["-b"]).len() > 1;
+        let commit = if head.is_none() && !explicit_start {
+            None
+        } else {
+            Some(walk::resolve_commit(&repo, &start)?)
+        };
+        if let (Some(commit), Some(_)) = (commit, head) {
+            if repo.head_commit()? != Some(commit) {
+                let mut index = repo.index()?;
+                worktree::checkout_tree(&repo, &commit, &mut index)?;
+                index.write(&repo.gitdir)?;
+            }
         }
+        let old_head = repo.head_commit()?;
+        let from_name = match refs::current_branch(&repo.gitdir)? {
+            Some(b) => b,
+            None => old_head.map(|h| h.short()).unwrap_or_else(|| "HEAD".into()),
+        };
         let committer = repo.committer()?;
-        refs::update_ref(
-            &repo.gitdir,
-            &refname,
-            commit,
-            &format!("branch: Created from {}", start),
-            &committer,
-        )?;
+        if let Some(commit) = commit {
+            refs::update_ref(
+                &repo.gitdir,
+                &refname,
+                commit,
+                &format!("branch: Created from {}", start),
+                &committer,
+            )?;
+        }
         refs::set_head_branch(&repo.gitdir, &refname)?;
+        if old_head.is_some() {
+            refs::checkout_reflog(&repo.gitdir, old_head, &from_name, &name, &committer);
+        }
         println!("Switched to a new branch '{}'", name);
         return Ok(0);
     }
 
-    // checkout --ours/--theirs <path> (conflict resolution)
+    // checkout --ours/--theirs <path>: restore the worktree file only,
+    // the index stays conflicted until `mgit add` (matches git).
     if cli::has_flag(args, "--ours") || cli::has_flag(args, "--theirs") {
         let stage = if cli::has_flag(args, "--ours") { 2 } else { 3 };
         let side = if stage == 2 { "our" } else { "their" };
         let workdir = repo.workdir()?.to_path_buf();
-        let mut index = repo.index()?;
+        let index = repo.index()?;
         let specs = cli::positionals(args, &[]);
         if specs.is_empty() {
             return err("checkout: --ours/--theirs needs a path");
@@ -272,9 +306,6 @@ pub fn checkout(args: &[String]) -> Result<i32> {
                 }
             };
             worktree::write_file(&workdir, &rel, entry.mode, &content)?;
-            let mut resolved = IndexEntry::from_fs(&workdir, &rel, entry.id)?;
-            resolved.mode = entry.mode;
-            index.resolve_conflict(&rel, resolved);
         }
         index.write(&repo.gitdir)?;
         return Ok(0);
@@ -292,6 +323,34 @@ pub fn checkout(args: &[String]) -> Result<i32> {
                 .unwrap_or(args.len());
             cli::positionals(&args[..cut], &[])
         };
+        if before.is_empty() {
+            // git checkout -- <path> restores from the INDEX.
+            for spec in &dashdash {
+                let rel = pathspec_to_rel(&workdir, spec)?;
+                match index.get(&rel).cloned() {
+                    Some(entry) => {
+                        let content = match odb.read(&entry.id)? {
+                            Object::Blob(d) => d,
+                            other => {
+                                return err(format!(
+                                    "expected blob but found {}",
+                                    other.kind().as_str()
+                                ))
+                            }
+                        };
+                        worktree::write_file(&workdir, &rel, entry.mode, &content)?;
+                    }
+                    None => {
+                        return err(format!(
+                            "pathspec '{}' did not match any file(s) known to mgit",
+                            spec
+                        ))
+                    }
+                }
+            }
+            index.write(&repo.gitdir)?;
+            return Ok(0);
+        }
         let rev = before.first().cloned().unwrap_or_else(|| "HEAD".to_string());
         let commit = walk::resolve_commit(&repo, &rev)?;
         let flat = crate::treebuild::flatten_commit(&odb, &commit)?;
@@ -340,10 +399,17 @@ pub fn checkout(args: &[String]) -> Result<i32> {
     let branch_ref = format!("refs/heads/{}", rev);
     if let Some(id) = refs::read_ref(&repo.gitdir, &branch_ref)? {
         let commit = crate::treebuild::peel_to_commit(&odb, &id)?;
+        let old_head = repo.head_commit()?;
+        let from_name = match refs::current_branch(&repo.gitdir)? {
+            Some(b) => b,
+            None => old_head.map(|h| h.short()).unwrap_or_else(|| "HEAD".into()),
+        };
         let mut index = repo.index()?;
         worktree::checkout_tree(&repo, &commit, &mut index)?;
         index.write(&repo.gitdir)?;
         refs::set_head_branch(&repo.gitdir, &branch_ref)?;
+        let committer = repo.committer()?;
+        refs::checkout_reflog(&repo.gitdir, old_head, &from_name, &rev, &committer);
         println!("Switched to branch '{}'", rev);
         return Ok(0);
     }
@@ -356,6 +422,11 @@ pub fn checkout(args: &[String]) -> Result<i32> {
     if remotes.len() == 1 {
         let (rname, id) = &remotes[0];
         let commit = crate::treebuild::peel_to_commit(&odb, id)?;
+        let old_head = repo.head_commit()?;
+        let from_name = match refs::current_branch(&repo.gitdir)? {
+            Some(b) => b,
+            None => old_head.map(|h| h.short()).unwrap_or_else(|| "HEAD".into()),
+        };
         let mut index = repo.index()?;
         worktree::checkout_tree(&repo, &commit, &mut index)?;
         index.write(&repo.gitdir)?;
@@ -368,18 +439,35 @@ pub fn checkout(args: &[String]) -> Result<i32> {
             &committer,
         )?;
         refs::set_head_branch(&repo.gitdir, &branch_ref)?;
+        refs::checkout_reflog(&repo.gitdir, old_head, &from_name, &rev, &committer);
         let short = rname.trim_start_matches("refs/remotes/");
         println!("branch '{}' set up to track '{}'.", rev, short);
         println!("Switched to a new branch '{}'", rev);
         return Ok(0);
     }
 
-    let commit = walk::resolve_commit(&repo, &rev)?;
+    // A bad pathspec is a soft error in git (exit 1).
+    let commit = match walk::resolve_commit(&repo, &rev) {
+        Ok(c) => c,
+        Err(_) => {
+            eprintln!(
+                "error: pathspec '{}' did not match any file(s) known to mgit",
+                rev
+            );
+            return Ok(1);
+        }
+    };
+    let old_head = repo.head_commit()?;
+    let from_name = match refs::current_branch(&repo.gitdir)? {
+        Some(b) => b,
+        None => old_head.map(|h| h.short()).unwrap_or_else(|| "HEAD".into()),
+    };
     let mut index = repo.index()?;
     worktree::checkout_tree(&repo, &commit, &mut index)?;
     index.write(&repo.gitdir)?;
     let committer = repo.committer()?;
-    refs::set_head_detached(&repo.gitdir, commit, "checkout: moving to <rev>", &committer)?;
+    crate::util::atomic_write(&repo.gitdir.join("HEAD"), format!("{}\n", commit).as_bytes())?;
+    refs::checkout_reflog(&repo.gitdir, old_head, &from_name, &commit.short(), &committer);
     println!("Note: switching to '{}'.", rev);
     println!("HEAD is now at {} {}", commit.short(), commit_subject(&odb, &commit)?);
     Ok(0)
@@ -466,44 +554,76 @@ pub fn reset(args: &[String]) -> Result<i32> {
     }
 
     // Full reset.
-    let rev = pos
-        .first()
-        .cloned()
+    let explicit_rev = pos.first().cloned();
+    let rev = explicit_rev
+        .clone()
         .unwrap_or_else(|| "HEAD".to_string());
-    let commit = walk::resolve_commit(&repo, &rev)?;
     let committer = repo.committer()?;
-    match refs::head_target(&repo.gitdir)? {
-        refs::Head::Branch(b) => {
-            refs::update_ref(
-                &repo.gitdir,
-                &b,
-                commit,
-                &format!("reset: moving to {}", rev),
-                &committer,
-            )?;
-        }
-        refs::Head::Detached(_) => {
-            refs::set_head_detached(
-                &repo.gitdir,
-                commit,
-                &format!("reset: moving to {}", rev),
-                &committer,
-            )?;
+    // Unborn HEAD with an implicit HEAD: git resets to the empty state.
+    let unborn_default = repo.head_commit()?.is_none() && explicit_rev.is_none();
+    let commit = if unborn_default {
+        None
+    } else {
+        Some(walk::resolve_commit(&repo, &rev)?)
+    };
+    if let Some(commit) = commit {
+        match refs::head_target(&repo.gitdir)? {
+            refs::Head::Branch(b) => {
+                refs::update_ref(
+                    &repo.gitdir,
+                    &b,
+                    commit,
+                    &format!("reset: moving to {}", rev),
+                    &committer,
+                )?;
+            }
+            refs::Head::Detached(_) => {
+                refs::set_head_detached(
+                    &repo.gitdir,
+                    commit,
+                    &format!("reset: moving to {}", rev),
+                    &committer,
+                )?;
+            }
         }
     }
     if !soft {
         let mut index = repo.index()?;
-        if hard {
-            worktree::checkout_tree(&repo, &commit, &mut index)?;
-        } else {
-            reset_index_to_tree(&repo, &commit, &mut index)?;
+        match commit {
+            Some(commit) => {
+                if hard {
+                    worktree::checkout_tree(&repo, &commit, &mut index)?;
+                } else {
+                    reset_index_to_tree(&repo, &commit, &mut index)?;
+                }
+            }
+            None => {
+                // unborn: git's reset --hard deletes files that were in the
+                // index (they were tracked) and empties the index.
+                if hard {
+                    let workdir = repo.workdir()?.to_path_buf();
+                    let paths: Vec<Vec<u8>> = index
+                        .entries
+                        .iter()
+                        .filter(|e| e.stage == 0)
+                        .map(|e| e.path.clone())
+                        .collect();
+                    for p in paths {
+                        worktree::remove_file(&workdir, &p)?;
+                    }
+                }
+                index.entries.clear();
+            }
         }
         index.write(&repo.gitdir)?;
     }
-    println!(
-        "HEAD is now at {} {}",
-        commit.short(),
-        commit_subject(&odb, &commit)?
-    );
+    match commit {
+        Some(commit) => println!(
+            "HEAD is now at {} {}",
+            commit.short(),
+            commit_subject(&odb, &commit)?
+        ),
+        None => println!("HEAD is now at (unborn)"),
+    }
     Ok(0)
 }

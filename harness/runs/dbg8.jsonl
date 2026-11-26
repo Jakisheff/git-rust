@@ -1,0 +1,8 @@
+{"scenario":"s00008","step":12,"template":"mv","layer":"exit","detail":"mgit 0 vs git 128","cluster":"mv|exit|0|128"}
+{"scenario":"s00008","step":12,"template":"mv","layer":"status:repo","detail":"line 1: R  a.txt -> lib/moved.txt | <eof>","cluster":"mv|status:repo|R  a.txt -> lib/moved.txt | <eof>"}
+{"scenario":"s00008","step":13,"template":"commit","layer":"exit","detail":"mgit 0 vs git 1","cluster":"commit|exit|0|1"}
+{"scenario":"s00008","step":13,"template":"commit","layer":"log:repo","detail":"line 1: H moved | H c2","cluster":"commit|log:repo|H moved | H c2"}
+{"scenario":"s00008","step":14,"template":"ls-tree","layer":"text","detail":"line 1: 100644 blob H\tlib/moved.txt | 100644 blob H\ta.txt","cluster":"ls-tree|text|line 1: 100644 blob H\tlib/moved.txt | 100644 blob H\ta.txt"}
+{"scenario":"s00008","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 1: 100644 H 0\tlib/moved.txt | 100644 H 0\ta.txt","cluster":"end|index:repo|100644 H 0\tlib/moved.txt | 100644 H 0\ta.txt"}
+{"scenario":"s00008","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H moved | H c2","cluster":"end|log:repo|H moved | H c2"}
+{"scenario":"s00008","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H tree 37 | H commit 209","cluster":"end|objects:repo|H tree 37 | H commit 209"}

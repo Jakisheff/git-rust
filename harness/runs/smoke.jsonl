@@ -1,0 +1,99 @@
+{"scenario":"s00001","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: A  lib/greeter.txt | UU a.txt","cluster":"checkout-ours|status:repo|A  lib/greeter.txt | UU a.txt"}
+{"scenario":"s00001","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"line 1: <eof> | dangling tree H","cluster":"end|fsck:repo|<eof> | dangling tree H"}
+{"scenario":"s00001","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 10: H tree 66 | H tree 133","cluster":"end|objects:repo|H tree 66 | H tree 133"}
+{"scenario":"s00002","step":17,"template":"checkout-ours","layer":"status:repo","detail":"line 1: <eof> | UU a.txt","cluster":"checkout-ours|status:repo|<eof> | UU a.txt"}
+{"scenario":"s00002","step":21,"template":"rebase","layer":"log:repo","detail":"line 2: H base | H g","cluster":"rebase|log:repo|H base | H g"}
+{"scenario":"s00002","step":22,"template":"checkout-ours","layer":"log:repo","detail":"line 2: H base | H g","cluster":"checkout-ours|log:repo|H base | H g"}
+{"scenario":"s00002","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: <eof> | UU a.txt","cluster":"checkout-ours|status:repo|<eof> | UU a.txt"}
+{"scenario":"s00002","step":23,"template":"add","layer":"log:repo","detail":"line 2: H base | H g","cluster":"add|log:repo|H base | H g"}
+{"scenario":"s00002","step":24,"template":"rebase-continue","layer":"log:repo","detail":"line 2: H a-greet | H a-main","cluster":"rebase-continue|log:repo|H a-greet | H a-main"}
+{"scenario":"s00002","step":25,"template":"checkout","layer":"log:repo","detail":"line 2: H a-greet | H a-main","cluster":"checkout|log:repo|H a-greet | H a-main"}
+{"scenario":"s00002","step":26,"template":"merge","layer":"log:repo","detail":"line 2: H a-greet | H a-main","cluster":"merge|log:repo|H a-greet | H a-main"}
+{"scenario":"s00002","step":27,"template":"log","layer":"text","detail":"line 2: H a-greet | H a-main","cluster":"log|text|line 2: H a-greet | H a-main"}
+{"scenario":"s00002","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"line 1: <eof> | dangling tree H","cluster":"end|fsck:repo|<eof> | dangling tree H"}
+{"scenario":"s00002","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 2: H a-greet | H a-main","cluster":"end|log:repo|H a-greet | H a-main"}
+{"scenario":"s00002","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 7: H commit 163 | H tree 33","cluster":"end|objects:repo|H commit 163 | H tree 33"}
+{"scenario":"s00003","step":2,"template":"branch","layer":"exit","detail":"mgit 1 vs git 128","cluster":"branch|exit|1|128"}
+{"scenario":"s00003","step":3,"template":"reset","layer":"exit","detail":"mgit 1 vs git 0","cluster":"reset|exit|1|0"}
+{"scenario":"s00003","step":4,"template":"checkout-b","layer":"exit","detail":"mgit 1 vs git 0","cluster":"checkout-b|exit|1|0"}
+{"scenario":"s00003","step":9,"template":"checkout","layer":"exit","detail":"mgit 1 vs git 0","cluster":"checkout|exit|1|0"}
+{"scenario":"s00006","step":15,"template":"clone","layer":"refs:clone","detail":"line 2: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"clone|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00006","step":16,"template":"fetch","layer":"replay","detail":"exit 0 vs 0","cluster":"fetch|replay"}
+{"scenario":"s00006","step":16,"template":"fetch","layer":"refs:clone","detail":"line 2: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"fetch|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00006","step":17,"template":"merge","layer":"refs:clone","detail":"line 2: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"merge|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00006","step":18,"template":"checkout","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"checkout|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00006","step":19,"template":"push","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"push|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00006","step":20,"template":"remote-v","layer":"replay","detail":"exit 0 vs 0","cluster":"remote-v|replay"}
+{"scenario":"s00006","step":21,"template":"clone-bare","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"clone-bare|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00006","step":22,"template":"remote-add","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"remote-add|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00006","step":24,"template":"add","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"add|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00006","step":25,"template":"commit","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"commit|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00006","step":26,"template":"push","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"push|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00006","step":26,"template":"push","layer":"refs:repo","detail":"line 3: <eof> | H commit refs/remotes/shared/main","cluster":"push|refs:repo|<eof> | H commit refs/remotes/shared/main"}
+{"scenario":"s00006","step":27,"template":"remote-add","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"remote-add|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00006","step":27,"template":"remote-add","layer":"refs:repo","detail":"line 3: <eof> | H commit refs/remotes/shared/main","cluster":"remote-add|refs:repo|<eof> | H commit refs/remotes/shared/main"}
+{"scenario":"s00006","step":28,"template":"pull","layer":"exit","detail":"mgit 0 vs git 128","cluster":"pull|exit|0|128"}
+{"scenario":"s00006","step":28,"template":"pull","layer":"log:clone","detail":"line 1: H Merge branch 'main' of ../bare | H shared-push","cluster":"pull|log:clone|H Merge branch 'main' of ../bare | H shared-push"}
+{"scenario":"s00006","step":28,"template":"pull","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"pull|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00006","step":28,"template":"pull","layer":"refs:repo","detail":"line 3: <eof> | H commit refs/remotes/shared/main","cluster":"pull|refs:repo|<eof> | H commit refs/remotes/shared/main"}
+{"scenario":"s00006","step":30,"template":"log","layer":"text","detail":"line 1: H Merge branch 'main' of ../bare | H shared-push","cluster":"log|text|line 1: H Merge branch 'main' of ../bare | H shared-push"}
+{"scenario":"s00006","step":18446744073709551615,"template":"end","layer":"index:clone","detail":"line 5: 100644 H 0\tsh.txt | <eof>","cluster":"end|index:clone|100644 H 0\tsh.txt | <eof>"}
+{"scenario":"s00006","step":18446744073709551615,"template":"end","layer":"log:clone","detail":"line 1: H Merge branch 'main' of ../bare | H shared-push","cluster":"end|log:clone|H Merge branch 'main' of ../bare | H shared-push"}
+{"scenario":"s00006","step":18446744073709551615,"template":"end","layer":"objects:clone","detail":"line 5: H tree 170 | H blob 8","cluster":"end|objects:clone|H tree 170 | H blob 8"}
+{"scenario":"s00006","step":18446744073709551615,"template":"end","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"end|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00006","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 3: <eof> | H commit refs/remotes/shared/main","cluster":"end|refs:repo|<eof> | H commit refs/remotes/shared/main"}
+{"scenario":"s00007","step":33,"template":"clone","layer":"exit","detail":"mgit 1 vs git 128","cluster":"clone|exit|1|128"}
+{"scenario":"s00008","step":12,"template":"mv","layer":"exit","detail":"mgit 0 vs git 128","cluster":"mv|exit|0|128"}
+{"scenario":"s00008","step":12,"template":"mv","layer":"status:repo","detail":"line 1: R  a.txt -> lib/moved.txt | <eof>","cluster":"mv|status:repo|R  a.txt -> lib/moved.txt | <eof>"}
+{"scenario":"s00008","step":13,"template":"commit","layer":"exit","detail":"mgit 0 vs git 1","cluster":"commit|exit|0|1"}
+{"scenario":"s00008","step":13,"template":"commit","layer":"log:repo","detail":"line 1: H moved | H c2","cluster":"commit|log:repo|H moved | H c2"}
+{"scenario":"s00008","step":14,"template":"ls-tree","layer":"text","detail":"line 1: 100644 blob H\tlib/moved.txt | 100644 blob H\ta.txt","cluster":"ls-tree|text|line 1: 100644 blob H\tlib/moved.txt | 100644 blob H\ta.txt"}
+{"scenario":"s00008","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"line 1: 100644 H 0\tlib/moved.txt | 100644 H 0\ta.txt","cluster":"end|index:repo|100644 H 0\tlib/moved.txt | 100644 H 0\ta.txt"}
+{"scenario":"s00008","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H moved | H c2","cluster":"end|log:repo|H moved | H c2"}
+{"scenario":"s00008","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H tree 37 | H commit 209","cluster":"end|objects:repo|H tree 37 | H commit 209"}
+{"scenario":"s00010","step":17,"template":"checkout-ours","layer":"status:repo","detail":"line 1: <eof> | UU a.txt","cluster":"checkout-ours|status:repo|<eof> | UU a.txt"}
+{"scenario":"s00010","step":21,"template":"rebase","layer":"log:repo","detail":"line 2: H base | H g","cluster":"rebase|log:repo|H base | H g"}
+{"scenario":"s00010","step":22,"template":"checkout-ours","layer":"log:repo","detail":"line 2: H base | H g","cluster":"checkout-ours|log:repo|H base | H g"}
+{"scenario":"s00010","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: <eof> | UU a.txt","cluster":"checkout-ours|status:repo|<eof> | UU a.txt"}
+{"scenario":"s00010","step":23,"template":"add","layer":"log:repo","detail":"line 2: H base | H g","cluster":"add|log:repo|H base | H g"}
+{"scenario":"s00010","step":24,"template":"rebase-continue","layer":"log:repo","detail":"line 2: H a-greet | H a-main","cluster":"rebase-continue|log:repo|H a-greet | H a-main"}
+{"scenario":"s00010","step":25,"template":"checkout","layer":"log:repo","detail":"line 2: H a-greet | H a-main","cluster":"checkout|log:repo|H a-greet | H a-main"}
+{"scenario":"s00010","step":26,"template":"merge","layer":"log:repo","detail":"line 2: H a-greet | H a-main","cluster":"merge|log:repo|H a-greet | H a-main"}
+{"scenario":"s00010","step":27,"template":"log","layer":"text","detail":"line 2: H a-greet | H a-main","cluster":"log|text|line 2: H a-greet | H a-main"}
+{"scenario":"s00010","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"line 1: <eof> | dangling tree H","cluster":"end|fsck:repo|<eof> | dangling tree H"}
+{"scenario":"s00010","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 2: H a-greet | H a-main","cluster":"end|log:repo|H a-greet | H a-main"}
+{"scenario":"s00010","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H commit 263 | H blob 73","cluster":"end|objects:repo|H commit 263 | H blob 73"}
+{"scenario":"s00011","step":1,"template":"log","layer":"exit","detail":"mgit 0 vs git 128","cluster":"log|exit|0|128"}
+{"scenario":"s00011","step":2,"template":"reset","layer":"exit","detail":"mgit 1 vs git 0","cluster":"reset|exit|1|0"}
+{"scenario":"s00011","step":3,"template":"tag","layer":"exit","detail":"mgit 1 vs git 128","cluster":"tag|exit|1|128"}
+{"scenario":"s00011","step":5,"template":"reset","layer":"exit","detail":"mgit 1 vs git 0","cluster":"reset|exit|1|0"}
+{"scenario":"s00011","step":6,"template":"tag","layer":"exit","detail":"mgit 1 vs git 128","cluster":"tag|exit|1|128"}
+{"scenario":"s00011","step":7,"template":"tag","layer":"exit","detail":"mgit 1 vs git 128","cluster":"tag|exit|1|128"}
+{"scenario":"s00011","step":8,"template":"log","layer":"exit","detail":"mgit 0 vs git 128","cluster":"log|exit|0|128"}
+{"scenario":"s00011","step":9,"template":"reset","layer":"exit","detail":"mgit 1 vs git 0","cluster":"reset|exit|1|0"}
+{"scenario":"s00014","step":15,"template":"clone","layer":"refs:clone","detail":"line 2: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"clone|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00014","step":16,"template":"fetch","layer":"replay","detail":"exit 0 vs 0","cluster":"fetch|replay"}
+{"scenario":"s00014","step":16,"template":"fetch","layer":"refs:clone","detail":"line 2: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"fetch|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00014","step":17,"template":"merge","layer":"refs:clone","detail":"line 2: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"merge|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00014","step":18,"template":"checkout","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"checkout|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00014","step":19,"template":"push","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"push|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00014","step":20,"template":"remote-v","layer":"replay","detail":"exit 0 vs 0","cluster":"remote-v|replay"}
+{"scenario":"s00014","step":21,"template":"clone-bare","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"clone-bare|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00014","step":22,"template":"remote-add","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"remote-add|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00014","step":24,"template":"add","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"add|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00014","step":25,"template":"commit","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"commit|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00014","step":26,"template":"push","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"push|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00014","step":26,"template":"push","layer":"refs:repo","detail":"line 3: <eof> | H commit refs/remotes/shared/main","cluster":"push|refs:repo|<eof> | H commit refs/remotes/shared/main"}
+{"scenario":"s00014","step":27,"template":"remote-add","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"remote-add|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00014","step":27,"template":"remote-add","layer":"refs:repo","detail":"line 3: <eof> | H commit refs/remotes/shared/main","cluster":"remote-add|refs:repo|<eof> | H commit refs/remotes/shared/main"}
+{"scenario":"s00014","step":28,"template":"pull","layer":"exit","detail":"mgit 0 vs git 128","cluster":"pull|exit|0|128"}
+{"scenario":"s00014","step":28,"template":"pull","layer":"log:clone","detail":"line 1: H Merge branch 'main' of ../bare | H shared-push","cluster":"pull|log:clone|H Merge branch 'main' of ../bare | H shared-push"}
+{"scenario":"s00014","step":28,"template":"pull","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"pull|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00014","step":28,"template":"pull","layer":"refs:repo","detail":"line 3: <eof> | H commit refs/remotes/shared/main","cluster":"pull|refs:repo|<eof> | H commit refs/remotes/shared/main"}
+{"scenario":"s00014","step":30,"template":"log","layer":"text","detail":"line 1: H Merge branch 'main' of ../bare | H shared-push","cluster":"log|text|line 1: H Merge branch 'main' of ../bare | H shared-push"}
+{"scenario":"s00014","step":18446744073709551615,"template":"end","layer":"index:clone","detail":"line 5: 100644 H 0\tsh.txt | <eof>","cluster":"end|index:clone|100644 H 0\tsh.txt | <eof>"}
+{"scenario":"s00014","step":18446744073709551615,"template":"end","layer":"log:clone","detail":"line 1: H Merge branch 'main' of ../bare | H shared-push","cluster":"end|log:clone|H Merge branch 'main' of ../bare | H shared-push"}
+{"scenario":"s00014","step":18446744073709551615,"template":"end","layer":"objects:clone","detail":"line 10: H commit 285 | H commit 209","cluster":"end|objects:clone|H commit 285 | H commit 209"}
+{"scenario":"s00014","step":18446744073709551615,"template":"end","layer":"refs:clone","detail":"line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD","cluster":"end|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o"}
+{"scenario":"s00014","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 3: <eof> | H commit refs/remotes/shared/main","cluster":"end|refs:repo|<eof> | H commit refs/remotes/shared/main"}
+{"scenario":"s00015","step":30,"template":"clone","layer":"exit","detail":"mgit 1 vs git 128","cluster":"clone|exit|1|128"}

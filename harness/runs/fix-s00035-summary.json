@@ -1,0 +1,37 @@
+{
+  "label": "fix-s00035",
+  "total": 1,
+  "scenarios_failed": 0,
+  "divergences": 0,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {},
+  "coverage": {
+    "checkout-b|unborn": {
+      "runs": 1,
+      "fails": 0
+    },
+    "commit|unborn": {
+      "runs": 1,
+      "fails": 0
+    },
+    "init|unborn": {
+      "runs": 1,
+      "fails": 0
+    },
+    "log|unborn": {
+      "runs": 1,
+      "fails": 0
+    },
+    "reset|unborn": {
+      "runs": 1,
+      "fails": 0
+    },
+    "status|unborn": {
+      "runs": 1,
+      "fails": 0
+    }
+  }
+}

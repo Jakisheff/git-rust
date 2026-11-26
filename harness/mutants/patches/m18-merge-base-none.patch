@@ -1,0 +1,13 @@
+diff --git a/src/walk.rs b/src/walk.rs
+index f86353d..055d2c3 100644
+--- a/src/walk.rs
++++ b/src/walk.rs
+@@ -279,6 +279,8 @@ pub fn is_ancestor(odb: &Odb, ancestor: &ObjectId, from: &ObjectId) -> Result<bo
+ 
+ /// Best common ancestor of two commits (first hit walking b's history).
+ pub fn merge_base(odb: &Odb, a: &ObjectId, b: &ObjectId) -> Result<Option<ObjectId>> {
++    return Ok(None);
++    #[allow(unreachable_code)]
+     let a_ancestors: HashSet<ObjectId> = rev_walk(odb, &[*a], None)?
+         .into_iter()
+         .map(|w| w.id)

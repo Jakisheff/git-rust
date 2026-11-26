@@ -1,0 +1,13 @@
+diff --git a/src/walk.rs b/src/walk.rs
+index f86353d..651dcfb 100644
+--- a/src/walk.rs
++++ b/src/walk.rs
+@@ -274,7 +274,7 @@ pub fn rev_walk(
+ /// Is `ancestor` reachable from `from` (inclusive)?
+ pub fn is_ancestor(odb: &Odb, ancestor: &ObjectId, from: &ObjectId) -> Result<bool> {
+     let walked = rev_walk(odb, &[*from], None)?;
+-    Ok(walked.iter().any(|w| &w.id == ancestor))
++    Ok(false)
+ }
+ 
+ /// Best common ancestor of two commits (first hit walking b's history).

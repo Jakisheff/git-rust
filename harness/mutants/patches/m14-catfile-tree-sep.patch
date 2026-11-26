@@ -1,0 +1,13 @@
+diff --git a/src/commands/plumbing.rs b/src/commands/plumbing.rs
+index a2cee08..5965f73 100644
+--- a/src/commands/plumbing.rs
++++ b/src/commands/plumbing.rs
+@@ -66,7 +66,7 @@ pub fn cat_file(args: &[String]) -> Result<i32> {
+             Object::Tree(entries) => {
+                 for e in treebuild_sorted(entries) {
+                     let kind = if e.is_dir() { "tree" } else { "blob" };
+-                    println!("{:06o} {} {}\t{}", e.mode, kind, e.id, String::from_utf8_lossy(&e.name));
++                    println!("{:06o} {} {}|{}", e.mode, kind, e.id, String::from_utf8_lossy(&e.name));
+                 }
+             }
+             Object::Commit(_) | Object::Tag(_) => {

@@ -1,0 +1,615 @@
+{
+  "label": "smoke",
+  "total": 16,
+  "scenarios_failed": 10,
+  "divergences": 99,
+  "determinism_failures": 2,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "add|log:repo|H base | H g": {
+      "count": 2,
+      "example": "s00002",
+      "detail": "line 2: H base | H g"
+    },
+    "add|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "branch|exit|1|128": {
+      "count": 1,
+      "example": "s00003",
+      "detail": "mgit 1 vs git 128"
+    },
+    "checkout-b|exit|1|0": {
+      "count": 1,
+      "example": "s00003",
+      "detail": "mgit 1 vs git 0"
+    },
+    "checkout-ours|log:repo|H base | H g": {
+      "count": 2,
+      "example": "s00002",
+      "detail": "line 2: H base | H g"
+    },
+    "checkout-ours|status:repo|<eof> | UU a.txt": {
+      "count": 4,
+      "example": "s00002",
+      "detail": "line 1: <eof> | UU a.txt"
+    },
+    "checkout-ours|status:repo|A  lib/greeter.txt | UU a.txt": {
+      "count": 1,
+      "example": "s00001",
+      "detail": "line 1: A  lib/greeter.txt | UU a.txt"
+    },
+    "checkout|exit|1|0": {
+      "count": 1,
+      "example": "s00003",
+      "detail": "mgit 1 vs git 0"
+    },
+    "checkout|log:repo|H a-greet | H a-main": {
+      "count": 2,
+      "example": "s00002",
+      "detail": "line 2: H a-greet | H a-main"
+    },
+    "checkout|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "clone-bare|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "clone|exit|1|128": {
+      "count": 2,
+      "example": "s00007",
+      "detail": "mgit 1 vs git 128"
+    },
+    "clone|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 2: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "commit|exit|0|1": {
+      "count": 1,
+      "example": "s00008",
+      "detail": "mgit 0 vs git 1"
+    },
+    "commit|log:repo|H moved | H c2": {
+      "count": 1,
+      "example": "s00008",
+      "detail": "line 1: H moved | H c2"
+    },
+    "commit|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "end|fsck:repo|<eof> | dangling tree H": {
+      "count": 3,
+      "example": "s00001",
+      "detail": "line 1: <eof> | dangling tree H"
+    },
+    "end|index:clone|100644 H 0\tsh.txt | <eof>": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 5: 100644 H 0\tsh.txt | <eof>"
+    },
+    "end|index:repo|100644 H 0\tlib/moved.txt | 100644 H 0\ta.txt": {
+      "count": 1,
+      "example": "s00008",
+      "detail": "line 1: 100644 H 0\tlib/moved.txt | 100644 H 0\ta.txt"
+    },
+    "end|log:clone|H Merge branch 'main' of ../bare | H shared-push": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 1: H Merge branch 'main' of ../bare | H shared-push"
+    },
+    "end|log:repo|H a-greet | H a-main": {
+      "count": 2,
+      "example": "s00002",
+      "detail": "line 2: H a-greet | H a-main"
+    },
+    "end|log:repo|H moved | H c2": {
+      "count": 1,
+      "example": "s00008",
+      "detail": "line 1: H moved | H c2"
+    },
+    "end|objects:clone|H commit 285 | H commit 209": {
+      "count": 1,
+      "example": "s00014",
+      "detail": "line 10: H commit 285 | H commit 209"
+    },
+    "end|objects:clone|H tree 170 | H blob 8": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 5: H tree 170 | H blob 8"
+    },
+    "end|objects:repo|H commit 163 | H tree 33": {
+      "count": 1,
+      "example": "s00002",
+      "detail": "line 7: H commit 163 | H tree 33"
+    },
+    "end|objects:repo|H commit 263 | H blob 73": {
+      "count": 1,
+      "example": "s00010",
+      "detail": "line 1: H commit 263 | H blob 73"
+    },
+    "end|objects:repo|H tree 37 | H commit 209": {
+      "count": 1,
+      "example": "s00008",
+      "detail": "line 1: H tree 37 | H commit 209"
+    },
+    "end|objects:repo|H tree 66 | H tree 133": {
+      "count": 1,
+      "example": "s00001",
+      "detail": "line 10: H tree 66 | H tree 133"
+    },
+    "end|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "end|refs:repo|<eof> | H commit refs/remotes/shared/main": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 3: <eof> | H commit refs/remotes/shared/main"
+    },
+    "fetch|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 2: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "fetch|replay": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "exit 0 vs 0"
+    },
+    "log|exit|0|128": {
+      "count": 2,
+      "example": "s00011",
+      "detail": "mgit 0 vs git 128"
+    },
+    "log|text|line 1: H Merge branch 'main' of ../bare | H shared-push": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 1: H Merge branch 'main' of ../bare | H shared-push"
+    },
+    "log|text|line 2: H a-greet | H a-main": {
+      "count": 2,
+      "example": "s00002",
+      "detail": "line 2: H a-greet | H a-main"
+    },
+    "ls-tree|text|line 1: 100644 blob H\tlib/moved.txt | 100644 blob H\ta.txt": {
+      "count": 1,
+      "example": "s00008",
+      "detail": "line 1: 100644 blob H\tlib/moved.txt | 100644 blob H\ta.txt"
+    },
+    "merge|log:repo|H a-greet | H a-main": {
+      "count": 2,
+      "example": "s00002",
+      "detail": "line 2: H a-greet | H a-main"
+    },
+    "merge|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 2: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "mv|exit|0|128": {
+      "count": 1,
+      "example": "s00008",
+      "detail": "mgit 0 vs git 128"
+    },
+    "mv|status:repo|R  a.txt -> lib/moved.txt | <eof>": {
+      "count": 1,
+      "example": "s00008",
+      "detail": "line 1: R  a.txt -> lib/moved.txt | <eof>"
+    },
+    "pull|exit|0|128": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "mgit 0 vs git 128"
+    },
+    "pull|log:clone|H Merge branch 'main' of ../bare | H shared-push": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 1: H Merge branch 'main' of ../bare | H shared-push"
+    },
+    "pull|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "pull|refs:repo|<eof> | H commit refs/remotes/shared/main": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 3: <eof> | H commit refs/remotes/shared/main"
+    },
+    "push|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 4,
+      "example": "s00006",
+      "detail": "line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "push|refs:repo|<eof> | H commit refs/remotes/shared/main": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 3: <eof> | H commit refs/remotes/shared/main"
+    },
+    "rebase-continue|log:repo|H a-greet | H a-main": {
+      "count": 2,
+      "example": "s00002",
+      "detail": "line 2: H a-greet | H a-main"
+    },
+    "rebase|log:repo|H base | H g": {
+      "count": 2,
+      "example": "s00002",
+      "detail": "line 2: H base | H g"
+    },
+    "remote-add|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 4,
+      "example": "s00006",
+      "detail": "line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "remote-add|refs:repo|<eof> | H commit refs/remotes/shared/main": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 3: <eof> | H commit refs/remotes/shared/main"
+    },
+    "remote-v|replay": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "exit 0 vs 0"
+    },
+    "reset|exit|1|0": {
+      "count": 4,
+      "example": "s00003",
+      "detail": "mgit 1 vs git 0"
+    },
+    "tag|exit|1|128": {
+      "count": 3,
+      "example": "s00011",
+      "detail": "mgit 1 vs git 128"
+    }
+  },
+  "coverage": {
+    "add|branches": {
+      "runs": 12,
+      "fails": 0
+    },
+    "add|detached": {
+      "runs": 8,
+      "fails": 0
+    },
+    "add|gcreflog": {
+      "runs": 10,
+      "fails": 0
+    },
+    "add|linear": {
+      "runs": 8,
+      "fails": 0
+    },
+    "add|rebase": {
+      "runs": 12,
+      "fails": 2
+    },
+    "add|remote": {
+      "runs": 10,
+      "fails": 2
+    },
+    "add|unborn": {
+      "runs": 1,
+      "fails": 0
+    },
+    "branch|unborn": {
+      "runs": 1,
+      "fails": 1
+    },
+    "cat-file|branches": {
+      "runs": 2,
+      "fails": 0
+    },
+    "cat-file|linear": {
+      "runs": 1,
+      "fails": 0
+    },
+    "cat-file|packed": {
+      "runs": 2,
+      "fails": 0
+    },
+    "checkout-b|branches": {
+      "runs": 2,
+      "fails": 0
+    },
+    "checkout-b|rebase": {
+      "runs": 2,
+      "fails": 0
+    },
+    "checkout-b|remote": {
+      "runs": 2,
+      "fails": 0
+    },
+    "checkout-b|unborn": {
+      "runs": 1,
+      "fails": 1
+    },
+    "checkout-ours|branches": {
+      "runs": 1,
+      "fails": 1
+    },
+    "checkout-ours|rebase": {
+      "runs": 4,
+      "fails": 6
+    },
+    "checkout|branches": {
+      "runs": 6,
+      "fails": 0
+    },
+    "checkout|detached": {
+      "runs": 6,
+      "fails": 0
+    },
+    "checkout|packed": {
+      "runs": 4,
+      "fails": 0
+    },
+    "checkout|rebase": {
+      "runs": 6,
+      "fails": 2
+    },
+    "checkout|remote": {
+      "runs": 4,
+      "fails": 2
+    },
+    "checkout|unborn": {
+      "runs": 1,
+      "fails": 1
+    },
+    "clone-bare|remote": {
+      "runs": 2,
+      "fails": 2
+    },
+    "clone|packed": {
+      "runs": 2,
+      "fails": 2
+    },
+    "clone|remote": {
+      "runs": 2,
+      "fails": 2
+    },
+    "commit|branches": {
+      "runs": 12,
+      "fails": 0
+    },
+    "commit|detached": {
+      "runs": 8,
+      "fails": 0
+    },
+    "commit|gcreflog": {
+      "runs": 10,
+      "fails": 0
+    },
+    "commit|linear": {
+      "runs": 9,
+      "fails": 2
+    },
+    "commit|rebase": {
+      "runs": 10,
+      "fails": 0
+    },
+    "commit|remote": {
+      "runs": 10,
+      "fails": 2
+    },
+    "end|branches": {
+      "runs": 0,
+      "fails": 2
+    },
+    "end|linear": {
+      "runs": 0,
+      "fails": 3
+    },
+    "end|rebase": {
+      "runs": 0,
+      "fails": 6
+    },
+    "end|remote": {
+      "runs": 0,
+      "fails": 10
+    },
+    "fetch|remote": {
+      "runs": 2,
+      "fails": 4
+    },
+    "gc|gcreflog": {
+      "runs": 2,
+      "fails": 0
+    },
+    "init|branches": {
+      "runs": 2,
+      "fails": 0
+    },
+    "init|detached": {
+      "runs": 2,
+      "fails": 0
+    },
+    "init|gcreflog": {
+      "runs": 2,
+      "fails": 0
+    },
+    "init|linear": {
+      "runs": 2,
+      "fails": 0
+    },
+    "init|rebase": {
+      "runs": 2,
+      "fails": 0
+    },
+    "init|remote": {
+      "runs": 2,
+      "fails": 0
+    },
+    "init|unborn": {
+      "runs": 2,
+      "fails": 0
+    },
+    "log|branches": {
+      "runs": 2,
+      "fails": 0
+    },
+    "log|detached": {
+      "runs": 4,
+      "fails": 0
+    },
+    "log|gcreflog": {
+      "runs": 2,
+      "fails": 0
+    },
+    "log|linear": {
+      "runs": 1,
+      "fails": 0
+    },
+    "log|packed": {
+      "runs": 4,
+      "fails": 0
+    },
+    "log|rebase": {
+      "runs": 2,
+      "fails": 2
+    },
+    "log|remote": {
+      "runs": 4,
+      "fails": 2
+    },
+    "log|unborn": {
+      "runs": 3,
+      "fails": 2
+    },
+    "ls-files|packed": {
+      "runs": 2,
+      "fails": 0
+    },
+    "ls-files|unborn": {
+      "runs": 1,
+      "fails": 0
+    },
+    "ls-tree|branches": {
+      "runs": 2,
+      "fails": 0
+    },
+    "ls-tree|linear": {
+      "runs": 2,
+      "fails": 1
+    },
+    "ls-tree|packed": {
+      "runs": 2,
+      "fails": 0
+    },
+    "merge|branches": {
+      "runs": 2,
+      "fails": 0
+    },
+    "merge|rebase": {
+      "runs": 4,
+      "fails": 2
+    },
+    "merge|remote": {
+      "runs": 2,
+      "fails": 2
+    },
+    "mv|linear": {
+      "runs": 1,
+      "fails": 2
+    },
+    "pull|remote": {
+      "runs": 2,
+      "fails": 8
+    },
+    "push|remote": {
+      "runs": 4,
+      "fails": 6
+    },
+    "rebase-continue|rebase": {
+      "runs": 2,
+      "fails": 2
+    },
+    "rebase|rebase": {
+      "runs": 2,
+      "fails": 2
+    },
+    "reflog-expire|gcreflog": {
+      "runs": 2,
+      "fails": 0
+    },
+    "remote-add|remote": {
+      "runs": 4,
+      "fails": 6
+    },
+    "remote-v|remote": {
+      "runs": 2,
+      "fails": 2
+    },
+    "reset|gcreflog": {
+      "runs": 2,
+      "fails": 0
+    },
+    "reset|rebase": {
+      "runs": 2,
+      "fails": 0
+    },
+    "reset|unborn": {
+      "runs": 4,
+      "fails": 4
+    },
+    "revert|gcreflog": {
+      "runs": 2,
+      "fails": 0
+    },
+    "revert|linear": {
+      "runs": 1,
+      "fails": 0
+    },
+    "status|branches": {
+      "runs": 2,
+      "fails": 0
+    },
+    "status|detached": {
+      "runs": 2,
+      "fails": 0
+    },
+    "status|gcreflog": {
+      "runs": 2,
+      "fails": 0
+    },
+    "status|packed": {
+      "runs": 2,
+      "fails": 0
+    },
+    "status|unborn": {
+      "runs": 3,
+      "fails": 0
+    },
+    "tag|branches": {
+      "runs": 2,
+      "fails": 0
+    },
+    "tag|detached": {
+      "runs": 2,
+      "fails": 0
+    },
+    "tag|gcreflog": {
+      "runs": 6,
+      "fails": 0
+    },
+    "tag|linear": {
+      "runs": 4,
+      "fails": 0
+    },
+    "tag|unborn": {
+      "runs": 4,
+      "fails": 3
+    }
+  }
+}

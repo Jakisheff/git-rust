@@ -1,0 +1,189 @@
+{
+  "label": "dbg6",
+  "total": 1,
+  "scenarios_failed": 1,
+  "divergences": 25,
+  "determinism_failures": 1,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "add|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "checkout|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "clone-bare|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "clone|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 2: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "commit|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "end|index:clone|100644 H 0\tsh.txt | <eof>": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 5: 100644 H 0\tsh.txt | <eof>"
+    },
+    "end|log:clone|H Merge branch 'main' of ../bare | H shared-push": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 1: H Merge branch 'main' of ../bare | H shared-push"
+    },
+    "end|objects:clone|H tree 170 | H blob 8": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 5: H tree 170 | H blob 8"
+    },
+    "end|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "end|refs:repo|<eof> | H commit refs/remotes/shared/main": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 3: <eof> | H commit refs/remotes/shared/main"
+    },
+    "fetch|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 2: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "fetch|replay": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "exit 0 vs 0"
+    },
+    "log|text|line 1: H Merge branch 'main' of ../bare | H shared-push": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 1: H Merge branch 'main' of ../bare | H shared-push"
+    },
+    "merge|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 2: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "pull|exit|0|128": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "mgit 0 vs git 128"
+    },
+    "pull|log:clone|H Merge branch 'main' of ../bare | H shared-push": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 1: H Merge branch 'main' of ../bare | H shared-push"
+    },
+    "pull|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "pull|refs:repo|<eof> | H commit refs/remotes/shared/main": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 3: <eof> | H commit refs/remotes/shared/main"
+    },
+    "push|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "push|refs:repo|<eof> | H commit refs/remotes/shared/main": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 3: <eof> | H commit refs/remotes/shared/main"
+    },
+    "remote-add|refs:clone|H commit refs/remotes/origin/greet | H commit refs/remotes/o": {
+      "count": 2,
+      "example": "s00006",
+      "detail": "line 3: H commit refs/remotes/origin/greet | H commit refs/remotes/origin/HEAD"
+    },
+    "remote-add|refs:repo|<eof> | H commit refs/remotes/shared/main": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "line 3: <eof> | H commit refs/remotes/shared/main"
+    },
+    "remote-v|replay": {
+      "count": 1,
+      "example": "s00006",
+      "detail": "exit 0 vs 0"
+    }
+  },
+  "coverage": {
+    "add|remote": {
+      "runs": 5,
+      "fails": 1
+    },
+    "checkout-b|remote": {
+      "runs": 1,
+      "fails": 0
+    },
+    "checkout|remote": {
+      "runs": 2,
+      "fails": 1
+    },
+    "clone-bare|remote": {
+      "runs": 1,
+      "fails": 1
+    },
+    "clone|remote": {
+      "runs": 1,
+      "fails": 1
+    },
+    "commit|remote": {
+      "runs": 5,
+      "fails": 1
+    },
+    "end|remote": {
+      "runs": 0,
+      "fails": 5
+    },
+    "fetch|remote": {
+      "runs": 1,
+      "fails": 2
+    },
+    "init|remote": {
+      "runs": 1,
+      "fails": 0
+    },
+    "log|remote": {
+      "runs": 2,
+      "fails": 1
+    },
+    "merge|remote": {
+      "runs": 1,
+      "fails": 1
+    },
+    "pull|remote": {
+      "runs": 1,
+      "fails": 4
+    },
+    "push|remote": {
+      "runs": 2,
+      "fails": 3
+    },
+    "remote-add|remote": {
+      "runs": 2,
+      "fails": 3
+    },
+    "remote-v|remote": {
+      "runs": 1,
+      "fails": 1
+    }
+  }
+}

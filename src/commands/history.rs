@@ -35,6 +35,10 @@ pub fn commit(args: &[String]) -> Result<i32> {
             }
         }
     }
+    // Unborn HEAD with an empty index is also nothing to commit.
+    if head.is_none() && !amend && !is_merge && index.entries.is_empty() {
+        return err("nothing to commit, working tree clean");
+    }
 
     // Parents and author.
     let mut parents: Vec<ObjectId> = Vec::new();
@@ -203,6 +207,18 @@ pub fn log(args: &[String]) -> Result<i32> {
     let decorate = cli::has_flag(args, "--decorate");
     let revs = cli::positionals(args, &["--since", "--pretty", "--date", "--until"]);
 
+    // git log without revs on an unborn HEAD is fatal (128); --all is not.
+    if revs.is_empty() && !all {
+        if let refs::Head::Branch(b) = refs::head_target(&repo.gitdir)? {
+            if refs::read_ref(&repo.gitdir, &b)?.is_none() {
+                return crate::error::fatal(format!(
+                    "your current branch '{}' does not have any commits yet",
+                    b.trim_start_matches("refs/heads/")
+                ));
+            }
+        }
+    }
+
     let starts = walk::log_starts(&repo, &revs, all)?;
     if starts.is_empty() {
         return Ok(0);
@@ -211,7 +227,8 @@ pub fn log(args: &[String]) -> Result<i32> {
     if let Some(s) = since {
         let tz = now_offset_minutes();
         let cutoff = crate::dates::parse_since(&s, tz)?;
-        commits.retain(|c| c.commit.committer.time > cutoff);
+        // git includes commits exactly at the cutoff (>= semantics)
+        commits.retain(|c| c.commit.committer.time >= cutoff);
     }
     let deco = if decorate {
         Some(walk::decorations(&repo)?)
@@ -429,7 +446,11 @@ pub fn branch(args: &[String]) -> Result<i32> {
     }
     let refname = format!("refs/heads/{}", name);
     if refs::read_ref(&repo.gitdir, &refname)?.is_some() {
-        return err(format!("a branch named '{}' already exists", name));
+        return crate::error::fatal(format!("a branch named '{}' already exists", name));
+    }
+    // On an unborn HEAD git refuses: not a valid object name.
+    if repo.head_commit()?.is_none() && pos.len() < 2 {
+        return crate::error::fatal("not a valid object name: 'HEAD'");
     }
     let commit = walk::resolve_commit(&repo, &start)?;
     let _ = &odb;
@@ -472,7 +493,7 @@ pub fn tag(args: &[String]) -> Result<i32> {
     let id = walk::resolve_rev(&repo, &rev)?;
     let refname = format!("refs/tags/{}", name);
     if refs::read_ref(&repo.gitdir, &refname)?.is_some() {
-        return err(format!("tag '{}' already exists", name));
+        return crate::error::fatal(format!("tag '{}' already exists", name));
     }
     // Lightweight tag: write the ref directly (no reflog for tags).
     crate::util::atomic_write(&repo.gitdir.join(&refname), format!("{}\n", id).as_bytes())?;

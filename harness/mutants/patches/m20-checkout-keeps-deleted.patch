@@ -1,0 +1,13 @@
+diff --git a/src/worktree.rs b/src/worktree.rs
+index 93aefce..cc8637b 100644
+--- a/src/worktree.rs
++++ b/src/worktree.rs
+@@ -95,7 +95,7 @@ pub fn checkout_tree(repo: &Repo, commit: &ObjectId, index: &mut Index) -> Resul
+         if e.stage != 0 {
+             continue;
+         }
+-        if !target_paths.contains(&e.path) {
++        if false {
+             remove_file(&workdir, &e.path)?;
+             index.remove_path(&e.path);
+         }

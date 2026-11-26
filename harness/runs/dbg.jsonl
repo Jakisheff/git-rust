@@ -1,0 +1,3 @@
+{"scenario":"s00001","step":22,"template":"checkout-ours","layer":"status:repo","detail":"line 1: A  lib/greeter.txt | UU a.txt","cluster":"checkout-ours|status:repo|A  lib/greeter.txt | UU a.txt"}
+{"scenario":"s00001","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"line 1: <eof> | dangling tree H","cluster":"end|fsck:repo|<eof> | dangling tree H"}
+{"scenario":"s00001","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 10: H tree 66 | H tree 133","cluster":"end|objects:repo|H tree 66 | H tree 133"}
