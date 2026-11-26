@@ -153,6 +153,11 @@ fn prepare(cmd: &mut Command, cwd: &Path, home: &Path, step_idx: usize, base: i6
     for (k, v) in env_for(step_idx, base, home) {
         cmd.env(k, v);
     }
+    // Sandbox isolation: git and mgit must not discover repositories
+    // above the sandbox side root, whatever happens to the cwd.
+    if let Some(ceiling) = cwd.ancestors().nth(2) {
+        cmd.env("GIT_CEILING_DIRECTORIES", ceiling);
+    }
 }
 
 fn logical(side_root: &Path, cwd: &str) -> Option<PathBuf> {

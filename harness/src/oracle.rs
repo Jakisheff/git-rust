@@ -42,6 +42,11 @@ pub fn snapshot(root: &std::path::Path, full: bool) -> Snapshot {
         for (label, args) in cmds {
             let mut c = std::process::Command::new(GIT);
             c.arg("-C").arg(&path).args(args);
+            // The oracle must never escape the sandbox upward: an empty
+            // scenario dir would otherwise report the enclosing repo.
+            if let Some(ceiling) = root.canonicalize().ok() {
+                c.env("GIT_CEILING_DIRECTORIES", ceiling);
+            }
             let e = crate::runner::exec(&mut c);
             let mut code = e.code;
             let mut text = String::from_utf8_lossy(&e.out).into_owned();

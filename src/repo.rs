@@ -16,9 +16,21 @@ pub struct Repo {
 
 impl Repo {
     /// Find the repository containing the current working directory.
+    /// Respects GIT_CEILING_DIRECTORIES: discovery stops at a ceiling.
     pub fn discover() -> Result<Repo> {
+        let ceilings: Vec<PathBuf> = std::env::var("GIT_CEILING_DIRECTORIES")
+            .map(|v| {
+                v.split(':')
+                    .filter(|s| !s.is_empty())
+                    .map(PathBuf::from)
+                    .collect()
+            })
+            .unwrap_or_default();
         let mut dir = std::env::current_dir()?;
         loop {
+            if ceilings.iter().any(|c| c == &dir) {
+                return err("not a git repository (or any of the parent directories): .git");
+            }
             if let Some(repo) = Repo::open_at(&dir)? {
                 return Ok(repo);
             }

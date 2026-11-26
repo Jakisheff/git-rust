@@ -1,0 +1,5 @@
+{"scenario":"s00007","step":18446744073709551615,"template":"replay","layer":"status:repo","detail":"line 1:  M harness/mutants/make_patches.py |  M harness/Cargo.toml","cluster":"replay|status:repo| M harness/mutants/make_patches.py |  M harness/Cargo.toml"}
+{"scenario":"s00287","step":18446744073709551615,"template":"replay","layer":"status:repo","detail":"line 3:  M harness/Cargo.toml |  M PROGRESS.md","cluster":"replay|status:repo| M harness/Cargo.toml |  M PROGRESS.md"}
+{"scenario":"s00383","step":18446744073709551615,"template":"replay","layer":"status:repo","detail":"line 65:  M harness/src/main.rs |  M harness/src/grammar.rs","cluster":"replay|status:repo| M harness/src/main.rs |  M harness/src/grammar.rs"}
+{"scenario":"s00663","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 3:  M harness/Cargo.toml |  M PROGRESS.md","cluster":"end|status:repo| M harness/Cargo.toml |  M PROGRESS.md"}
+{"scenario":"s00663","step":18446744073709551615,"template":"replay","layer":"status:repo","detail":"line 3:  M harness/Cargo.toml |  M PROGRESS.md","cluster":"replay|status:repo| M harness/Cargo.toml |  M PROGRESS.md"}
