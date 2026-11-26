@@ -199,16 +199,19 @@ pub fn delete_ref(gitdir: &Path, name: &str) -> Result<()> {
 pub fn expire_all_reflogs(gitdir: &Path) -> Result<()> {
     let logs = gitdir.join("logs");
     if logs.is_dir() {
-        for entry in fs::read_dir(&logs)? {
-            let e = entry?;
-            let p = e.path();
-            if p.is_dir() {
-                for f in fs::read_dir(&p)? {
-                    let _ = fs::remove_file(f?.path());
-                }
-            } else {
-                let _ = fs::remove_file(&p);
-            }
+        remove_files_recursively(&logs)?;
+    }
+    Ok(())
+}
+
+fn remove_files_recursively(dir: &Path) -> Result<()> {
+    for entry in fs::read_dir(dir)? {
+        let e = entry?;
+        let p = e.path();
+        if p.is_dir() {
+            remove_files_recursively(&p)?;
+        } else {
+            let _ = fs::remove_file(&p);
         }
     }
     Ok(())

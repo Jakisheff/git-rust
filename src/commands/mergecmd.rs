@@ -298,6 +298,7 @@ pub fn rebase(args: &[String]) -> Result<i32> {
     };
 
     // Commits to replay: ancestors of head not reachable from upstream.
+    // Merge commits are skipped (git rebase linearizes by default).
     let upstream_ancestors: std::collections::HashSet<ObjectId> =
         walk::rev_walk(&odb, &[upstream], None)?
             .into_iter()
@@ -306,7 +307,9 @@ pub fn rebase(args: &[String]) -> Result<i32> {
     let head_chain = walk::rev_walk(&odb, &[head], None)?;
     let to_replay: Vec<ObjectId> = head_chain
         .iter()
-        .filter(|w| !upstream_ancestors.contains(&w.id))
+        .filter(|w| {
+            !upstream_ancestors.contains(&w.id) && w.commit.parents.len() <= 1
+        })
         .map(|w| w.id)
         .collect();
     // Walk order is newest first; replay oldest first.
@@ -370,7 +373,7 @@ fn rebase_continue(repo: &Repo) -> Result<i32> {
     // A stopped commit needs to be committed from the resolved index.
     let stopped_author = dir.join("stopped-author");
     if stopped_author.is_file() {
-        let mut index = repo.index()?;
+        let index = repo.index()?;
         if index.has_conflicts() {
             return err("rebase: unresolved conflicts remain (use 'mgit add <path>')");
         }

@@ -4,7 +4,7 @@ use crate::cli;
 use crate::error::{err, Error, Result};
 use crate::id::ObjectId;
 use crate::index::IndexEntry;
-use crate::object::{Object, ObjectKind};
+use crate::object::Object;
 use crate::refs;
 use crate::repo::Repo;
 use crate::walk;
@@ -345,6 +345,32 @@ pub fn checkout(args: &[String]) -> Result<i32> {
         index.write(&repo.gitdir)?;
         refs::set_head_branch(&repo.gitdir, &branch_ref)?;
         println!("Switched to branch '{}'", rev);
+        return Ok(0);
+    }
+
+    // DWIM: create a local branch from a matching remote-tracking branch.
+    let remotes: Vec<(String, ObjectId)> = refs::list_refs(&repo.gitdir, "refs/remotes")?
+        .into_iter()
+        .filter(|(n, _)| n.ends_with(&format!("/{}", rev)))
+        .collect();
+    if remotes.len() == 1 {
+        let (rname, id) = &remotes[0];
+        let commit = crate::treebuild::peel_to_commit(&odb, id)?;
+        let mut index = repo.index()?;
+        worktree::checkout_tree(&repo, &commit, &mut index)?;
+        index.write(&repo.gitdir)?;
+        let committer = repo.committer()?;
+        refs::update_ref(
+            &repo.gitdir,
+            &branch_ref,
+            commit,
+            &format!("branch: Created from {}", rname),
+            &committer,
+        )?;
+        refs::set_head_branch(&repo.gitdir, &branch_ref)?;
+        let short = rname.trim_start_matches("refs/remotes/");
+        println!("branch '{}' set up to track '{}'.", rev, short);
+        println!("Switched to a new branch '{}'", rev);
         return Ok(0);
     }
 

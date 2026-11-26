@@ -71,7 +71,8 @@ pub fn read_file_content(workdir: &Path, path: &[u8]) -> Result<Option<Vec<u8>>>
     let abs = workdir.join(&rel);
     let md = match fs::symlink_metadata(&abs) {
         Ok(md) => md,
-        Err(_) => return Ok(None),
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => return Ok(None),
+        Err(e) => return Err(e.into()),
     };
     if md.file_type().is_symlink() {
         let target = fs::read_link(&abs)?;

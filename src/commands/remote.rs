@@ -313,6 +313,7 @@ pub fn push(args: &[String]) -> Result<i32> {
     };
     let url = remote_url(&repo, &remote_name)?;
     let remote_repo = open_remote_repo(&url)?;
+    let remote_odb = remote_repo.odb();
 
     let specs = if specs.is_empty() {
         let cur = refs::current_branch(&repo.gitdir)?
@@ -322,7 +323,14 @@ pub fn push(args: &[String]) -> Result<i32> {
         specs
     };
 
-    println!("To {}", url);
+    // Compute updates first so "Everything up-to-date" prints alone.
+    struct Update {
+        src: String,
+        dst: String,
+        local_id: ObjectId,
+        old: Option<ObjectId>,
+    }
+    let mut updates: Vec<Update> = Vec::new();
     for spec in &specs {
         let (src, dst) = match spec.split_once(':') {
             Some((s, d)) => (s.to_string(), d.to_string()),
@@ -348,20 +356,38 @@ pub fn push(args: &[String]) -> Result<i32> {
         let old = refs::read_ref(&remote_repo.gitdir, &remote_ref)?;
         copy_objects(&repo, &remote_repo, &[local_id])?;
         if let Some(o) = old {
-            if !force && !walk::is_ancestor(&remote_repo.odb(), &o, &local_id)? {
+            if !force && !walk::is_ancestor(&remote_odb, &o, &local_id)? {
                 return err(format!(
                     "failed to push some refs to '{}' (non-fast-forward, use --force)",
                     url
                 ));
             }
         }
+        updates.push(Update {
+            src,
+            dst,
+            local_id,
+            old,
+        });
+    }
+
+    let changed = updates.iter().any(|u| u.old != Some(u.local_id));
+    if !changed {
+        println!("Everything up-to-date");
+        return Ok(0);
+    }
+    println!("To {}", url);
+    for u in &updates {
+        if u.old == Some(u.local_id) {
+            continue;
+        }
         crate::util::atomic_write(
-            &remote_repo.gitdir.join(&remote_ref),
-            format!("{}\n", local_id).as_bytes(),
+            &remote_repo.gitdir.join(format!("refs/heads/{}", u.dst)),
+            format!("{}\n", u.local_id).as_bytes(),
         )?;
-        match old {
-            None => println!(" * [new branch]      {} -> {}", src, dst),
-            Some(o) => println!("   {}..{}  {} -> {}", o.short(), local_id.short(), src, dst),
+        match u.old {
+            None => println!(" * [new branch]      {} -> {}", u.src, u.dst),
+            Some(o) => println!("   {}..{}  {} -> {}", o.short(), u.local_id.short(), u.src, u.dst),
         }
     }
     Ok(0)

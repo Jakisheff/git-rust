@@ -9,11 +9,51 @@ use crate::repo::Repo;
 use std::collections::{BinaryHeap, HashSet};
 
 /// Resolve a revision string to an object id (no tag peeling).
+/// Supports: refs, HEAD, hex (full/short), ^, ~N, ^{type}, rev:path.
 pub fn resolve_rev(repo: &Repo, rev: &str) -> Result<ObjectId> {
+    if let Some((base, path)) = rev.split_once(':') {
+        if !base.is_empty() {
+            let id = resolve_rev(repo, base)?;
+            return resolve_path_in(repo, &id, path);
+        }
+    }
     let (base, suffix) = split_suffix(rev);
     let mut id = resolve_base(repo, base)?;
     apply_suffix(repo, &mut id, suffix)?;
     Ok(id)
+}
+
+/// Walk a path inside a tree-ish; empty path returns the tree itself.
+fn resolve_path_in(repo: &Repo, id: &ObjectId, path: &str) -> Result<ObjectId> {
+    let odb = repo.odb();
+    let tree = match odb.read(id)? {
+        crate::object::Object::Commit(c) => c.tree,
+        crate::object::Object::Tag(t) => return resolve_path_in(repo, &t.object, path),
+        crate::object::Object::Tree(_) => *id,
+        other => {
+            return err(format!(
+                "cannot take a path of a {} object",
+                other.kind().as_str()
+            ))
+        }
+    };
+    if path.is_empty() {
+        return Ok(tree);
+    }
+    let mut cur = tree;
+    for comp in path.split('/') {
+        match odb.read(&cur)? {
+            crate::object::Object::Tree(entries) => match entries
+                .iter()
+                .find(|e| e.name == comp.as_bytes())
+            {
+                Some(e) => cur = e.id,
+                None => return err(format!("path '{}' not found", path)),
+            },
+            _ => return err(format!("'{}' is not a tree", comp)),
+        }
+    }
+    Ok(cur)
 }
 
 /// Resolve a revision and peel tags down to the commit.
@@ -32,7 +72,31 @@ fn split_suffix(rev: &str) -> (&str, &str) {
 fn apply_suffix(repo: &Repo, id: &mut ObjectId, suffix: &str) -> Result<()> {
     let mut s = suffix;
     while !s.is_empty() {
-        if let Some(rest) = s.strip_prefix('^') {
+        if let Some(rest) = s.strip_prefix("^{") {
+            let (type_name, rest2) = rest
+                .split_once('}')
+                .ok_or_else(|| Error::msg(format!("bad revision suffix: {}", suffix)))?;
+            let odb = repo.odb();
+            match type_name {
+                "" | "commit" => *id = crate::treebuild::peel_to_commit(&odb, id)?,
+                "tree" => {
+                    let c = crate::treebuild::peel_to_commit(&odb, id)?;
+                    *id = crate::treebuild::commit_tree(&odb, &c)?;
+                }
+                "blob" => match odb.read(id)? {
+                    crate::object::Object::Blob(_) => {}
+                    other => {
+                        return err(format!(
+                            "{} is a {}, not a blob",
+                            id,
+                            other.kind().as_str()
+                        ))
+                    }
+                },
+                other => return err(format!("unsupported peel type: ^{{{}}}", other)),
+            }
+            s = rest2;
+        } else if let Some(rest) = s.strip_prefix('^') {
             let (n, rest2) = take_number(rest, 1);
             if n == 0 {
                 // ^0: the commit itself

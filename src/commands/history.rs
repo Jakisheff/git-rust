@@ -17,7 +17,7 @@ pub fn commit(args: &[String]) -> Result<i32> {
     let odb = repo.odb();
     let message = cli::flag_value(args, "-m");
     let amend = cli::has_flag(args, "--amend");
-    let mut index = repo.index()?;
+    let index = repo.index()?;
     if index.has_conflicts() {
         return err("cannot commit: unresolved conflicts remain (use 'mgit add')");
     }
@@ -209,7 +209,6 @@ pub fn log(args: &[String]) -> Result<i32> {
     }
     let mut commits = walk::rev_walk(&odb, &starts, limit)?;
     if let Some(s) = since {
-        let (now, _) = crate::systime::now_with_local_offset();
         let tz = now_offset_minutes();
         let cutoff = crate::dates::parse_since(&s, tz)?;
         commits.retain(|c| c.commit.committer.time > cutoff);
@@ -313,9 +312,9 @@ fn print_graph(commits: &[WalkedCommit], render: impl Fn(&WalkedCommit) -> Strin
         let mut prefix = String::new();
         for (j, lane) in lanes.iter().enumerate() {
             if j == col {
-                prefix.push_str(" * ");
+                prefix.push_str("* ");
             } else if lane.is_some() {
-                prefix.push_str(" | ");
+                prefix.push_str("| ");
             }
         }
         println!("{}{}", prefix, render(c));
@@ -339,6 +338,7 @@ fn print_graph(commits: &[WalkedCommit], render: impl Fn(&WalkedCommit) -> Strin
             }
         }
         // Collapse duplicate lanes pointing at the same commit.
+        let before = lanes.len();
         let mut seen: Vec<ObjectId> = Vec::new();
         for lane in lanes.iter_mut() {
             if let Some(id) = *lane {
@@ -350,16 +350,10 @@ fn print_graph(commits: &[WalkedCommit], render: impl Fn(&WalkedCommit) -> Strin
             }
         }
         lanes.retain(|l| l.is_some());
-        // Connector row between commits when lanes remain.
-        if n + 1 < commits.len() && !lanes.is_empty() {
-            let mut row = String::new();
-            for (j, _) in lanes.iter().enumerate() {
-                if j == col {
-                    row.push_str(" | ");
-                } else {
-                    row.push_str(" | ");
-                }
-            }
+        // Connector row when lanes converged.
+        if lanes.len() < before && n + 1 < commits.len() {
+            let mut row: String = lanes.iter().map(|_| "| ").collect();
+            row.push('/');
             println!("{}", row.trim_end());
         }
     }
@@ -452,6 +446,16 @@ pub fn branch(args: &[String]) -> Result<i32> {
 pub fn tag(args: &[String]) -> Result<i32> {
     let repo = Repo::discover()?;
     let pos = cli::positionals(args, &[]);
+    if cli::has_flag(args, "-d") {
+        for name in &pos {
+            let refname = format!("refs/tags/{}", name);
+            let id = refs::read_ref(&repo.gitdir, &refname)?
+                .ok_or_else(|| Error::msg(format!("tag '{}' not found", name)))?;
+            refs::delete_ref(&repo.gitdir, &refname)?;
+            println!("Deleted tag '{}' (was {})", name, id);
+        }
+        return Ok(0);
+    }
     if pos.is_empty() {
         let mut names: Vec<String> = refs::list_refs(&repo.gitdir, "refs/tags")?
             .into_iter()
