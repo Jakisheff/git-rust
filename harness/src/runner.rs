@@ -18,11 +18,18 @@ const TIMEOUT: Duration = Duration::from_secs(30);
 pub struct Ctx {
     pub mgit: PathBuf,
     pub sandbox: PathBuf,
+    /// When set, mgit children write LLVM coverage profiles here
+    /// (<dir>/<scenario>-%p.profraw).
+    pub profile: Option<PathBuf>,
 }
 
 impl Ctx {
     pub fn new(mgit: PathBuf, sandbox: PathBuf) -> Ctx {
-        Ctx { mgit, sandbox }
+        Ctx {
+            mgit,
+            sandbox,
+            profile: None,
+        }
     }
 }
 
@@ -160,7 +167,38 @@ fn prepare(cmd: &mut Command, cwd: &Path, home: &Path, step_idx: usize, base: i6
     }
 }
 
+/// Prepare an mgit invocation, optionally with an LLVM profile path.
+fn prepare_mgit(
+    cmd: &mut Command,
+    cwd: &Path,
+    home: &Path,
+    step_idx: usize,
+    base: i64,
+    profile: Option<&Path>,
+) {
+    prepare(cmd, cwd, home, step_idx, base);
+    if let Some(p) = profile {
+        cmd.env(
+            "LLVM_PROFILE_FILE",
+            p.to_string_lossy().into_owned() + "-%p.profraw",
+        );
+    }
+}
+
 fn logical(side_root: &Path, cwd: &str) -> Option<PathBuf> {
+    // "repo/lib" style subdirectories resolve under the logical dir.
+    if let Some(sub) = cwd.strip_prefix("repo/").filter(|s| !s.is_empty()) {
+        if sub.contains("..") {
+            return None;
+        }
+        return Some(side_root.join("repo").join(sub));
+    }
+    if let Some(sub) = cwd.strip_prefix("clone/").filter(|s| !s.is_empty()) {
+        if sub.contains("..") {
+            return None;
+        }
+        return Some(side_root.join("clone").join(sub));
+    }
     match cwd {
         "repo" => Some(side_root.join("repo")),
         "clone" => Some(side_root.join("clone")),
@@ -235,6 +273,10 @@ pub fn run_scenario(sc: &Scenario, ctx: &Ctx) -> Outcome {
     let sbx = ctx.sandbox.join(&sc.id);
     sandbox_dirs(&sbx);
     let base = base_epoch_for(sc.seed);
+    let profile = ctx.profile.as_ref().map(|d| {
+        let _ = fs::create_dir_all(d);
+        d.join(&sc.id)
+    });
     let mut divs: Vec<Div> = Vec::new();
     let mut coverage: Vec<(String, String)> = Vec::new();
     let uses_base = sc
@@ -285,7 +327,14 @@ pub fn run_scenario(sc: &Scenario, ctx: &Ctx) -> Outcome {
                 let home_a2 = sbx.join("A2/home");
 
                 let mut cmd_a = Command::new(&ctx.mgit);
-                prepare(&mut cmd_a, logical(&sbx.join("A"), cwd).as_deref().unwrap_or(&sbx), &home_a, i, base);
+                prepare_mgit(
+                    &mut cmd_a,
+                    logical(&sbx.join("A"), cwd).as_deref().unwrap_or(&sbx),
+                    &home_a,
+                    i,
+                    base,
+                    profile.as_deref(),
+                );
                 cmd_a.args(argv);
                 let ea = exec(&mut cmd_a);
 
@@ -297,7 +346,14 @@ pub fn run_scenario(sc: &Scenario, ctx: &Ctx) -> Outcome {
                 // replay for determinism (mgit only, side A2): exit codes only,
                 // stdout may embed sandbox-specific paths.
                 let mut cmd_a2 = Command::new(&ctx.mgit);
-                prepare(&mut cmd_a2, logical(&sbx.join("A2"), cwd).as_deref().unwrap_or(&sbx), &home_a2, i, base);
+                prepare_mgit(
+                    &mut cmd_a2,
+                    logical(&sbx.join("A2"), cwd).as_deref().unwrap_or(&sbx),
+                    &home_a2,
+                    i,
+                    base,
+                    profile.as_deref(),
+                );
                 cmd_a2.args(argv);
                 let ea2 = exec(&mut cmd_a2);
                 if ea.code != ea2.code {

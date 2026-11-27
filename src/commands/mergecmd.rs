@@ -175,16 +175,23 @@ fn state_dir(repo: &Repo) -> std::path::PathBuf {
 }
 
 fn write_state(repo: &Repo, onto: ObjectId, head_name: &str, remaining: &[ObjectId], orig_head: ObjectId) -> Result<()> {
+    // Crash-safe: build the state in a temp dir, then swap it in atomically.
+    // A crash mid-write leaves at most a stale temp dir, never a half-written
+    // rebase-merge state.
     let dir = state_dir(repo);
-    std::fs::create_dir_all(&dir)?;
-    crate::util::atomic_write(&dir.join("onto"), format!("{}\n", onto).as_bytes())?;
-    crate::util::atomic_write(&dir.join("head-name"), format!("{}\n", head_name).as_bytes())?;
-    crate::util::atomic_write(&dir.join("orig-head"), format!("{}\n", orig_head).as_bytes())?;
+    let tmp = repo.gitdir.join("rebase-merge.tmp");
+    let _ = std::fs::remove_dir_all(&tmp);
+    std::fs::create_dir_all(&tmp)?;
+    crate::util::atomic_write(&tmp.join("onto"), format!("{}\n", onto).as_bytes())?;
+    crate::util::atomic_write(&tmp.join("head-name"), format!("{}\n", head_name).as_bytes())?;
+    crate::util::atomic_write(&tmp.join("orig-head"), format!("{}\n", orig_head).as_bytes())?;
     let rem: String = remaining
         .iter()
         .map(|id| format!("{}\n", id))
         .collect();
-    crate::util::atomic_write(&dir.join("remaining"), rem.as_bytes())?;
+    crate::util::atomic_write(&tmp.join("remaining"), rem.as_bytes())?;
+    let _ = std::fs::remove_dir_all(&dir);
+    std::fs::rename(&tmp, &dir)?;
     Ok(())
 }
 
@@ -314,6 +321,20 @@ pub fn rebase(args: &[String]) -> Result<i32> {
         return rebase_continue(&repo);
     }
 
+    if cli::has_flag(args, "--abort") {
+        return rebase_abort(&repo);
+    }
+
+    // Refuse to start over an in-progress rebase, like git.
+    if state_dir(&repo).is_dir() {
+        return crate::error::fatal(
+            "It seems that there is already a rebase-merge directory, and \
+             I wonder if you are in the middle of another rebase. If that is \
+             the case, please run 'mgit rebase --abort' or 'mgit rebase \
+             --continue' first.",
+        );
+    }
+
     let pos = cli::positionals(args, &[]);
     let upstream_rev = pos
         .first()
@@ -425,8 +446,37 @@ fn replay_remaining(repo: &Repo) -> Result<i32> {
     }
 }
 
-fn rebase_continue(repo: &Repo) -> Result<i32> {
+/// Abort an in-progress rebase: move the branch back to orig-head,
+/// restore the worktree, remove the state.
+fn rebase_abort(repo: &Repo) -> Result<i32> {
     let dir = state_dir(repo);
+    if !dir.is_dir() {
+        return err("no rebase in progress");
+    }
+    let orig = crate::util::read_trimmed(&dir.join("orig-head"))?;
+    let orig = ObjectId::from_hex(&orig)?;
+    let head_name = crate::util::read_trimmed(&dir.join("head-name"))?;
+    let committer = repo.committer()?;
+    if head_name != "detached" {
+        refs::update_ref(
+            &repo.gitdir,
+            &head_name,
+            orig,
+            &format!("rebase aborted"),
+            &committer,
+        )?;
+        let mut index = repo.index()?;
+        crate::worktree::checkout_tree(repo, &orig, &mut index)?;
+        index.write(&repo.gitdir)?;
+        refs::set_head_branch(&repo.gitdir, &head_name)?;
+    }
+    let _ = std::fs::remove_dir_all(&dir);
+    let _ = std::fs::remove_dir_all(repo.gitdir.join("rebase-merge.tmp"));
+    println!("Successfully rebased and updated {}.", head_name);
+    Ok(0)
+}
+
+fn rebase_continue(repo: &Repo) -> Result<i32> {    let dir = state_dir(repo);
     if !dir.is_dir() {
         return err("no rebase in progress");
     }

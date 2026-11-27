@@ -1,5 +1,6 @@
 //! harness: differential parity testing of mgit against real git.
 
+mod crash;
 mod grammar;
 mod model;
 mod oracle;
@@ -121,6 +122,7 @@ fn run_cli(args: &[String]) -> Result<i32, String> {
                         .unwrap_or(4)
                 });
             let gate = has_flag(sub, "--gate");
+            let coverage = flag_value(sub, "--coverage");
             let mut scenarios = Scenario::read_corpus(Path::new(&corpus))
                 .map_err(|e| format!("read corpus {}: {}", corpus, e))?;
             if let Some(id) = flag_value(sub, "--only") {
@@ -135,7 +137,7 @@ fn run_cli(args: &[String]) -> Result<i32, String> {
             if scenarios.is_empty() {
                 return Err("no scenarios to run".into());
             }
-            let outcomes = run_all(&scenarios, &root, &label, jobs);
+            let outcomes = run_all(&scenarios, &root, &label, jobs, coverage);
             let code = write_results(&scenarios, &outcomes, &root, &label, gate);
             Ok(code)
         }
@@ -192,6 +194,53 @@ fn run_cli(args: &[String]) -> Result<i32, String> {
             );
             Ok(0)
         }
+        "crash" => {
+            let sub = sub_args(args, "crash");
+            let corpus = flag_value(sub, "--corpus")
+                .unwrap_or_else(|| root.join("harness/corpus/corpus.jsonl").to_string_lossy().into_owned());
+            let label_clone = flag_value(sub, "--label").unwrap_or_else(|| "crash".to_string());
+            let label = label_clone.clone();
+            let limit: usize = flag_value(sub, "--limit")
+                .and_then(|v| v.parse().ok())
+                .unwrap_or(100);
+            let points: u32 = flag_value(sub, "--points")
+                .and_then(|v| v.parse().ok())
+                .unwrap_or(12);
+            let stride: usize = flag_value(sub, "--stride")
+                .and_then(|v| v.parse().ok())
+                .unwrap_or(10);
+            let mut scenarios = Scenario::read_corpus(Path::new(&corpus))
+                .map_err(|e| format!("read corpus: {}", e))?;
+            scenarios.retain(|s| s.class != "packed"); // shared base is git-built
+            let sampled: Vec<Scenario> = scenarios
+                .into_iter()
+                .step_by(stride)
+                .take(limit)
+                .collect();
+            let mgit = mgit_bin(&root);
+            let ctx = Ctx::new(mgit, root.join("harness/sandboxes").join(&label));
+            println!(
+                "crash battery: {} scenarios x {} write points",
+                sampled.len(),
+                points
+            );
+            let failures = crash::run_crash(&sampled, &ctx, points, &label);
+            let total_points: usize = sampled.len() * points as usize;
+            println!(
+                "crash battery done: {}/{} points converged or unreached, {} violations",
+                total_points - failures.len(),
+                total_points,
+                failures.len()
+            );
+            for f in &failures {
+                println!("  FAIL {} @{}: {}", f.scenario, f.point, f.detail);
+            }
+            if failures.is_empty() {
+                Ok(0)
+            } else {
+                Ok(1)
+            }
+        }
         "version" => {
             println!("harness 0.1.0");
             Ok(0)
@@ -214,18 +263,30 @@ fn print_usage() {
     println!("  harness minimize --scenario ID [--corpus PATH]");
 }
 
-fn run_all(scenarios: &[Scenario], root: &Path, label: &str, jobs: usize) -> Vec<Outcome> {
+fn run_all(
+    scenarios: &[Scenario],
+    root: &Path,
+    label: &str,
+    jobs: usize,
+    coverage: Option<String>,
+) -> Vec<Outcome> {
     set_umask();
     let mgit = mgit_bin(root);
     let sandbox = root.join("harness/sandboxes").join(label);
     let _ = std::fs::remove_dir_all(&sandbox);
     std::fs::create_dir_all(&sandbox).unwrap();
+    let profile = coverage.map(|p| {
+        let path = root.join(p);
+        let _ = std::fs::create_dir_all(&path);
+        path
+    });
     println!(
-        "running {} scenarios with {} jobs (mgit: {}, git: {})",
+        "running {} scenarios with {} jobs (mgit: {}, git: {}, coverage: {})",
         scenarios.len(),
         jobs,
         mgit.display(),
-        git_version()
+        git_version(),
+        profile.is_some()
     );
     let start = Instant::now();
     let total = scenarios.len();
@@ -241,6 +302,10 @@ fn run_all(scenarios: &[Scenario], root: &Path, label: &str, jobs: usize) -> Vec
                 continue;
             }
             let ctx = Ctx::new(mgit.clone(), sandbox.clone());
+            let ctx = Ctx {
+                profile: profile.clone(),
+                ..ctx
+            };
             let done = &done;
             handles.push(scope.spawn(move || {
                 let mut part = Vec::new();

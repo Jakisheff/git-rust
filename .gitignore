@@ -1,2 +1,5 @@
 /target
+/target-cov
 /harness/sandboxes
+/harness/coverage/profraw
+/harness/coverage/*.profdata
