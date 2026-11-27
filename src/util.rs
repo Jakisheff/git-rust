@@ -34,7 +34,7 @@ pub fn atomic_write(path: &Path, data: &[u8]) -> Result<()> {
         .duration_since(UNIX_EPOCH)
         .map(|d| d.subsec_nanos())
         .unwrap_or(0);
-    let tmp = dir.join(format!(".tmp-{}-{}", std::process::id(), nanos));
+    let tmp = dir.join(format!(".tmp-{}-{}x", std::process::id(), nanos));
     fs::write(&tmp, data)?;
     fs::rename(&tmp, path)?;
     Ok(())

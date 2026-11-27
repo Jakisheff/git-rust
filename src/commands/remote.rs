@@ -415,7 +415,7 @@ pub fn push(args: &[String]) -> Result<i32> {
         old: Option<ObjectId>,
     }
     let mut updates: Vec<Update> = Vec::new();
-    let mut remote_has_refs = !refs::list_refs(&remote_repo.gitdir, "refs")?.is_empty();
+    let remote_has_refs = !refs::list_refs(&remote_repo.gitdir, "refs")?.is_empty();
     for spec in &specs {
         let (src, dst) = match spec.split_once(':') {
             Some((s, d)) => (s.to_string(), d.to_string()),
