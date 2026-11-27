@@ -6,6 +6,7 @@ pub mod diff;
 pub mod error;
 pub mod id;
 pub mod index;
+pub mod laws;
 pub mod merge;
 pub mod object;
 pub mod odb;
@@ -17,3 +18,5 @@ pub mod treebuild;
 pub mod util;
 pub mod walk;
 pub mod worktree;
+
+pub use laws::*;

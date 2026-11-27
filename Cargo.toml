@@ -9,6 +9,9 @@ license = "MIT"
 sha1 = "0.10"
 flate2 = "1"
 
+[dev-dependencies]
+proptest = "1"
+
 [[bin]]
 name = "mgit"
 path = "src/main.rs"
