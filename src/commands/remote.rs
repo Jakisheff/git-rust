@@ -16,8 +16,15 @@ fn strip_file_scheme(url: &str) -> &str {
 
 fn remote_url(repo: &Repo, name: &str) -> Result<String> {
     let cfg = repo.config()?;
-    cfg.get("remote", Some(name), "url")
-        .ok_or_else(|| Error::msg(format!("'{}' does not appear to be a git repository", name)))
+    match cfg.get("remote", Some(name), "url") {
+        Some(u) => Ok(u),
+        // git falls back to treating the remote name as a path/URL
+        None if Path::new(name).exists() => Ok(name.to_string()),
+        None => Err(crate::error::Error::Fatal(format!(
+            "'{}' does not appear to be a git repository",
+            name
+        ))),
+    }
 }
 
 fn open_remote_repo(url: &str) -> Result<Repo> {
@@ -245,6 +252,16 @@ pub fn remote(args: &[String]) -> Result<i32> {
             cfg.write(&repo.gitdir.join("config"))?;
             Ok(0)
         }
+        Some(other) => {
+            // `git remote <name>`: show info; unknown remote is exit 2
+            let cfg = repo.config()?;
+            if cfg.get("remote", Some(other), "url").is_none() {
+                eprintln!("error: No such remote: '{}'", other);
+                return Ok(2);
+            }
+            println!("{}", cfg.get("remote", Some(other), "url").unwrap());
+            Ok(0)
+        }
         _ => {
             let cfg = repo.config()?;
             let mut names: Vec<String> = Vec::new();
@@ -314,12 +331,45 @@ fn do_fetch(repo: &Repo, remote_name: &str) -> Result<Vec<(String, ObjectId)>> {
 
 pub fn fetch(args: &[String]) -> Result<i32> {
     let repo = Repo::discover()?;
-    let name = cli::positionals(args, &[])
-        .into_iter()
-        .next()
-        .unwrap_or_else(|| "origin".to_string());
-    do_fetch(&repo, &name)?;
-    Ok(0)
+    let pos = cli::positionals(args, &[]);
+    let name = pos.first().cloned().unwrap_or_else(|| "origin".to_string());
+    match pos.get(1) {
+        // git fetch <remote> <refspec>: the source must exist remotely
+        Some(refspec) => {
+            let url = remote_url(&repo, &name)?;
+            let remote_repo = open_remote_repo(&url)?;
+            let src = match refspec.split_once(':') {
+                Some((s, _)) => s.to_string(),
+                None => refspec.clone(),
+            };
+            let remote_ref = if src.starts_with("refs/") {
+                src.clone()
+            } else {
+                format!("refs/heads/{}", src)
+            };
+            let id = refs::read_ref(&remote_repo.gitdir, &remote_ref)?.ok_or_else(|| {
+                crate::error::Error::Fatal(format!(
+                    "couldn't find remote ref {}",
+                    src
+                ))
+            })?;
+            copy_objects(&remote_repo, &repo, &[id])?;
+            let committer = repo.committer()?;
+            let tracking = format!("refs/remotes/{}/{}", name, src);
+            refs::update_ref(
+                &repo.gitdir,
+                &tracking,
+                id,
+                &format!("fetch {}: {}", name, src),
+                &committer,
+            )?;
+            Ok(0)
+        }
+        None => {
+            do_fetch(&repo, &name)?;
+            Ok(0)
+        }
+    }
 }
 
 pub fn push(args: &[String]) -> Result<i32> {
@@ -331,10 +381,8 @@ pub fn push(args: &[String]) -> Result<i32> {
         1 => (pos[0].clone(), Vec::new()),
         _ => (pos[0].clone(), pos[1..].to_vec()),
     };
-    let url = remote_url(&repo, &remote_name)?;
-    let remote_repo = open_remote_repo(&url)?;
-    let remote_odb = remote_repo.odb();
-
+    // git validates local src refspecs before resolving the remote:
+    // an unborn repo fails with a soft error 1, not a remote fatal
     let specs = if specs.is_empty() {
         let cur = refs::current_branch(&repo.gitdir)?
             .ok_or_else(|| Error::msg("push: no current branch"))?;
@@ -342,6 +390,22 @@ pub fn push(args: &[String]) -> Result<i32> {
     } else {
         specs
     };
+    for spec in &specs {
+        let src = match spec.split_once(':') {
+            Some((s, _)) => s.to_string(),
+            None => spec.clone(),
+        };
+        if !src.is_empty() {
+            let local_ref = format!("refs/heads/{}", src);
+            if refs::read_ref(&repo.gitdir, &local_ref)?.is_none() {
+                eprintln!("error: src refspec {} does not match any", spec);
+                return Ok(1);
+            }
+        }
+    }
+    let url = remote_url(&repo, &remote_name)?;
+    let remote_repo = open_remote_repo(&url)?;
+    let remote_odb = remote_repo.odb();
 
     // Compute updates first so "Everything up-to-date" prints alone.
     struct Update {
@@ -351,11 +415,20 @@ pub fn push(args: &[String]) -> Result<i32> {
         old: Option<ObjectId>,
     }
     let mut updates: Vec<Update> = Vec::new();
+    let mut remote_has_refs = !refs::list_refs(&remote_repo.gitdir, "refs")?.is_empty();
     for spec in &specs {
         let (src, dst) = match spec.split_once(':') {
             Some((s, d)) => (s.to_string(), d.to_string()),
             None => (spec.clone(), spec.clone()),
         };
+        if src.is_empty() && dst.is_empty() {
+            // ':' matches nothing: "no refs in common" when the remote
+            // has no refs at all
+            if !remote_has_refs {
+                continue;
+            }
+            continue;
+        }
         let local_ref = format!("refs/heads/{}", src);
         let local_id = refs::read_ref(&repo.gitdir, &local_ref)?
             .ok_or_else(|| Error::msg(format!("src refspec {} does not match any", src)))?;
@@ -389,6 +462,13 @@ pub fn push(args: &[String]) -> Result<i32> {
             local_id,
             old,
         });
+    }
+
+    // refspec ':' with nothing in common: git exits 1
+    let trivial: Vec<&String> = specs.iter().filter(|s| s.as_str() == ":").collect();
+    if !trivial.is_empty() && updates.iter().all(|u| u.old.is_none()) {
+        eprintln!("No refs in common and none specified; nothing to send");
+        return Ok(1);
     }
 
     let changed = updates.iter().any(|u| u.old != Some(u.local_id));

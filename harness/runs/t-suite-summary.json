@@ -1,0 +1,226 @@
+{
+  "label": "t-suite",
+  "total": 158,
+  "scenarios_failed": 155,
+  "divergences": 442,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "t-add|exit|1|128": {
+      "count": 47,
+      "example": "t00000",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-branch|exit|1|128": {
+      "count": 36,
+      "example": "t00007",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-cat-file|exit|1|128": {
+      "count": 13,
+      "example": "t00005",
+      "detail": "mgit 1 (mgit: cat-file: -t or -p is required) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-checkout|exit|1|128": {
+      "count": 68,
+      "example": "t00005",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-clone|exit|1|128": {
+      "count": 1,
+      "example": "t00086",
+      "detail": "mgit 1 (mgit: not a git repository: x%2By) vs git 128 (fatal: repository 'x%2By' does not exist)"
+    },
+    "t-commit|exit|1|128": {
+      "count": 47,
+      "example": "t00003",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-config|exit|1|0": {
+      "count": 4,
+      "example": "t00085",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 0 ()"
+    },
+    "t-config|exit|1|128": {
+      "count": 41,
+      "example": "t00000",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not in a git directory)"
+    },
+    "t-config|exit|1|129": {
+      "count": 2,
+      "example": "t00069",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 129 (error: no action specified)"
+    },
+    "t-diff|exit|1|129": {
+      "count": 2,
+      "example": "t00001",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 129 (warning: Not a git repository. Use --no-index to compare two paths outside a wor)"
+    },
+    "t-fetch|exit|1|128": {
+      "count": 8,
+      "example": "t00019",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-gc|exit|1|128": {
+      "count": 2,
+      "example": "t00032",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-log|exit|1|128": {
+      "count": 12,
+      "example": "t00016",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-ls-files|exit|1|128": {
+      "count": 1,
+      "example": "t00052",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-merge|exit|1|128": {
+      "count": 26,
+      "example": "t00005",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-mv|exit|1|128": {
+      "count": 9,
+      "example": "t00003",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-pull|exit|1|128": {
+      "count": 2,
+      "example": "t00141",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-push|exit|1|128": {
+      "count": 13,
+      "example": "t00078",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-rebase|exit|1|128": {
+      "count": 9,
+      "example": "t00034",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-reflog|exit|1|128": {
+      "count": 5,
+      "example": "t00011",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-remote|exit|1|128": {
+      "count": 12,
+      "example": "t00070",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-reset|exit|1|128": {
+      "count": 52,
+      "example": "t00002",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-rm|exit|1|128": {
+      "count": 2,
+      "example": "t00099",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    },
+    "t-tag|exit|1|128": {
+      "count": 28,
+      "example": "t00017",
+      "detail": "mgit 1 (mgit: not a git repository (or any of the parent directories): .git) vs git 128 (fatal: not a git repository (or any of the parent directories): .git)"
+    }
+  },
+  "coverage": {
+    "t-add|t-suite": {
+      "runs": 49,
+      "fails": 47
+    },
+    "t-branch|t-suite": {
+      "runs": 36,
+      "fails": 36
+    },
+    "t-cat-file|t-suite": {
+      "runs": 13,
+      "fails": 13
+    },
+    "t-checkout|t-suite": {
+      "runs": 69,
+      "fails": 68
+    },
+    "t-clone|t-suite": {
+      "runs": 2,
+      "fails": 1
+    },
+    "t-commit|t-suite": {
+      "runs": 47,
+      "fails": 47
+    },
+    "t-config|t-suite": {
+      "runs": 47,
+      "fails": 47
+    },
+    "t-diff|t-suite": {
+      "runs": 2,
+      "fails": 2
+    },
+    "t-fetch|t-suite": {
+      "runs": 8,
+      "fails": 8
+    },
+    "t-gc|t-suite": {
+      "runs": 2,
+      "fails": 2
+    },
+    "t-init|t-suite": {
+      "runs": 18,
+      "fails": 0
+    },
+    "t-log|t-suite": {
+      "runs": 13,
+      "fails": 12
+    },
+    "t-ls-files|t-suite": {
+      "runs": 1,
+      "fails": 1
+    },
+    "t-merge|t-suite": {
+      "runs": 26,
+      "fails": 26
+    },
+    "t-mv|t-suite": {
+      "runs": 9,
+      "fails": 9
+    },
+    "t-pull|t-suite": {
+      "runs": 2,
+      "fails": 2
+    },
+    "t-push|t-suite": {
+      "runs": 13,
+      "fails": 13
+    },
+    "t-rebase|t-suite": {
+      "runs": 10,
+      "fails": 9
+    },
+    "t-reflog|t-suite": {
+      "runs": 5,
+      "fails": 5
+    },
+    "t-remote|t-suite": {
+      "runs": 12,
+      "fails": 12
+    },
+    "t-reset|t-suite": {
+      "runs": 52,
+      "fails": 52
+    },
+    "t-rm|t-suite": {
+      "runs": 2,
+      "fails": 2
+    },
+    "t-tag|t-suite": {
+      "runs": 28,
+      "fails": 28
+    }
+  }
+}

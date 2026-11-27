@@ -1,0 +1,161 @@
+{
+  "label": "t6",
+  "total": 139,
+  "scenarios_failed": 15,
+  "divergences": 19,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "t-add|exit|0|128": {
+      "count": 1,
+      "example": "t00109",
+      "detail": "mgit 0 () vs git 128 (error: 'sub2/' does not have a commit checked out)"
+    },
+    "t-branch|exit|0|128": {
+      "count": 1,
+      "example": "t00025",
+      "detail": "mgit 0 () vs git 128 (error: malformed value for branch.autosetuprebase)"
+    },
+    "t-cat-file|exit|1|128": {
+      "count": 1,
+      "example": "t00004",
+      "detail": "mgit 1 (mgit: cat-file: -t or -p is required) vs git 128 (fatal: Not a valid object name HEAD)"
+    },
+    "t-clone|exit|1|128": {
+      "count": 1,
+      "example": "t00079",
+      "detail": "mgit 1 (mgit: not a git repository: x%2By) vs git 128 (fatal: repository 'x%2By' does not exist)"
+    },
+    "t-config|exit|1|0": {
+      "count": 2,
+      "example": "t00077",
+      "detail": "mgit 1 (mgit: config: invalid key 'set') vs git 0 ()"
+    },
+    "t-fetch|exit|0|128": {
+      "count": 3,
+      "example": "t00067",
+      "detail": "mgit 0 () vs git 128 (fatal: couldn't find remote ref anno)"
+    },
+    "t-fetch|exit|1|128": {
+      "count": 2,
+      "example": "t00068",
+      "detail": "mgit 1 (mgit: not a git repository: one) vs git 128 (fatal: 'one' does not appear to be a git repository)"
+    },
+    "t-mv|exit|1|128": {
+      "count": 1,
+      "example": "t00051",
+      "detail": "mgit 1 (mgit: mv: usage: mgit mv <source> <destination>) vs git 128 (fatal: bad source, source=bar, destination=sub/bar)"
+    },
+    "t-push|exit|128|1": {
+      "count": 3,
+      "example": "t00076",
+      "detail": "mgit 128 (fatal: 'upstream' does not appear to be a git repository) vs git 1 (error: src refspec main does not match any)"
+    },
+    "t-reflog|exit|0|255": {
+      "count": 2,
+      "example": "t00030",
+      "detail": "mgit 0 () vs git 255 (error: HEAD points nowhere!)"
+    },
+    "t-reflog|exit|128|1": {
+      "count": 2,
+      "example": "t00012",
+      "detail": "mgit 128 (fatal: ambiguous argument 'refs/heads/main': unknown revision or path not in the) vs git 1 ()"
+    }
+  },
+  "coverage": {
+    "t-add|t-suite": {
+      "runs": 20,
+      "fails": 1
+    },
+    "t-branch|t-suite": {
+      "runs": 36,
+      "fails": 1
+    },
+    "t-cat-file|t-suite": {
+      "runs": 13,
+      "fails": 1
+    },
+    "t-checkout|t-suite": {
+      "runs": 67,
+      "fails": 0
+    },
+    "t-clone|t-suite": {
+      "runs": 2,
+      "fails": 1
+    },
+    "t-commit|t-suite": {
+      "runs": 21,
+      "fails": 0
+    },
+    "t-config|t-suite": {
+      "runs": 47,
+      "fails": 2
+    },
+    "t-diff|t-suite": {
+      "runs": 2,
+      "fails": 0
+    },
+    "t-fetch|t-suite": {
+      "runs": 8,
+      "fails": 5
+    },
+    "t-gc|t-suite": {
+      "runs": 2,
+      "fails": 0
+    },
+    "t-init|t-suite": {
+      "runs": 157,
+      "fails": 0
+    },
+    "t-log|t-suite": {
+      "runs": 13,
+      "fails": 0
+    },
+    "t-ls-files|t-suite": {
+      "runs": 1,
+      "fails": 0
+    },
+    "t-merge|t-suite": {
+      "runs": 24,
+      "fails": 0
+    },
+    "t-mv|t-suite": {
+      "runs": 9,
+      "fails": 1
+    },
+    "t-pull|t-suite": {
+      "runs": 2,
+      "fails": 0
+    },
+    "t-push|t-suite": {
+      "runs": 13,
+      "fails": 3
+    },
+    "t-rebase|t-suite": {
+      "runs": 10,
+      "fails": 0
+    },
+    "t-reflog|t-suite": {
+      "runs": 5,
+      "fails": 4
+    },
+    "t-remote|t-suite": {
+      "runs": 12,
+      "fails": 0
+    },
+    "t-reset|t-suite": {
+      "runs": 43,
+      "fails": 0
+    },
+    "t-rm|t-suite": {
+      "runs": 1,
+      "fails": 0
+    },
+    "t-tag|t-suite": {
+      "runs": 15,
+      "fails": 0
+    }
+  }
+}

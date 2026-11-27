@@ -1,0 +1,2 @@
+{"scenario":"t00025","step":2,"template":"t-branch","layer":"exit","detail":"mgit 0 () vs git 128 (error: malformed value for branch.autosetuprebase)","cluster":"t-branch|exit|0|128"}
+{"scenario":"t00077","step":3,"template":"t-config","layer":"exit","detail":"mgit 1 (mgit: config unset: a key is required) vs git 0 ()","cluster":"t-config|exit|1|0"}

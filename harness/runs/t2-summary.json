@@ -1,0 +1,1484 @@
+{
+  "label": "t2",
+  "total": 158,
+  "scenarios_failed": 141,
+  "divergences": 2716,
+  "determinism_failures": 82,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "end|fsck:repo|exit 0 vs 128": {
+      "count": 1,
+      "example": "t00027",
+      "detail": "exit 0 vs 128"
+    },
+    "end|fsck:repo|exit 128 vs 0": {
+      "count": 103,
+      "example": "t00000",
+      "detail": "exit 128 vs 0"
+    },
+    "end|index:repo|100644 H 0\tc1.c | 100644 H 0\tc2.c": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 2: 100644 H 0\tc1.c | 100644 H 0\tc2.c"
+    },
+    "end|index:repo|<eof> | 100644 H 0\ta.txt": {
+      "count": 1,
+      "example": "t00139",
+      "detail": "line 1: <eof> | 100644 H 0\ta.txt"
+    },
+    "end|index:repo|<eof> | 100644 H 0\tc0.c": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | 100644 H 0\tc0.c"
+    },
+    "end|index:repo|<eof> | 100644 H 0\tfile": {
+      "count": 2,
+      "example": "t00127",
+      "detail": "line 1: <eof> | 100644 H 0\tfile"
+    },
+    "end|index:repo|exit 0 vs 128": {
+      "count": 1,
+      "example": "t00027",
+      "detail": "exit 0 vs 128"
+    },
+    "end|index:repo|exit 128 vs 0": {
+      "count": 103,
+      "example": "t00000",
+      "detail": "exit 128 vs 0"
+    },
+    "end|log:repo|<eof> | H \"another\"": {
+      "count": 1,
+      "example": "t00129",
+      "detail": "line 1: <eof> | H \"another\""
+    },
+    "end|log:repo|<eof> | H \"first\"": {
+      "count": 1,
+      "example": "t00127",
+      "detail": "line 1: <eof> | H \"first\""
+    },
+    "end|log:repo|<eof> | H c5": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c5"
+    },
+    "end|log:repo|<eof> | H init": {
+      "count": 1,
+      "example": "t00015",
+      "detail": "line 1: <eof> | H init"
+    },
+    "end|log:repo|H c0 | H c1": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 3: H c0 | H c1"
+    },
+    "end|log:repo|exit 0 vs 128": {
+      "count": 1,
+      "example": "t00027",
+      "detail": "exit 0 vs 128"
+    },
+    "end|log:repo|exit 128 vs 0": {
+      "count": 103,
+      "example": "t00000",
+      "detail": "exit 128 vs 0"
+    },
+    "end|objects:repo|<eof> | H": {
+      "count": 1,
+      "example": "t00129",
+      "detail": "line 1: <eof> | H"
+    },
+    "end|objects:repo|<eof> | H c3.c": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c3.c"
+    },
+    "end|objects:repo|<eof> | H file": {
+      "count": 1,
+      "example": "t00127",
+      "detail": "line 1: <eof> | H file"
+    },
+    "end|objects:repo|<eof> | H subdir/file2.txt": {
+      "count": 1,
+      "example": "t00015",
+      "detail": "line 1: <eof> | H subdir/file2.txt"
+    },
+    "end|objects:repo|H | H ": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 7: H | H "
+    },
+    "end|objects:repo|exit 0 vs 128": {
+      "count": 1,
+      "example": "t00027",
+      "detail": "exit 0 vs 128"
+    },
+    "end|objects:repo|exit 128 vs 0": {
+      "count": 103,
+      "example": "t00000",
+      "detail": "exit 128 vs 0"
+    },
+    "end|reflog:repo|<eof> | H": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 4: <eof> | H"
+    },
+    "end|reflog:repo|exit 128 vs 0": {
+      "count": 9,
+      "example": "t00015",
+      "detail": "exit 128 vs 0"
+    },
+    "end|refs:repo|<eof> | H commit refs/heads/main": {
+      "count": 4,
+      "example": "t00015",
+      "detail": "line 1: <eof> | H commit refs/heads/main"
+    },
+    "end|refs:repo|H commit refs/tags/c2 | H commit refs/tags/c0": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 2: H commit refs/tags/c2 | H commit refs/tags/c0"
+    },
+    "end|refs:repo|exit 0 vs 128": {
+      "count": 1,
+      "example": "t00027",
+      "detail": "exit 0 vs 128"
+    },
+    "end|refs:repo|exit 128 vs 0": {
+      "count": 103,
+      "example": "t00000",
+      "detail": "exit 128 vs 0"
+    },
+    "end|status:repo|<eof> | ?? remote/": {
+      "count": 2,
+      "example": "t00073",
+      "detail": "line 1: <eof> | ?? remote/"
+    },
+    "end|status:repo|?? a.txt | A  a.txt": {
+      "count": 1,
+      "example": "t00139",
+      "detail": "line 1: ?? a.txt | A  a.txt"
+    },
+    "end|status:repo|?? c0.c | <eof>": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: ?? c0.c | <eof>"
+    },
+    "end|status:repo|?? file | <eof>": {
+      "count": 2,
+      "example": "t00127",
+      "detail": "line 1: ?? file | <eof>"
+    },
+    "end|status:repo|A  file.txt | A  index-only.txt": {
+      "count": 1,
+      "example": "t00015",
+      "detail": "line 1: A  file.txt | A  index-only.txt"
+    },
+    "end|status:repo|exit 0 vs 128": {
+      "count": 1,
+      "example": "t00027",
+      "detail": "exit 0 vs 128"
+    },
+    "end|status:repo|exit 128 vs 0": {
+      "count": 103,
+      "example": "t00000",
+      "detail": "exit 128 vs 0"
+    },
+    "replay|fsck:repo|exit 0 vs 128": {
+      "count": 4,
+      "example": "t00002",
+      "detail": "exit 0 vs 128"
+    },
+    "replay|fsck:repo|exit 128 vs 0": {
+      "count": 31,
+      "example": "t00004",
+      "detail": "exit 128 vs 0"
+    },
+    "replay|index:repo|100644 H 0\tc1.c | 100644 H 0\tc2.c": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 2: 100644 H 0\tc1.c | 100644 H 0\tc2.c"
+    },
+    "replay|index:repo|exit 0 vs 128": {
+      "count": 4,
+      "example": "t00002",
+      "detail": "exit 0 vs 128"
+    },
+    "replay|index:repo|exit 128 vs 0": {
+      "count": 31,
+      "example": "t00004",
+      "detail": "exit 128 vs 0"
+    },
+    "replay|log:repo|<eof> | H init": {
+      "count": 1,
+      "example": "t00015",
+      "detail": "line 1: <eof> | H init"
+    },
+    "replay|log:repo|exit 0 vs 128": {
+      "count": 4,
+      "example": "t00002",
+      "detail": "exit 0 vs 128"
+    },
+    "replay|log:repo|exit 128 vs 0": {
+      "count": 31,
+      "example": "t00004",
+      "detail": "exit 128 vs 0"
+    },
+    "replay|objects:repo|<eof> | H subdir/file2.txt": {
+      "count": 1,
+      "example": "t00015",
+      "detail": "line 1: <eof> | H subdir/file2.txt"
+    },
+    "replay|objects:repo|H | H ": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 5: H | H "
+    },
+    "replay|objects:repo|exit 0 vs 128": {
+      "count": 4,
+      "example": "t00002",
+      "detail": "exit 0 vs 128"
+    },
+    "replay|objects:repo|exit 128 vs 0": {
+      "count": 31,
+      "example": "t00004",
+      "detail": "exit 128 vs 0"
+    },
+    "replay|reflog:repo|<eof> | H": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 4: <eof> | H"
+    },
+    "replay|reflog:repo|exit 128 vs 0": {
+      "count": 1,
+      "example": "t00015",
+      "detail": "exit 128 vs 0"
+    },
+    "replay|refs:repo|<eof> | H commit refs/heads/main": {
+      "count": 1,
+      "example": "t00015",
+      "detail": "line 1: <eof> | H commit refs/heads/main"
+    },
+    "replay|refs:repo|H commit refs/tags/c2 | H commit refs/tags/c0": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 2: H commit refs/tags/c2 | H commit refs/tags/c0"
+    },
+    "replay|refs:repo|exit 0 vs 128": {
+      "count": 4,
+      "example": "t00002",
+      "detail": "exit 0 vs 128"
+    },
+    "replay|refs:repo|exit 128 vs 0": {
+      "count": 31,
+      "example": "t00004",
+      "detail": "exit 128 vs 0"
+    },
+    "replay|status:repo|<eof> | ?? remote/": {
+      "count": 1,
+      "example": "t00073",
+      "detail": "line 1: <eof> | ?? remote/"
+    },
+    "replay|status:repo|A  file.txt | A  index-only.txt": {
+      "count": 1,
+      "example": "t00015",
+      "detail": "line 1: A  file.txt | A  index-only.txt"
+    },
+    "replay|status:repo|exit 0 vs 128": {
+      "count": 4,
+      "example": "t00002",
+      "detail": "exit 0 vs 128"
+    },
+    "replay|status:repo|exit 128 vs 0": {
+      "count": 31,
+      "example": "t00004",
+      "detail": "exit 128 vs 0"
+    },
+    "t-add|exit|-1|0": {
+      "count": 14,
+      "example": "t00004",
+      "detail": "mgit -1 (<timeout>) vs git 0 ()"
+    },
+    "t-add|exit|-1|128": {
+      "count": 9,
+      "example": "t00000",
+      "detail": "mgit -1 (<timeout>) vs git 128 (fatal: pathspec 'alllf' did not match any files)"
+    },
+    "t-add|exit|0|128": {
+      "count": 1,
+      "example": "t00119",
+      "detail": "mgit 0 () vs git 128 (error: 'sub2/' does not have a commit checked out)"
+    },
+    "t-add|exit|128|0": {
+      "count": 8,
+      "example": "t00004",
+      "detail": "mgit 128 (fatal: not a git repository (or any of the parent directories): .git) vs git 0 ()"
+    },
+    "t-add|log:repo|<eof> | H c0": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c0"
+    },
+    "t-add|log:repo|<eof> | H c1": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c1"
+    },
+    "t-add|log:repo|<eof> | H c2": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c2"
+    },
+    "t-add|log:repo|<eof> | H c3": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c3"
+    },
+    "t-add|log:repo|<eof> | H c4": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c4"
+    },
+    "t-add|log:repo|<eof> | H init": {
+      "count": 1,
+      "example": "t00015",
+      "detail": "line 1: <eof> | H init"
+    },
+    "t-add|log:repo|H c0 | H c1": {
+      "count": 2,
+      "example": "t00153",
+      "detail": "line 1: H c0 | H c1"
+    },
+    "t-add|log:repo|exit 128 vs 0": {
+      "count": 28,
+      "example": "t00000",
+      "detail": "exit 128 vs 0"
+    },
+    "t-add|refs:repo|<eof> | H commit refs/heads/main": {
+      "count": 6,
+      "example": "t00015",
+      "detail": "line 1: <eof> | H commit refs/heads/main"
+    },
+    "t-add|refs:repo|<eof> | H commit refs/tags/c0": {
+      "count": 2,
+      "example": "t00153",
+      "detail": "line 2: <eof> | H commit refs/tags/c0"
+    },
+    "t-add|refs:repo|H commit refs/tags/c2 | H commit refs/tags/c0": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 2: H commit refs/tags/c2 | H commit refs/tags/c0"
+    },
+    "t-add|refs:repo|exit 128 vs 0": {
+      "count": 28,
+      "example": "t00000",
+      "detail": "exit 128 vs 0"
+    },
+    "t-add|replay": {
+      "count": 12,
+      "example": "t00004",
+      "detail": "exit 128 vs 0"
+    },
+    "t-add|status:repo|?? a.txt | A  a.txt": {
+      "count": 1,
+      "example": "t00139",
+      "detail": "line 1: ?? a.txt | A  a.txt"
+    },
+    "t-add|status:repo|?? c0.c | A  c0.c": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: ?? c0.c | A  c0.c"
+    },
+    "t-add|status:repo|?? c0.c | A  c1.c": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: ?? c0.c | A  c1.c"
+    },
+    "t-add|status:repo|?? c0.c | A  c2.c": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: ?? c0.c | A  c2.c"
+    },
+    "t-add|status:repo|?? c0.c | A  c3.c": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: ?? c0.c | A  c3.c"
+    },
+    "t-add|status:repo|?? c0.c | A  c4.c": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: ?? c0.c | A  c4.c"
+    },
+    "t-add|status:repo|?? c0.c | A  c5.c": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: ?? c0.c | A  c5.c"
+    },
+    "t-add|status:repo|?? file | A  file": {
+      "count": 2,
+      "example": "t00127",
+      "detail": "line 1: ?? file | A  file"
+    },
+    "t-add|status:repo|A  c1.c | A  c2.c": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 1: A  c1.c | A  c2.c"
+    },
+    "t-add|status:repo|A  file.txt | A  index-only.txt": {
+      "count": 1,
+      "example": "t00015",
+      "detail": "line 1: A  file.txt | A  index-only.txt"
+    },
+    "t-add|status:repo|M  c2.c | A  c2.c": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 1: M  c2.c | A  c2.c"
+    },
+    "t-add|status:repo|exit 128 vs 0": {
+      "count": 28,
+      "example": "t00000",
+      "detail": "exit 128 vs 0"
+    },
+    "t-branch|exit|-1|1": {
+      "count": 4,
+      "example": "t00021",
+      "detail": "mgit -1 (<timeout>) vs git 1 (error: branch 'j' not found)"
+    },
+    "t-branch|exit|-1|128": {
+      "count": 15,
+      "example": "t00007",
+      "detail": "mgit -1 (<timeout>) vs git 128 (fatal: not a valid object name: 'HEAD')"
+    },
+    "t-branch|exit|0|128": {
+      "count": 1,
+      "example": "t00027",
+      "detail": "mgit 0 () vs git 128 (error: malformed value for branch.autosetuprebase)"
+    },
+    "t-branch|exit|128|1": {
+      "count": 1,
+      "example": "t00156",
+      "detail": "mgit 128 (fatal: not a valid object name: 'HEAD') vs git 1 (error: branch 'matching-branch' not found)"
+    },
+    "t-branch|log:repo|exit 0 vs 128": {
+      "count": 1,
+      "example": "t00027",
+      "detail": "exit 0 vs 128"
+    },
+    "t-branch|log:repo|exit 128 vs 0": {
+      "count": 23,
+      "example": "t00014",
+      "detail": "exit 128 vs 0"
+    },
+    "t-branch|refs:repo|exit 0 vs 128": {
+      "count": 1,
+      "example": "t00027",
+      "detail": "exit 0 vs 128"
+    },
+    "t-branch|refs:repo|exit 128 vs 0": {
+      "count": 23,
+      "example": "t00014",
+      "detail": "exit 128 vs 0"
+    },
+    "t-branch|replay": {
+      "count": 8,
+      "example": "t00014",
+      "detail": "exit 128 vs -1"
+    },
+    "t-branch|status:repo|exit 0 vs 128": {
+      "count": 1,
+      "example": "t00027",
+      "detail": "exit 0 vs 128"
+    },
+    "t-branch|status:repo|exit 128 vs 0": {
+      "count": 23,
+      "example": "t00014",
+      "detail": "exit 128 vs 0"
+    },
+    "t-cat-file|exit|-1|129": {
+      "count": 3,
+      "example": "t00005",
+      "detail": "mgit -1 (<timeout>) vs git 129 (fatal: only two arguments allowed in <type> <object> mode, not 3)"
+    },
+    "t-cat-file|exit|128|129": {
+      "count": 10,
+      "example": "t00008",
+      "detail": "mgit 128 (fatal: not a git repository (or any of the parent directories): .git) vs git 129 (fatal: too many arguments)"
+    },
+    "t-cat-file|log:repo|exit 128 vs 0": {
+      "count": 7,
+      "example": "t00005",
+      "detail": "exit 128 vs 0"
+    },
+    "t-cat-file|refs:repo|exit 128 vs 0": {
+      "count": 7,
+      "example": "t00005",
+      "detail": "exit 128 vs 0"
+    },
+    "t-cat-file|replay": {
+      "count": 1,
+      "example": "t00009",
+      "detail": "exit -1 vs 128"
+    },
+    "t-cat-file|status:repo|exit 128 vs 0": {
+      "count": 7,
+      "example": "t00005",
+      "detail": "exit 128 vs 0"
+    },
+    "t-checkout|exit|-1|0": {
+      "count": 5,
+      "example": "t00012",
+      "detail": "mgit -1 (<timeout>) vs git 0 (Switched to a new branch 'topic')"
+    },
+    "t-checkout|exit|-1|1": {
+      "count": 14,
+      "example": "t00005",
+      "detail": "mgit -1 (<timeout>) vs git 1 (error: pathspec 'main' did not match any file(s) known to git)"
+    },
+    "t-checkout|exit|-1|128": {
+      "count": 6,
+      "example": "t00036",
+      "detail": "mgit -1 (<timeout>) vs git 128 (fatal: 'side' is not a commit and a branch 'topic' cannot be created from it)"
+    },
+    "t-checkout|exit|-2|0": {
+      "count": 1,
+      "example": "t00006",
+      "detail": "mgit -2 (No such file or directory (os error 2)) vs git 0 (Switched to a new branch 'main')"
+    },
+    "t-checkout|exit|0|128": {
+      "count": 2,
+      "example": "t00077",
+      "detail": "mgit 0 () vs git 128 (fatal: 'second^' is not a commit and a branch 'keep-merge' cannot be created fro)"
+    },
+    "t-checkout|exit|128|0": {
+      "count": 6,
+      "example": "t00029",
+      "detail": "mgit 128 (fatal: not a git repository (or any of the parent directories): .git) vs git 0 (Switched to a new branch 'branch')"
+    },
+    "t-checkout|exit|128|1": {
+      "count": 14,
+      "example": "t00005",
+      "detail": "mgit 128 (fatal: not a git repository (or any of the parent directories): .git) vs git 1 (error: pathspec 'other' did not match any file(s) known to git)"
+    },
+    "t-checkout|log:repo|exit 128 vs 0": {
+      "count": 43,
+      "example": "t00005",
+      "detail": "exit 128 vs 0"
+    },
+    "t-checkout|refs:repo|exit 128 vs 0": {
+      "count": 43,
+      "example": "t00005",
+      "detail": "exit 128 vs 0"
+    },
+    "t-checkout|replay": {
+      "count": 10,
+      "example": "t00049",
+      "detail": "exit 128 vs 1"
+    },
+    "t-checkout|status:repo|exit 128 vs 0": {
+      "count": 43,
+      "example": "t00005",
+      "detail": "exit 128 vs 0"
+    },
+    "t-clone|exit|-1|0": {
+      "count": 1,
+      "example": "t00086",
+      "detail": "mgit -1 (<timeout>) vs git 0 (Cloning into 'xy-regular'...)"
+    },
+    "t-clone|exit|1|128": {
+      "count": 1,
+      "example": "t00086",
+      "detail": "mgit 1 (mgit: not a git repository: x%2By) vs git 128 (fatal: repository 'x%2By' does not exist)"
+    },
+    "t-clone|log:repo|exit 128 vs 0": {
+      "count": 2,
+      "example": "t00086",
+      "detail": "exit 128 vs 0"
+    },
+    "t-clone|refs:repo|exit 128 vs 0": {
+      "count": 2,
+      "example": "t00086",
+      "detail": "exit 128 vs 0"
+    },
+    "t-clone|replay": {
+      "count": 1,
+      "example": "t00086",
+      "detail": "exit 1 vs -1"
+    },
+    "t-clone|status:repo|exit 128 vs 0": {
+      "count": 2,
+      "example": "t00086",
+      "detail": "exit 128 vs 0"
+    },
+    "t-commit|exit|-1|0": {
+      "count": 10,
+      "example": "t00015",
+      "detail": "mgit -1 (<timeout>) vs git 0 ()"
+    },
+    "t-commit|exit|-1|1": {
+      "count": 16,
+      "example": "t00003",
+      "detail": "mgit -1 (<timeout>) vs git 1 ()"
+    },
+    "t-commit|exit|128|0": {
+      "count": 2,
+      "example": "t00061",
+      "detail": "mgit 128 (fatal: not a git repository (or any of the parent directories): .git) vs git 0 ()"
+    },
+    "t-commit|exit|128|1": {
+      "count": 9,
+      "example": "t00004",
+      "detail": "mgit 128 (fatal: not a git repository (or any of the parent directories): .git) vs git 1 (error: pathspec 'b\"' did not match any file(s) known to git)"
+    },
+    "t-commit|exit|1|0": {
+      "count": 3,
+      "example": "t00148",
+      "detail": "mgit 1 (mgit: nothing to commit, working tree clean) vs git 0 ()"
+    },
+    "t-commit|log:repo|<eof> | H \"another\"": {
+      "count": 1,
+      "example": "t00129",
+      "detail": "line 1: <eof> | H \"another\""
+    },
+    "t-commit|log:repo|<eof> | H \"first\"": {
+      "count": 1,
+      "example": "t00127",
+      "detail": "line 1: <eof> | H \"first\""
+    },
+    "t-commit|log:repo|<eof> | H c0": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c0"
+    },
+    "t-commit|log:repo|<eof> | H c1": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c1"
+    },
+    "t-commit|log:repo|<eof> | H c2": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c2"
+    },
+    "t-commit|log:repo|<eof> | H c3": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c3"
+    },
+    "t-commit|log:repo|<eof> | H c4": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c4"
+    },
+    "t-commit|log:repo|<eof> | H c5": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c5"
+    },
+    "t-commit|log:repo|<eof> | H init": {
+      "count": 1,
+      "example": "t00015",
+      "detail": "line 1: <eof> | H init"
+    },
+    "t-commit|log:repo|H c0 | H c1": {
+      "count": 3,
+      "example": "t00153",
+      "detail": "line 1: H c0 | H c1"
+    },
+    "t-commit|log:repo|exit 128 vs 0": {
+      "count": 28,
+      "example": "t00003",
+      "detail": "exit 128 vs 0"
+    },
+    "t-commit|refs:repo|<eof> | H commit refs/heads/main": {
+      "count": 9,
+      "example": "t00015",
+      "detail": "line 1: <eof> | H commit refs/heads/main"
+    },
+    "t-commit|refs:repo|<eof> | H commit refs/tags/c0": {
+      "count": 2,
+      "example": "t00153",
+      "detail": "line 2: <eof> | H commit refs/tags/c0"
+    },
+    "t-commit|refs:repo|H commit refs/tags/c2 | H commit refs/tags/c0": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 2: H commit refs/tags/c2 | H commit refs/tags/c0"
+    },
+    "t-commit|refs:repo|exit 128 vs 0": {
+      "count": 28,
+      "example": "t00003",
+      "detail": "exit 128 vs 0"
+    },
+    "t-commit|replay": {
+      "count": 18,
+      "example": "t00004",
+      "detail": "exit 128 vs -1"
+    },
+    "t-commit|status:repo|?? a.txt | A  a.txt": {
+      "count": 1,
+      "example": "t00139",
+      "detail": "line 1: ?? a.txt | A  a.txt"
+    },
+    "t-commit|status:repo|?? c0.c | <eof>": {
+      "count": 6,
+      "example": "t00148",
+      "detail": "line 1: ?? c0.c | <eof>"
+    },
+    "t-commit|status:repo|?? file | <eof>": {
+      "count": 2,
+      "example": "t00127",
+      "detail": "line 1: ?? file | <eof>"
+    },
+    "t-commit|status:repo|A  c1.c | <eof>": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 1: A  c1.c | <eof>"
+    },
+    "t-commit|status:repo|A  file.txt | <eof>": {
+      "count": 1,
+      "example": "t00015",
+      "detail": "line 1: A  file.txt | <eof>"
+    },
+    "t-commit|status:repo|exit 128 vs 0": {
+      "count": 28,
+      "example": "t00003",
+      "detail": "exit 128 vs 0"
+    },
+    "t-config|exit|-1|0": {
+      "count": 21,
+      "example": "t00000",
+      "detail": "mgit -1 (<timeout>) vs git 0 ()"
+    },
+    "t-config|exit|-1|129": {
+      "count": 2,
+      "example": "t00069",
+      "detail": "mgit -1 (<timeout>) vs git 129 (error: no action specified)"
+    },
+    "t-config|exit|-2|0": {
+      "count": 4,
+      "example": "t00085",
+      "detail": "mgit -2 (No such file or directory (os error 2)) vs git 0 ()"
+    },
+    "t-config|exit|128|0": {
+      "count": 10,
+      "example": "t00001",
+      "detail": "mgit 128 (fatal: not a git repository (or any of the parent directories): .git) vs git 0 ()"
+    },
+    "t-config|log:repo|exit 0 vs 128": {
+      "count": 1,
+      "example": "t00027",
+      "detail": "exit 0 vs 128"
+    },
+    "t-config|log:repo|exit 128 vs 0": {
+      "count": 37,
+      "example": "t00000",
+      "detail": "exit 128 vs 0"
+    },
+    "t-config|refs:repo|exit 0 vs 128": {
+      "count": 1,
+      "example": "t00027",
+      "detail": "exit 0 vs 128"
+    },
+    "t-config|refs:repo|exit 128 vs 0": {
+      "count": 37,
+      "example": "t00000",
+      "detail": "exit 128 vs 0"
+    },
+    "t-config|replay": {
+      "count": 6,
+      "example": "t00026",
+      "detail": "exit -1 vs 0"
+    },
+    "t-config|status:repo|exit 0 vs 128": {
+      "count": 1,
+      "example": "t00027",
+      "detail": "exit 0 vs 128"
+    },
+    "t-config|status:repo|exit 128 vs 0": {
+      "count": 37,
+      "example": "t00000",
+      "detail": "exit 128 vs 0"
+    },
+    "t-diff|log:repo|exit 128 vs 0": {
+      "count": 1,
+      "example": "t00001",
+      "detail": "exit 128 vs 0"
+    },
+    "t-diff|refs:repo|exit 128 vs 0": {
+      "count": 1,
+      "example": "t00001",
+      "detail": "exit 128 vs 0"
+    },
+    "t-diff|status:repo|exit 128 vs 0": {
+      "count": 1,
+      "example": "t00001",
+      "detail": "exit 128 vs 0"
+    },
+    "t-fetch|exit|-1|128": {
+      "count": 2,
+      "example": "t00020",
+      "detail": "mgit -1 (<timeout>) vs git 128 (fatal: 'server' does not appear to be a git repository)"
+    },
+    "t-fetch|exit|-2|128": {
+      "count": 2,
+      "example": "t00074",
+      "detail": "mgit -2 (No such file or directory (os error 2)) vs git 128 (fatal: couldn't find remote ref anno)"
+    },
+    "t-fetch|exit|1|128": {
+      "count": 3,
+      "example": "t00019",
+      "detail": "mgit 1 (mgit: 'server' does not appear to be a git repository) vs git 128 (fatal: 'server' does not appear to be a git repository)"
+    },
+    "t-fetch|log:repo|exit 128 vs 0": {
+      "count": 5,
+      "example": "t00020",
+      "detail": "exit 128 vs 0"
+    },
+    "t-fetch|refs:repo|exit 128 vs 0": {
+      "count": 5,
+      "example": "t00020",
+      "detail": "exit 128 vs 0"
+    },
+    "t-fetch|replay": {
+      "count": 2,
+      "example": "t00074",
+      "detail": "exit -2 vs -1"
+    },
+    "t-fetch|status:repo|exit 128 vs 0": {
+      "count": 5,
+      "example": "t00020",
+      "detail": "exit 128 vs 0"
+    },
+    "t-gc|exit|128|0": {
+      "count": 1,
+      "example": "t00032",
+      "detail": "mgit 128 (fatal: not a git repository (or any of the parent directories): .git) vs git 0 ()"
+    },
+    "t-gc|log:repo|exit 128 vs 0": {
+      "count": 1,
+      "example": "t00032",
+      "detail": "exit 128 vs 0"
+    },
+    "t-gc|refs:repo|exit 128 vs 0": {
+      "count": 1,
+      "example": "t00032",
+      "detail": "exit 128 vs 0"
+    },
+    "t-gc|replay": {
+      "count": 2,
+      "example": "t00032",
+      "detail": "exit 128 vs 0"
+    },
+    "t-gc|status:repo|exit 128 vs 0": {
+      "count": 1,
+      "example": "t00032",
+      "detail": "exit 128 vs 0"
+    },
+    "t-init|exit|-1|0": {
+      "count": 115,
+      "example": "t00000",
+      "detail": "mgit -1 (<timeout>) vs git 0 ()"
+    },
+    "t-init|log:repo|exit 128 vs 0": {
+      "count": 113,
+      "example": "t00000",
+      "detail": "exit 128 vs 0"
+    },
+    "t-init|refs:repo|exit 128 vs 0": {
+      "count": 113,
+      "example": "t00000",
+      "detail": "exit 128 vs 0"
+    },
+    "t-init|replay": {
+      "count": 41,
+      "example": "t00002",
+      "detail": "exit 0 vs -1"
+    },
+    "t-init|status:repo|<eof> | ?? remote/": {
+      "count": 2,
+      "example": "t00073",
+      "detail": "line 1: <eof> | ?? remote/"
+    },
+    "t-init|status:repo|exit 128 vs 0": {
+      "count": 113,
+      "example": "t00000",
+      "detail": "exit 128 vs 0"
+    },
+    "t-log|exit|-1|128": {
+      "count": 6,
+      "example": "t00016",
+      "detail": "mgit -1 (<timeout>) vs git 128 (fatal: ambiguous argument '..000000000': unknown revision or path not in the wor)"
+    },
+    "t-log|exit|-2|128": {
+      "count": 1,
+      "example": "t00063",
+      "detail": "mgit -2 (No such file or directory (os error 2)) vs git 128 (fatal: ambiguous argument '2>stderr': unknown revision or path not in the workin)"
+    },
+    "t-log|log:repo|exit 128 vs 0": {
+      "count": 7,
+      "example": "t00045",
+      "detail": "exit 128 vs 0"
+    },
+    "t-log|refs:repo|exit 128 vs 0": {
+      "count": 7,
+      "example": "t00045",
+      "detail": "exit 128 vs 0"
+    },
+    "t-log|replay": {
+      "count": 4,
+      "example": "t00016",
+      "detail": "exit 128 vs -1"
+    },
+    "t-log|status:repo|exit 128 vs 0": {
+      "count": 7,
+      "example": "t00045",
+      "detail": "exit 128 vs 0"
+    },
+    "t-ls-files|replay": {
+      "count": 1,
+      "example": "t00052",
+      "detail": "exit 0 vs 128"
+    },
+    "t-merge|exit|-1|1": {
+      "count": 8,
+      "example": "t00005",
+      "detail": "mgit -1 (<timeout>) vs git 1 (merge: @{-1}~1 - not something we can merge)"
+    },
+    "t-merge|exit|128|1": {
+      "count": 10,
+      "example": "t00042",
+      "detail": "mgit 128 (fatal: not a git repository (or any of the parent directories): .git) vs git 1 (merge: side - not something we can merge)"
+    },
+    "t-merge|log:repo|exit 128 vs 0": {
+      "count": 16,
+      "example": "t00005",
+      "detail": "exit 128 vs 0"
+    },
+    "t-merge|refs:repo|exit 128 vs 0": {
+      "count": 16,
+      "example": "t00005",
+      "detail": "exit 128 vs 0"
+    },
+    "t-merge|replay": {
+      "count": 6,
+      "example": "t00094",
+      "detail": "exit 128 vs 1"
+    },
+    "t-merge|status:repo|exit 128 vs 0": {
+      "count": 16,
+      "example": "t00005",
+      "detail": "exit 128 vs 0"
+    },
+    "t-mv|exit|-1|128": {
+      "count": 3,
+      "example": "t00107",
+      "detail": "mgit -1 (<timeout>) vs git 128 (fatal: bad source, source=path0/COPYING, destination=no-such-dir/)"
+    },
+    "t-mv|exit|1|128": {
+      "count": 1,
+      "example": "t00057",
+      "detail": "mgit 1 (mgit: mv: usage: mgit mv <source> <destination>) vs git 128 (fatal: bad source, source=bar, destination=sub/bar)"
+    },
+    "t-mv|log:repo|exit 128 vs 0": {
+      "count": 8,
+      "example": "t00003",
+      "detail": "exit 128 vs 0"
+    },
+    "t-mv|refs:repo|exit 128 vs 0": {
+      "count": 8,
+      "example": "t00003",
+      "detail": "exit 128 vs 0"
+    },
+    "t-mv|replay": {
+      "count": 1,
+      "example": "t00108",
+      "detail": "exit 128 vs -1"
+    },
+    "t-mv|status:repo|exit 128 vs 0": {
+      "count": 8,
+      "example": "t00003",
+      "detail": "exit 128 vs 0"
+    },
+    "t-pull|exit|-1|1": {
+      "count": 1,
+      "example": "t00142",
+      "detail": "mgit -1 (<timeout>) vs git 1 (fatal: couldn't find remote ref c2)"
+    },
+    "t-pull|exit|128|1": {
+      "count": 1,
+      "example": "t00141",
+      "detail": "mgit 128 (fatal: not a git repository (or any of the parent directories): .git) vs git 1 (fatal: couldn't find remote ref c1)"
+    },
+    "t-pull|log:repo|exit 128 vs 0": {
+      "count": 1,
+      "example": "t00141",
+      "detail": "exit 128 vs 0"
+    },
+    "t-pull|refs:repo|exit 128 vs 0": {
+      "count": 1,
+      "example": "t00141",
+      "detail": "exit 128 vs 0"
+    },
+    "t-pull|replay": {
+      "count": 1,
+      "example": "t00141",
+      "detail": "exit 128 vs -1"
+    },
+    "t-pull|status:repo|exit 128 vs 0": {
+      "count": 1,
+      "example": "t00141",
+      "detail": "exit 128 vs 0"
+    },
+    "t-push|exit|-1|1": {
+      "count": 8,
+      "example": "t00083",
+      "detail": "mgit -1 (<timeout>) vs git 1 (error: src refspec main does not match any)"
+    },
+    "t-push|exit|128|1": {
+      "count": 2,
+      "example": "t00088",
+      "detail": "mgit 128 (fatal: not a git repository (or any of the parent directories): .git) vs git 1 (error: src refspec HEAD does not match any)"
+    },
+    "t-push|log:repo|exit 128 vs 0": {
+      "count": 9,
+      "example": "t00083",
+      "detail": "exit 128 vs 0"
+    },
+    "t-push|refs:repo|exit 128 vs 0": {
+      "count": 9,
+      "example": "t00083",
+      "detail": "exit 128 vs 0"
+    },
+    "t-push|replay": {
+      "count": 4,
+      "example": "t00083",
+      "detail": "exit -1 vs 128"
+    },
+    "t-push|status:repo|<eof> | ?? remote/": {
+      "count": 1,
+      "example": "t00089",
+      "detail": "line 1: <eof> | ?? remote/"
+    },
+    "t-push|status:repo|exit 128 vs 0": {
+      "count": 9,
+      "example": "t00083",
+      "detail": "exit 128 vs 0"
+    },
+    "t-rebase|exit|-1|1": {
+      "count": 2,
+      "example": "t00037",
+      "detail": "mgit -1 (<timeout>) vs git 1 ()"
+    },
+    "t-rebase|exit|-1|128": {
+      "count": 4,
+      "example": "t00036",
+      "detail": "mgit -1 (<timeout>) vs git 128 (fatal: invalid upstream 'main')"
+    },
+    "t-rebase|log:repo|exit 128 vs 0": {
+      "count": 8,
+      "example": "t00020",
+      "detail": "exit 128 vs 0"
+    },
+    "t-rebase|refs:repo|exit 128 vs 0": {
+      "count": 8,
+      "example": "t00020",
+      "detail": "exit 128 vs 0"
+    },
+    "t-rebase|replay": {
+      "count": 2,
+      "example": "t00036",
+      "detail": "exit -1 vs 128"
+    },
+    "t-rebase|status:repo|exit 128 vs 0": {
+      "count": 8,
+      "example": "t00020",
+      "detail": "exit 128 vs 0"
+    },
+    "t-reflog|exit|-1|1": {
+      "count": 1,
+      "example": "t00013",
+      "detail": "mgit -1 (<timeout>) vs git 1 ()"
+    },
+    "t-reflog|exit|-1|255": {
+      "count": 2,
+      "example": "t00032",
+      "detail": "mgit -1 (<timeout>) vs git 255 (error: HEAD points nowhere!)"
+    },
+    "t-reflog|exit|128|1": {
+      "count": 1,
+      "example": "t00013",
+      "detail": "mgit 128 (fatal: not a git repository (or any of the parent directories): .git) vs git 1 ()"
+    },
+    "t-reflog|log:repo|exit 128 vs 0": {
+      "count": 4,
+      "example": "t00011",
+      "detail": "exit 128 vs 0"
+    },
+    "t-reflog|refs:repo|exit 128 vs 0": {
+      "count": 4,
+      "example": "t00011",
+      "detail": "exit 128 vs 0"
+    },
+    "t-reflog|replay": {
+      "count": 1,
+      "example": "t00013",
+      "detail": "exit 128 vs 0"
+    },
+    "t-reflog|status:repo|exit 128 vs 0": {
+      "count": 4,
+      "example": "t00011",
+      "detail": "exit 128 vs 0"
+    },
+    "t-remote|exit|-1|0": {
+      "count": 3,
+      "example": "t00070",
+      "detail": "mgit -1 (<timeout>) vs git 0 ()"
+    },
+    "t-remote|exit|-1|129": {
+      "count": 1,
+      "example": "t00071",
+      "detail": "mgit -1 (<timeout>) vs git 129 (usage: git remote add [<options>] <name> <url>)"
+    },
+    "t-remote|exit|0|2": {
+      "count": 2,
+      "example": "t00156",
+      "detail": "mgit 0 () vs git 2 (error: No such remote: 'other')"
+    },
+    "t-remote|exit|128|0": {
+      "count": 2,
+      "example": "t00071",
+      "detail": "mgit 128 (fatal: not a git repository (or any of the parent directories): .git) vs git 0 ()"
+    },
+    "t-remote|exit|128|129": {
+      "count": 1,
+      "example": "t00072",
+      "detail": "mgit 128 (fatal: not a git repository (or any of the parent directories): .git) vs git 129 (usage: git remote add [<options>] <name> <url>)"
+    },
+    "t-remote|log:repo|exit 128 vs 0": {
+      "count": 7,
+      "example": "t00070",
+      "detail": "exit 128 vs 0"
+    },
+    "t-remote|refs:repo|exit 128 vs 0": {
+      "count": 7,
+      "example": "t00070",
+      "detail": "exit 128 vs 0"
+    },
+    "t-remote|replay": {
+      "count": 3,
+      "example": "t00071",
+      "detail": "exit 128 vs -1"
+    },
+    "t-remote|status:repo|exit 128 vs 0": {
+      "count": 7,
+      "example": "t00070",
+      "detail": "exit 128 vs 0"
+    },
+    "t-reset|exit|-1|0": {
+      "count": 7,
+      "example": "t00053",
+      "detail": "mgit -1 (<timeout>) vs git 0 ()"
+    },
+    "t-reset|exit|-1|128": {
+      "count": 17,
+      "example": "t00011",
+      "detail": "mgit -1 (<timeout>) vs git 128 (fatal: ambiguous argument 'HEAD~2': unknown revision or path not in the working )"
+    },
+    "t-reset|exit|128|0": {
+      "count": 5,
+      "example": "t00054",
+      "detail": "mgit 128 (fatal: not a git repository (or any of the parent directories): .git) vs git 0 ()"
+    },
+    "t-reset|log:repo|<eof> | H c1": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c1"
+    },
+    "t-reset|log:repo|<eof> | H c2": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c2"
+    },
+    "t-reset|log:repo|<eof> | H c3": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c3"
+    },
+    "t-reset|log:repo|H c0 | H c1": {
+      "count": 2,
+      "example": "t00153",
+      "detail": "line 1: H c0 | H c1"
+    },
+    "t-reset|log:repo|exit 128 vs 0": {
+      "count": 28,
+      "example": "t00005",
+      "detail": "exit 128 vs 0"
+    },
+    "t-reset|refs:repo|<eof> | H commit refs/heads/main": {
+      "count": 3,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H commit refs/heads/main"
+    },
+    "t-reset|refs:repo|<eof> | H commit refs/tags/c0": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 2: <eof> | H commit refs/tags/c0"
+    },
+    "t-reset|refs:repo|H commit refs/tags/c2 | H commit refs/tags/c0": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 2: H commit refs/tags/c2 | H commit refs/tags/c0"
+    },
+    "t-reset|refs:repo|exit 128 vs 0": {
+      "count": 28,
+      "example": "t00005",
+      "detail": "exit 128 vs 0"
+    },
+    "t-reset|replay": {
+      "count": 13,
+      "example": "t00005",
+      "detail": "exit 128 vs -1"
+    },
+    "t-reset|status:repo|?? c0.c | <eof>": {
+      "count": 3,
+      "example": "t00148",
+      "detail": "line 1: ?? c0.c | <eof>"
+    },
+    "t-reset|status:repo|A  c1.c | <eof>": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 1: A  c1.c | <eof>"
+    },
+    "t-reset|status:repo|exit 128 vs 0": {
+      "count": 28,
+      "example": "t00005",
+      "detail": "exit 128 vs 0"
+    },
+    "t-rm|exit|-1|128": {
+      "count": 1,
+      "example": "t00110",
+      "detail": "mgit -1 (<timeout>) vs git 128 (fatal: pathspec 'A.t' did not match any files)"
+    },
+    "t-rm|log:repo|exit 128 vs 0": {
+      "count": 1,
+      "example": "t00110",
+      "detail": "exit 128 vs 0"
+    },
+    "t-rm|refs:repo|exit 128 vs 0": {
+      "count": 1,
+      "example": "t00110",
+      "detail": "exit 128 vs 0"
+    },
+    "t-rm|replay": {
+      "count": 1,
+      "example": "t00110",
+      "detail": "exit -1 vs 128"
+    },
+    "t-rm|status:repo|exit 128 vs 0": {
+      "count": 1,
+      "example": "t00110",
+      "detail": "exit 128 vs 0"
+    },
+    "t-tag|exit|-1|0": {
+      "count": 7,
+      "example": "t00061",
+      "detail": "mgit -1 (<timeout>) vs git 0 ()"
+    },
+    "t-tag|exit|-1|1": {
+      "count": 2,
+      "example": "t00091",
+      "detail": "mgit -1 (<timeout>) vs git 1 (error: tag 'B2' not found.)"
+    },
+    "t-tag|exit|-1|128": {
+      "count": 4,
+      "example": "t00076",
+      "detail": "mgit -1 (<timeout>) vs git 128 (fatal: Failed to resolve 'HEAD' as a valid ref.)"
+    },
+    "t-tag|exit|128|0": {
+      "count": 4,
+      "example": "t00103",
+      "detail": "mgit 128 (fatal: not a git repository (or any of the parent directories): .git) vs git 0 ()"
+    },
+    "t-tag|log:repo|<eof> | H c0": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c0"
+    },
+    "t-tag|log:repo|<eof> | H c1": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c1"
+    },
+    "t-tag|log:repo|<eof> | H c2": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c2"
+    },
+    "t-tag|log:repo|<eof> | H c3": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c3"
+    },
+    "t-tag|log:repo|<eof> | H c4": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c4"
+    },
+    "t-tag|log:repo|<eof> | H c5": {
+      "count": 1,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H c5"
+    },
+    "t-tag|log:repo|H c0 | H c1": {
+      "count": 3,
+      "example": "t00153",
+      "detail": "line 1: H c0 | H c1"
+    },
+    "t-tag|log:repo|exit 128 vs 0": {
+      "count": 9,
+      "example": "t00061",
+      "detail": "exit 128 vs 0"
+    },
+    "t-tag|refs:repo|<eof> | H commit refs/heads/main": {
+      "count": 6,
+      "example": "t00148",
+      "detail": "line 1: <eof> | H commit refs/heads/main"
+    },
+    "t-tag|refs:repo|<eof> | H commit refs/tags/c0": {
+      "count": 2,
+      "example": "t00153",
+      "detail": "line 2: <eof> | H commit refs/tags/c0"
+    },
+    "t-tag|refs:repo|H commit refs/tags/c2 | H commit refs/tags/c0": {
+      "count": 2,
+      "example": "t00153",
+      "detail": "line 2: H commit refs/tags/c2 | H commit refs/tags/c0"
+    },
+    "t-tag|refs:repo|exit 128 vs 0": {
+      "count": 9,
+      "example": "t00061",
+      "detail": "exit 128 vs 0"
+    },
+    "t-tag|replay": {
+      "count": 3,
+      "example": "t00091",
+      "detail": "exit -1 vs 1"
+    },
+    "t-tag|status:repo|?? c0.c | <eof>": {
+      "count": 6,
+      "example": "t00148",
+      "detail": "line 1: ?? c0.c | <eof>"
+    },
+    "t-tag|status:repo|A  c1.c | <eof>": {
+      "count": 1,
+      "example": "t00153",
+      "detail": "line 1: A  c1.c | <eof>"
+    },
+    "t-tag|status:repo|exit 128 vs 0": {
+      "count": 9,
+      "example": "t00061",
+      "detail": "exit 128 vs 0"
+    }
+  },
+  "coverage": {
+    "end|t-suite": {
+      "runs": 0,
+      "fails": 661
+    },
+    "replay|t-suite": {
+      "runs": 0,
+      "fails": 220
+    },
+    "t-add|t-suite": {
+      "runs": 49,
+      "fails": 157
+    },
+    "t-branch|t-suite": {
+      "runs": 36,
+      "fails": 101
+    },
+    "t-cat-file|t-suite": {
+      "runs": 13,
+      "fails": 35
+    },
+    "t-checkout|t-suite": {
+      "runs": 69,
+      "fails": 187
+    },
+    "t-clone|t-suite": {
+      "runs": 2,
+      "fails": 9
+    },
+    "t-commit|t-suite": {
+      "runs": 47,
+      "fails": 177
+    },
+    "t-config|t-suite": {
+      "runs": 47,
+      "fails": 157
+    },
+    "t-diff|t-suite": {
+      "runs": 2,
+      "fails": 3
+    },
+    "t-fetch|t-suite": {
+      "runs": 8,
+      "fails": 24
+    },
+    "t-gc|t-suite": {
+      "runs": 2,
+      "fails": 6
+    },
+    "t-init|t-suite": {
+      "runs": 176,
+      "fails": 497
+    },
+    "t-log|t-suite": {
+      "runs": 13,
+      "fails": 32
+    },
+    "t-ls-files|t-suite": {
+      "runs": 1,
+      "fails": 1
+    },
+    "t-merge|t-suite": {
+      "runs": 26,
+      "fails": 72
+    },
+    "t-mv|t-suite": {
+      "runs": 9,
+      "fails": 29
+    },
+    "t-pull|t-suite": {
+      "runs": 2,
+      "fails": 6
+    },
+    "t-push|t-suite": {
+      "runs": 13,
+      "fails": 42
+    },
+    "t-rebase|t-suite": {
+      "runs": 10,
+      "fails": 32
+    },
+    "t-reflog|t-suite": {
+      "runs": 5,
+      "fails": 17
+    },
+    "t-remote|t-suite": {
+      "runs": 12,
+      "fails": 33
+    },
+    "t-reset|t-suite": {
+      "runs": 52,
+      "fails": 140
+    },
+    "t-rm|t-suite": {
+      "runs": 2,
+      "fails": 5
+    },
+    "t-tag|t-suite": {
+      "runs": 28,
+      "fails": 73
+    }
+  }
+}

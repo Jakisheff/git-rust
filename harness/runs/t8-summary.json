@@ -1,0 +1,111 @@
+{
+  "label": "t8",
+  "total": 139,
+  "scenarios_failed": 1,
+  "divergences": 1,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "t-branch|exit|0|128": {
+      "count": 1,
+      "example": "t00025",
+      "detail": "mgit 0 () vs git 128 (error: malformed value for branch.autosetuprebase)"
+    }
+  },
+  "coverage": {
+    "t-add|t-suite": {
+      "runs": 20,
+      "fails": 0
+    },
+    "t-branch|t-suite": {
+      "runs": 36,
+      "fails": 1
+    },
+    "t-cat-file|t-suite": {
+      "runs": 13,
+      "fails": 0
+    },
+    "t-checkout|t-suite": {
+      "runs": 67,
+      "fails": 0
+    },
+    "t-clone|t-suite": {
+      "runs": 2,
+      "fails": 0
+    },
+    "t-commit|t-suite": {
+      "runs": 21,
+      "fails": 0
+    },
+    "t-config|t-suite": {
+      "runs": 47,
+      "fails": 0
+    },
+    "t-diff|t-suite": {
+      "runs": 2,
+      "fails": 0
+    },
+    "t-fetch|t-suite": {
+      "runs": 8,
+      "fails": 0
+    },
+    "t-gc|t-suite": {
+      "runs": 2,
+      "fails": 0
+    },
+    "t-init|t-suite": {
+      "runs": 157,
+      "fails": 0
+    },
+    "t-log|t-suite": {
+      "runs": 13,
+      "fails": 0
+    },
+    "t-ls-files|t-suite": {
+      "runs": 1,
+      "fails": 0
+    },
+    "t-merge|t-suite": {
+      "runs": 24,
+      "fails": 0
+    },
+    "t-mv|t-suite": {
+      "runs": 9,
+      "fails": 0
+    },
+    "t-pull|t-suite": {
+      "runs": 2,
+      "fails": 0
+    },
+    "t-push|t-suite": {
+      "runs": 13,
+      "fails": 0
+    },
+    "t-rebase|t-suite": {
+      "runs": 10,
+      "fails": 0
+    },
+    "t-reflog|t-suite": {
+      "runs": 5,
+      "fails": 0
+    },
+    "t-remote|t-suite": {
+      "runs": 12,
+      "fails": 0
+    },
+    "t-reset|t-suite": {
+      "runs": 43,
+      "fails": 0
+    },
+    "t-rm|t-suite": {
+      "runs": 1,
+      "fails": 0
+    },
+    "t-tag|t-suite": {
+      "runs": 15,
+      "fails": 0
+    }
+  }
+}

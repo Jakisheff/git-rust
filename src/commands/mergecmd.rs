@@ -317,12 +317,16 @@ pub fn rebase(args: &[String]) -> Result<i32> {
     let repo = Repo::discover()?;
     let odb = repo.odb();
 
-    if cli::has_flag(args, "--continue") {
-        return rebase_continue(&repo);
+    // rebase --abort on missing state is fatal too
+    if cli::has_flag(args, "--abort") {
+        if !state_dir(&repo).is_dir() {
+            return crate::error::fatal("no rebase in progress");
+        }
+        return rebase_abort(&repo);
     }
 
-    if cli::has_flag(args, "--abort") {
-        return rebase_abort(&repo);
+    if cli::has_flag(args, "--continue") {
+        return rebase_continue(&repo);
     }
 
     // Refuse to start over an in-progress rebase, like git.
@@ -451,7 +455,7 @@ fn replay_remaining(repo: &Repo) -> Result<i32> {
 fn rebase_abort(repo: &Repo) -> Result<i32> {
     let dir = state_dir(repo);
     if !dir.is_dir() {
-        return err("no rebase in progress");
+        return crate::error::fatal("no rebase in progress");
     }
     let orig = crate::util::read_trimmed(&dir.join("orig-head"))?;
     let orig = ObjectId::from_hex(&orig)?;
@@ -476,9 +480,10 @@ fn rebase_abort(repo: &Repo) -> Result<i32> {
     Ok(0)
 }
 
-fn rebase_continue(repo: &Repo) -> Result<i32> {    let dir = state_dir(repo);
+fn rebase_continue(repo: &Repo) -> Result<i32> {
+    let dir = state_dir(repo);
     if !dir.is_dir() {
-        return err("no rebase in progress");
+        return crate::error::fatal("no rebase in progress");
     }
     // A stopped commit needs to be committed from the resolved index.
     let stopped_author = dir.join("stopped-author");

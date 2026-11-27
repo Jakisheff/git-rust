@@ -8,6 +8,7 @@ are dropped: the differential oracle re-derives the outcomes by running
 both binaries and comparing state.
 """
 import re
+import shlex
 import sys
 from pathlib import Path
 
@@ -77,12 +78,21 @@ def try_translate_line(line: str):
         return ("keep", None)
     if line in ("&&", "||", ";"):
         return ("keep", None)
-    # variable / subshell / pipes / heredocs: unusable
+    # variable / subshell / heredocs: unusable
     if "$" in line or "`" in line or "(" in line or ")" in line or "|" in line or "<" in line and ">" not in line:
         return ("drop", "shell-exotic")
     if line.startswith("cd "):
         return ("drop", "cd")
+    # strip shell redirections from any command line (output files are
+    # assertion artifacts; the oracle re-derives outputs itself)
+    line = re.sub(r"\s*\d*>>?\s*\S+\s*$", "", line)
     # echo/printf redirection
+    m = re.fullmatch(r"(?:echo|printf) ('[^']*'|\"[^\"]*\"|\S+) (\S+)", line)
+    if m:
+        content = m.group(1).strip("'\"")
+        path = m.group(2)
+        if path in (">", ">>"):
+            return ("drop", "redirect-without-file")
     m = re.fullmatch(r"(?:echo|printf) ('[^']*'|\"[^\"]*\"|\S+)( >> | > )(\S+)", line)
     if m:
         content = m.group(1).strip("'\"")
@@ -91,19 +101,19 @@ def try_translate_line(line: str):
             return ("drop", "var-path")
         if path.startswith("/") or ".." in path:
             return ("drop", "path")
-        op = {"Fs": "Write" if m.group(2).strip() == ">" else "Append"}
+        if m.group(2).strip() == ">":
+            return (
+                "step",
+                {
+                    "Fs": {
+                        "op": {"Write": {"path": path, "content": content + "\n"}},
+                        "cwd": "repo",
+                    }
+                },
+            )
         return (
             "step",
-            {
-                "Fs": {
-                    "op": (
-                        {"Write": {"path": path, "content": content + "\n"}}
-                        if op == {"Fs": "Write"}
-                        else {"Append": {"path": path, "line": content}}
-                    ),
-                    "cwd": "repo",
-                }
-            },
+            {"Fs": {"op": {"Append": {"path": path, "line": content}}, "cwd": "repo"}},
         )
     m = re.fullmatch(r"mkdir (?:-p )?(\S+)", line)
     if m and "$" not in m.group(1) and ".." not in m.group(1):
@@ -120,7 +130,11 @@ def try_translate_line(line: str):
     m = re.fullmatch(r"git (.*)", line)
     if not m:
         return ("drop", "unknown-cmd")
-    tokens = m.group(1).split()
+    # shell-aware tokenization: quoted strings become single argv entries
+    try:
+        tokens = shlex.split(m.group(1))
+    except ValueError:
+        return ("drop", "shlex")
     if not tokens:
         return ("keep", None)
     cwd = "repo"
@@ -228,6 +242,11 @@ def main():
                 if not usable:
                     break
             if usable and has_git and len(steps) >= 2:
+                # t/ blocks assume the framework already created a repo
+                steps.insert(
+                    0,
+                    {"Cmd": {"argv": ["init", "-b", "main"], "cwd": "repo", "template": "t-init", "side": "Both"}},
+                )
                 scenarios.append(
                     {
                         "id": f"t{len(scenarios):05d}",

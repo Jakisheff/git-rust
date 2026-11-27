@@ -1,0 +1,19 @@
+{"scenario":"t00004","step":6,"template":"t-cat-file","layer":"exit","detail":"mgit 1 (mgit: cat-file: -t or -p is required) vs git 128 (fatal: Not a valid object name HEAD)","cluster":"t-cat-file|exit|1|128"}
+{"scenario":"t00012","step":1,"template":"t-reflog","layer":"exit","detail":"mgit 128 (fatal: ambiguous argument 'refs/heads/main': unknown revision or path not in the) vs git 1 ()","cluster":"t-reflog|exit|128|1"}
+{"scenario":"t00012","step":2,"template":"t-reflog","layer":"exit","detail":"mgit 128 (fatal: ambiguous argument 'refs/heads/main': unknown revision or path not in the) vs git 1 ()","cluster":"t-reflog|exit|128|1"}
+{"scenario":"t00025","step":2,"template":"t-branch","layer":"exit","detail":"mgit 0 () vs git 128 (error: malformed value for branch.autosetuprebase)","cluster":"t-branch|exit|0|128"}
+{"scenario":"t00030","step":2,"template":"t-reflog","layer":"exit","detail":"mgit 0 () vs git 255 (error: HEAD points nowhere!)","cluster":"t-reflog|exit|0|255"}
+{"scenario":"t00031","step":2,"template":"t-reflog","layer":"exit","detail":"mgit 0 () vs git 255 (error: HEAD points nowhere!)","cluster":"t-reflog|exit|0|255"}
+{"scenario":"t00051","step":2,"template":"t-mv","layer":"exit","detail":"mgit 1 (mgit: mv: usage: mgit mv <source> <destination>) vs git 128 (fatal: bad source, source=bar, destination=sub/bar)","cluster":"t-mv|exit|1|128"}
+{"scenario":"t00067","step":2,"template":"t-fetch","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: couldn't find remote ref anno)","cluster":"t-fetch|exit|0|128"}
+{"scenario":"t00068","step":5,"template":"t-fetch","layer":"exit","detail":"mgit 1 (mgit: not a git repository: one) vs git 128 (fatal: 'one' does not appear to be a git repository)","cluster":"t-fetch|exit|1|128"}
+{"scenario":"t00074","step":2,"template":"t-fetch","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: couldn't find remote ref main)","cluster":"t-fetch|exit|0|128"}
+{"scenario":"t00076","step":1,"template":"t-push","layer":"exit","detail":"mgit 128 (fatal: 'upstream' does not appear to be a git repository) vs git 1 (error: src refspec main does not match any)","cluster":"t-push|exit|128|1"}
+{"scenario":"t00076","step":3,"template":"t-push","layer":"exit","detail":"mgit 128 (fatal: 'upstream' does not appear to be a git repository) vs git 1 (error: src refspec other does not match any)","cluster":"t-push|exit|128|1"}
+{"scenario":"t00077","step":1,"template":"t-config","layer":"exit","detail":"mgit 1 (mgit: config: invalid key 'set') vs git 0 ()","cluster":"t-config|exit|1|0"}
+{"scenario":"t00077","step":2,"template":"t-push","layer":"exit","detail":"mgit 128 (fatal: 'all-remotes' does not appear to be a git repository) vs git 1 (error: src refspec HEAD does not match any)","cluster":"t-push|exit|128|1"}
+{"scenario":"t00077","step":3,"template":"t-config","layer":"exit","detail":"mgit 1 (mgit: config: invalid key 'unset') vs git 0 ()","cluster":"t-config|exit|1|0"}
+{"scenario":"t00079","step":2,"template":"t-clone","layer":"exit","detail":"mgit 1 (mgit: not a git repository: x%2By) vs git 128 (fatal: repository 'x%2By' does not exist)","cluster":"t-clone|exit|1|128"}
+{"scenario":"t00086","step":2,"template":"t-fetch","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: couldn't find remote ref left)","cluster":"t-fetch|exit|0|128"}
+{"scenario":"t00109","step":2,"template":"t-add","layer":"exit","detail":"mgit 0 () vs git 128 (error: 'sub2/' does not have a commit checked out)","cluster":"t-add|exit|0|128"}
+{"scenario":"t00138","step":2,"template":"t-fetch","layer":"exit","detail":"mgit 1 (mgit: not a git repository: otherrepo) vs git 128 (fatal: 'otherrepo' does not appear to be a git repository)","cluster":"t-fetch|exit|1|128"}

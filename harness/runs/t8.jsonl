@@ -1,0 +1,1 @@
+{"scenario":"t00025","step":2,"template":"t-branch","layer":"exit","detail":"mgit 0 () vs git 128 (error: malformed value for branch.autosetuprebase)","cluster":"t-branch|exit|0|128"}

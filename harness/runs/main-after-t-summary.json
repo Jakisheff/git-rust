@@ -1,0 +1,2533 @@
+{
+  "label": "main-after-t",
+  "total": 1000,
+  "scenarios_failed": 79,
+  "divergences": 2306,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "add|exit|128|0": {
+      "count": 124,
+      "example": "s00008",
+      "detail": "mgit 128 (fatal: '.' does not have a commit checked out) vs git 0 ()"
+    },
+    "add|log:repo|<eof> | H c0": {
+      "count": 61,
+      "example": "s00008",
+      "detail": "line 1: <eof> | H c0"
+    },
+    "add|log:repo|<eof> | H c1": {
+      "count": 12,
+      "example": "s00008",
+      "detail": "line 1: <eof> | H c1"
+    },
+    "add|log:repo|<eof> | H c2": {
+      "count": 1,
+      "example": "s00048",
+      "detail": "line 1: <eof> | H c2"
+    },
+    "add|log:repo|<eof> | H c3": {
+      "count": 4,
+      "example": "s00048",
+      "detail": "line 1: <eof> | H c3"
+    },
+    "add|log:repo|H c0 | H c1": {
+      "count": 43,
+      "example": "s00104",
+      "detail": "line 1: H c0 | H c1"
+    },
+    "add|log:repo|H c0 | H c2": {
+      "count": 10,
+      "example": "s00352",
+      "detail": "line 1: H c0 | H c2"
+    },
+    "add|log:repo|H c1 | H c2": {
+      "count": 55,
+      "example": "s00056",
+      "detail": "line 1: H c1 | H c2"
+    },
+    "add|log:repo|H c1 | H c3": {
+      "count": 4,
+      "example": "s00072",
+      "detail": "line 1: H c1 | H c3"
+    },
+    "add|log:repo|H c2 | H c3": {
+      "count": 32,
+      "example": "s00040",
+      "detail": "line 1: H c2 | H c3"
+    },
+    "add|log:repo|H c2 | H c4": {
+      "count": 3,
+      "example": "s00952",
+      "detail": "line 1: H c2 | H c4"
+    },
+    "add|log:repo|H c3 | H c4": {
+      "count": 20,
+      "example": "s00104",
+      "detail": "line 1: H c3 | H c4"
+    },
+    "add|log:repo|H c3 | H c5": {
+      "count": 1,
+      "example": "s00288",
+      "detail": "line 1: H c3 | H c5"
+    },
+    "add|log:repo|H c3 | H c6": {
+      "count": 1,
+      "example": "s00288",
+      "detail": "line 1: H c3 | H c6"
+    },
+    "add|log:repo|H c4 | H c5": {
+      "count": 11,
+      "example": "s00320",
+      "detail": "line 1: H c4 | H c5"
+    },
+    "add|refs:repo|<eof> | H commit refs/heads/main": {
+      "count": 32,
+      "example": "s00008",
+      "detail": "line 1: <eof> | H commit refs/heads/main"
+    },
+    "add|status:repo| M a.txt | A  b.txt": {
+      "count": 2,
+      "example": "s00040",
+      "detail": "line 1:  M a.txt | A  b.txt"
+    },
+    "add|status:repo| M a.txt | M  a.txt": {
+      "count": 6,
+      "example": "s00040",
+      "detail": "line 1:  M a.txt | M  a.txt"
+    },
+    "add|status:repo| M a.txt | M  b.txt": {
+      "count": 2,
+      "example": "s00040",
+      "detail": "line 1:  M a.txt | M  b.txt"
+    },
+    "add|status:repo| M a.txt | M  lib/f.txt": {
+      "count": 1,
+      "example": "s00040",
+      "detail": "line 1:  M a.txt | M  lib/f.txt"
+    },
+    "add|status:repo| M b.txt | A  a.txt": {
+      "count": 1,
+      "example": "s00288",
+      "detail": "line 1:  M b.txt | A  a.txt"
+    },
+    "add|status:repo| M b.txt | A  lib.txt": {
+      "count": 1,
+      "example": "s00328",
+      "detail": "line 1:  M b.txt | A  lib.txt"
+    },
+    "add|status:repo| M b.txt | A  lib/f.txt": {
+      "count": 1,
+      "example": "s00328",
+      "detail": "line 1:  M b.txt | A  lib/f.txt"
+    },
+    "add|status:repo| M b.txt | A  z.txt": {
+      "count": 1,
+      "example": "s00288",
+      "detail": "line 1:  M b.txt | A  z.txt"
+    },
+    "add|status:repo| M b.txt | M  a.txt": {
+      "count": 1,
+      "example": "s00288",
+      "detail": "line 1:  M b.txt | M  a.txt"
+    },
+    "add|status:repo| M b.txt | M  b.txt": {
+      "count": 4,
+      "example": "s00056",
+      "detail": "line 1:  M b.txt | M  b.txt"
+    },
+    "add|status:repo| M b.txt | M  lib.txt": {
+      "count": 2,
+      "example": "s00056",
+      "detail": "line 1:  M b.txt | M  lib.txt"
+    },
+    "add|status:repo| M b.txt | M  lib/deep/n.txt": {
+      "count": 1,
+      "example": "s00328",
+      "detail": "line 1:  M b.txt | M  lib/deep/n.txt"
+    },
+    "add|status:repo| M lib.txt | <eof>": {
+      "count": 2,
+      "example": "s00344",
+      "detail": "line 2:  M lib.txt | <eof>"
+    },
+    "add|status:repo| M lib.txt | A  a.txt": {
+      "count": 1,
+      "example": "s00344",
+      "detail": "line 1:  M lib.txt | A  a.txt"
+    },
+    "add|status:repo| M lib.txt | A  lib/deep/n.txt": {
+      "count": 1,
+      "example": "s00960",
+      "detail": "line 1:  M lib.txt | A  lib/deep/n.txt"
+    },
+    "add|status:repo| M lib.txt | A  lib/f.txt": {
+      "count": 1,
+      "example": "s00344",
+      "detail": "line 1:  M lib.txt | A  lib/f.txt"
+    },
+    "add|status:repo| M lib.txt | A  run.sh": {
+      "count": 2,
+      "example": "s00536",
+      "detail": "line 1:  M lib.txt | A  run.sh"
+    },
+    "add|status:repo| M lib.txt | M  lib.txt": {
+      "count": 5,
+      "example": "s00344",
+      "detail": "line 1:  M lib.txt | M  lib.txt"
+    },
+    "add|status:repo| M lib.txt | M  lib/deep/n.txt": {
+      "count": 1,
+      "example": "s00856",
+      "detail": "line 1:  M lib.txt | M  lib/deep/n.txt"
+    },
+    "add|status:repo| M lib.txt | M  lib/f.txt": {
+      "count": 1,
+      "example": "s00344",
+      "detail": "line 1:  M lib.txt | M  lib/f.txt"
+    },
+    "add|status:repo| M lib.txt | M  run.sh": {
+      "count": 1,
+      "example": "s00536",
+      "detail": "line 1:  M lib.txt | M  run.sh"
+    },
+    "add|status:repo| M lib/deep/n.txt | <eof>": {
+      "count": 1,
+      "example": "s00952",
+      "detail": "line 2:  M lib/deep/n.txt | <eof>"
+    },
+    "add|status:repo| M lib/deep/n.txt | M  lib/deep/n.txt": {
+      "count": 6,
+      "example": "s00240",
+      "detail": "line 1:  M lib/deep/n.txt | M  lib/deep/n.txt"
+    },
+    "add|status:repo| M lib/deep/n.txt | M  lib/f.txt": {
+      "count": 1,
+      "example": "s00736",
+      "detail": "line 1:  M lib/deep/n.txt | M  lib/f.txt"
+    },
+    "add|status:repo| M lib/deep/n.txt | M  run.sh": {
+      "count": 1,
+      "example": "s00952",
+      "detail": "line 1:  M lib/deep/n.txt | M  run.sh"
+    },
+    "add|status:repo| M lib/f.txt | <eof>": {
+      "count": 10,
+      "example": "s00136",
+      "detail": "line 2:  M lib/f.txt | <eof>"
+    },
+    "add|status:repo| M lib/f.txt | A  run.sh": {
+      "count": 2,
+      "example": "s00136",
+      "detail": "line 1:  M lib/f.txt | A  run.sh"
+    },
+    "add|status:repo| M lib/f.txt | A  z.txt": {
+      "count": 1,
+      "example": "s00184",
+      "detail": "line 1:  M lib/f.txt | A  z.txt"
+    },
+    "add|status:repo| M lib/f.txt | M  lib/f.txt": {
+      "count": 8,
+      "example": "s00104",
+      "detail": "line 1:  M lib/f.txt | M  lib/f.txt"
+    },
+    "add|status:repo| M run.sh | <eof>": {
+      "count": 7,
+      "example": "s00384",
+      "detail": "line 2:  M run.sh | <eof>"
+    },
+    "add|status:repo| M run.sh | A  a.txt": {
+      "count": 1,
+      "example": "s00072",
+      "detail": "line 1:  M run.sh | A  a.txt"
+    },
+    "add|status:repo| M run.sh | A  lib/f.txt": {
+      "count": 1,
+      "example": "s00920",
+      "detail": "line 1:  M run.sh | A  lib/f.txt"
+    },
+    "add|status:repo| M run.sh | M  run.sh": {
+      "count": 6,
+      "example": "s00072",
+      "detail": "line 1:  M run.sh | M  run.sh"
+    },
+    "add|status:repo|?? a.txt | <eof>": {
+      "count": 29,
+      "example": "s00112",
+      "detail": "line 2: ?? a.txt | <eof>"
+    },
+    "add|status:repo|?? a.txt | A  a.txt": {
+      "count": 8,
+      "example": "s00112",
+      "detail": "line 1: ?? a.txt | A  a.txt"
+    },
+    "add|status:repo|?? a.txt | M  a.txt": {
+      "count": 1,
+      "example": "s00152",
+      "detail": "line 1: ?? a.txt | M  a.txt"
+    },
+    "add|status:repo|?? b.txt | <eof>": {
+      "count": 32,
+      "example": "s00008",
+      "detail": "line 2: ?? b.txt | <eof>"
+    },
+    "add|status:repo|?? b.txt | A  b.txt": {
+      "count": 18,
+      "example": "s00008",
+      "detail": "line 1: ?? b.txt | A  b.txt"
+    },
+    "add|status:repo|?? b.txt | A  lib/deep/n.txt": {
+      "count": 2,
+      "example": "s00008",
+      "detail": "line 1: ?? b.txt | A  lib/deep/n.txt"
+    },
+    "add|status:repo|?? b.txt | A  lib/f.txt": {
+      "count": 1,
+      "example": "s00968",
+      "detail": "line 1: ?? b.txt | A  lib/f.txt"
+    },
+    "add|status:repo|?? b.txt | A  run.sh": {
+      "count": 2,
+      "example": "s00016",
+      "detail": "line 1: ?? b.txt | A  run.sh"
+    },
+    "add|status:repo|?? b.txt | M  b.txt": {
+      "count": 2,
+      "example": "s00016",
+      "detail": "line 1: ?? b.txt | M  b.txt"
+    },
+    "add|status:repo|?? lib.txt | <eof>": {
+      "count": 11,
+      "example": "s00048",
+      "detail": "line 2: ?? lib.txt | <eof>"
+    },
+    "add|status:repo|?? lib.txt | A  lib.txt": {
+      "count": 13,
+      "example": "s00048",
+      "detail": "line 1: ?? lib.txt | A  lib.txt"
+    },
+    "add|status:repo|?? lib/ | <eof>": {
+      "count": 20,
+      "example": "s00048",
+      "detail": "line 2: ?? lib/ | <eof>"
+    },
+    "add|status:repo|?? lib/ | A  lib/deep/n.txt": {
+      "count": 9,
+      "example": "s00048",
+      "detail": "line 1: ?? lib/ | A  lib/deep/n.txt"
+    },
+    "add|status:repo|?? lib/ | A  lib/f.txt": {
+      "count": 11,
+      "example": "s00160",
+      "detail": "line 1: ?? lib/ | A  lib/f.txt"
+    },
+    "add|status:repo|?? lib/ | A  run.sh": {
+      "count": 1,
+      "example": "s00048",
+      "detail": "line 1: ?? lib/ | A  run.sh"
+    },
+    "add|status:repo|?? lib/ | M  lib/deep/n.txt": {
+      "count": 1,
+      "example": "s00784",
+      "detail": "line 1: ?? lib/ | M  lib/deep/n.txt"
+    },
+    "add|status:repo|?? lib/ | M  run.sh": {
+      "count": 1,
+      "example": "s00048",
+      "detail": "line 1: ?? lib/ | M  run.sh"
+    },
+    "add|status:repo|?? lib/deep/ | <eof>": {
+      "count": 3,
+      "example": "s00104",
+      "detail": "line 2: ?? lib/deep/ | <eof>"
+    },
+    "add|status:repo|?? lib/deep/ | A  lib/deep/n.txt": {
+      "count": 2,
+      "example": "s00104",
+      "detail": "line 1: ?? lib/deep/ | A  lib/deep/n.txt"
+    },
+    "add|status:repo|?? lib/f.txt | <eof>": {
+      "count": 12,
+      "example": "s00160",
+      "detail": "line 2: ?? lib/f.txt | <eof>"
+    },
+    "add|status:repo|?? lib/f.txt | A  lib/f.txt": {
+      "count": 1,
+      "example": "s00568",
+      "detail": "line 1: ?? lib/f.txt | A  lib/f.txt"
+    },
+    "add|status:repo|?? lib/f.txt | M  lib/f.txt": {
+      "count": 2,
+      "example": "s00656",
+      "detail": "line 1: ?? lib/f.txt | M  lib/f.txt"
+    },
+    "add|status:repo|?? run.sh | <eof>": {
+      "count": 7,
+      "example": "s00248",
+      "detail": "line 2: ?? run.sh | <eof>"
+    },
+    "add|status:repo|?? run.sh | A  run.sh": {
+      "count": 5,
+      "example": "s00248",
+      "detail": "line 1: ?? run.sh | A  run.sh"
+    },
+    "add|status:repo|A  a.txt | M  a.txt": {
+      "count": 1,
+      "example": "s00072",
+      "detail": "line 1: A  a.txt | M  a.txt"
+    },
+    "add|status:repo|A  b.txt | M  b.txt": {
+      "count": 6,
+      "example": "s00120",
+      "detail": "line 1: A  b.txt | M  b.txt"
+    },
+    "add|status:repo|A  lib.txt | M  lib.txt": {
+      "count": 5,
+      "example": "s00048",
+      "detail": "line 1: A  lib.txt | M  lib.txt"
+    },
+    "add|status:repo|A  lib/deep/n.txt | M  lib/deep/n.txt": {
+      "count": 5,
+      "example": "s00224",
+      "detail": "line 1: A  lib/deep/n.txt | M  lib/deep/n.txt"
+    },
+    "add|status:repo|A  lib/f.txt | M  lib/f.txt": {
+      "count": 5,
+      "example": "s00368",
+      "detail": "line 1: A  lib/f.txt | M  lib/f.txt"
+    },
+    "add|status:repo|A  run.sh | M  run.sh": {
+      "count": 3,
+      "example": "s00048",
+      "detail": "line 1: A  run.sh | M  run.sh"
+    },
+    "branch|log:repo|H c0 | H c1": {
+      "count": 1,
+      "example": "s00808",
+      "detail": "line 6: H c0 | H c1"
+    },
+    "branch|log:repo|H c0 | H c2": {
+      "count": 1,
+      "example": "s00360",
+      "detail": "line 1: H c0 | H c2"
+    },
+    "branch|log:repo|H c1 | H c2": {
+      "count": 3,
+      "example": "s00056",
+      "detail": "line 3: H c1 | H c2"
+    },
+    "branch|log:repo|H c2 | H c4": {
+      "count": 1,
+      "example": "s00952",
+      "detail": "line 3: H c2 | H c4"
+    },
+    "branch|log:repo|H c3 | H c4": {
+      "count": 1,
+      "example": "s00768",
+      "detail": "line 1: H c3 | H c4"
+    },
+    "branch|status:repo| M b.txt | <eof>": {
+      "count": 2,
+      "example": "s00056",
+      "detail": "line 1:  M b.txt | <eof>"
+    },
+    "branch|status:repo| M lib.txt | <eof>": {
+      "count": 1,
+      "example": "s00536",
+      "detail": "line 1:  M lib.txt | <eof>"
+    },
+    "branch|status:repo| M run.sh | <eof>": {
+      "count": 1,
+      "example": "s00952",
+      "detail": "line 1:  M run.sh | <eof>"
+    },
+    "branch|status:repo|?? lib/ | <eof>": {
+      "count": 2,
+      "example": "s00248",
+      "detail": "line 1: ?? lib/ | <eof>"
+    },
+    "cat-file|exit|128|0": {
+      "count": 12,
+      "example": "s00008",
+      "detail": "mgit 128 (fatal: your current branch 'main' does not have any commits yet) vs git 0 ()"
+    },
+    "cat-file|text|line 1: 040000 tree H\tlib | 100644 blob H\ta.txt": {
+      "count": 2,
+      "example": "s00152",
+      "detail": "line 1: 040000 tree H\tlib | 100644 blob H\ta.txt"
+    },
+    "cat-file|text|line 1: 040000 tree H\tlib | 100644 blob H\tb.txt": {
+      "count": 1,
+      "example": "s00848",
+      "detail": "line 1: 040000 tree H\tlib | 100644 blob H\tb.txt"
+    },
+    "cat-file|text|line 1: 100644 blob H\tb.txt | 100644 blob H\ta.txt": {
+      "count": 2,
+      "example": "s00688",
+      "detail": "line 1: 100644 blob H\tb.txt | 100644 blob H\ta.txt"
+    },
+    "cat-file|text|line 1: 100644 blob H\tr.txt | 100644 blob H\tb.txt": {
+      "count": 1,
+      "example": "s00640",
+      "detail": "line 1: 100644 blob H\tr.txt | 100644 blob H\tb.txt"
+    },
+    "cat-file|text|line 1: <eof> | 040000 tree H\tlib": {
+      "count": 2,
+      "example": "s00872",
+      "detail": "line 1: <eof> | 040000 tree H\tlib"
+    },
+    "cat-file|text|line 1: <eof> | 100644 blob H\tb.txt": {
+      "count": 2,
+      "example": "s00008",
+      "detail": "line 1: <eof> | 100644 blob H\tb.txt"
+    },
+    "cat-file|text|line 1: <eof> | v0 ahmx": {
+      "count": 1,
+      "example": "s00456",
+      "detail": "line 1: <eof> | v0 ahmx"
+    },
+    "cat-file|text|line 1: <eof> | v0 caefw": {
+      "count": 2,
+      "example": "s00136",
+      "detail": "line 1: <eof> | v0 caefw"
+    },
+    "cat-file|text|line 1: <eof> | v0 pzrrbz": {
+      "count": 1,
+      "example": "s00592",
+      "detail": "line 1: <eof> | v0 pzrrbz"
+    },
+    "cat-file|text|line 1: <eof> | v0 vwrjmfq": {
+      "count": 1,
+      "example": "s00656",
+      "detail": "line 1: <eof> | v0 vwrjmfq"
+    },
+    "cat-file|text|line 1: <eof> | v1 qjehrv": {
+      "count": 1,
+      "example": "s00408",
+      "detail": "line 1: <eof> | v1 qjehrv"
+    },
+    "cat-file|text|line 1: <eof> | v1 tbf": {
+      "count": 1,
+      "example": "s00232",
+      "detail": "line 1: <eof> | v1 tbf"
+    },
+    "cat-file|text|line 1: <eof> | v2 szb": {
+      "count": 1,
+      "example": "s00048",
+      "detail": "line 1: <eof> | v2 szb"
+    },
+    "cat-file|text|line 2: 040000 tree H\tlib | 100644 blob H\tlib.txt": {
+      "count": 1,
+      "example": "s00296",
+      "detail": "line 2: 040000 tree H\tlib | 100644 blob H\tlib.txt"
+    },
+    "cat-file|text|line 2: 100644 blob H\trun.sh | 040000 tree H\tlib": {
+      "count": 1,
+      "example": "s00408",
+      "detail": "line 2: 100644 blob H\trun.sh | 040000 tree H\tlib"
+    },
+    "cat-file|text|line 2: 100644 blob H\trun.sh | 100644 blob H\tlib.txt": {
+      "count": 3,
+      "example": "s00048",
+      "detail": "line 2: 100644 blob H\trun.sh | 100644 blob H\tlib.txt"
+    },
+    "cat-file|text|line 2: 100644 blob H\tt.txt | 040000 tree H\tlib": {
+      "count": 1,
+      "example": "s00360",
+      "detail": "line 2: 100644 blob H\tt.txt | 040000 tree H\tlib"
+    },
+    "cat-file|text|line 2: 100755 blob H\trun.sh | 100644 blob H\tb.txt": {
+      "count": 1,
+      "example": "s00352",
+      "detail": "line 2: 100755 blob H\trun.sh | 100644 blob H\tb.txt"
+    },
+    "cat-file|text|line 2: <eof> | 100755 blob H\trun.sh": {
+      "count": 1,
+      "example": "s00248",
+      "detail": "line 2: <eof> | 100755 blob H\trun.sh"
+    },
+    "cat-file|text|line 3: 100644 blob H\tr.txt | 040000 tree H\tlib": {
+      "count": 1,
+      "example": "s00720",
+      "detail": "line 3: 100644 blob H\tr.txt | 040000 tree H\tlib"
+    },
+    "checkout|log:repo|H c0 | H c1": {
+      "count": 2,
+      "example": "s00808",
+      "detail": "line 6: H c0 | H c1"
+    },
+    "checkout|log:repo|H c0 | H c2": {
+      "count": 2,
+      "example": "s00360",
+      "detail": "line 1: H c0 | H c2"
+    },
+    "checkout|log:repo|H c1 | H c2": {
+      "count": 6,
+      "example": "s00056",
+      "detail": "line 3: H c1 | H c2"
+    },
+    "checkout|log:repo|H c2 | H c4": {
+      "count": 2,
+      "example": "s00952",
+      "detail": "line 3: H c2 | H c4"
+    },
+    "checkout|log:repo|H c3 | H c4": {
+      "count": 2,
+      "example": "s00768",
+      "detail": "line 1: H c3 | H c4"
+    },
+    "checkout|status:repo|?? lib/ | <eof>": {
+      "count": 6,
+      "example": "s00248",
+      "detail": "line 1: ?? lib/ | <eof>"
+    },
+    "commit|exit|1|0": {
+      "count": 128,
+      "example": "s00008",
+      "detail": "mgit 1 (mgit: nothing to commit, working tree clean) vs git 0 ()"
+    },
+    "commit|log:repo|<eof> | H c0": {
+      "count": 76,
+      "example": "s00008",
+      "detail": "line 1: <eof> | H c0"
+    },
+    "commit|log:repo|<eof> | H c1": {
+      "count": 14,
+      "example": "s00008",
+      "detail": "line 1: <eof> | H c1"
+    },
+    "commit|log:repo|<eof> | H c2": {
+      "count": 2,
+      "example": "s00016",
+      "detail": "line 1: <eof> | H c2"
+    },
+    "commit|log:repo|<eof> | H c3": {
+      "count": 5,
+      "example": "s00048",
+      "detail": "line 1: <eof> | H c3"
+    },
+    "commit|log:repo|H c0 | H c1": {
+      "count": 48,
+      "example": "s00104",
+      "detail": "line 1: H c0 | H c1"
+    },
+    "commit|log:repo|H c0 | H c2": {
+      "count": 15,
+      "example": "s00352",
+      "detail": "line 1: H c0 | H c2"
+    },
+    "commit|log:repo|H c1 | H c2": {
+      "count": 76,
+      "example": "s00056",
+      "detail": "line 1: H c1 | H c2"
+    },
+    "commit|log:repo|H c1 | H c3": {
+      "count": 7,
+      "example": "s00072",
+      "detail": "line 1: H c1 | H c3"
+    },
+    "commit|log:repo|H c2 | H c3": {
+      "count": 50,
+      "example": "s00040",
+      "detail": "line 1: H c2 | H c3"
+    },
+    "commit|log:repo|H c2 | H c4": {
+      "count": 6,
+      "example": "s00144",
+      "detail": "line 1: H c2 | H c4"
+    },
+    "commit|log:repo|H c3 | H c4": {
+      "count": 33,
+      "example": "s00104",
+      "detail": "line 1: H c3 | H c4"
+    },
+    "commit|log:repo|H c3 | H c5": {
+      "count": 1,
+      "example": "s00288",
+      "detail": "line 1: H c3 | H c5"
+    },
+    "commit|log:repo|H c3 | H c6": {
+      "count": 2,
+      "example": "s00288",
+      "detail": "line 1: H c3 | H c6"
+    },
+    "commit|log:repo|H c4 | H c5": {
+      "count": 22,
+      "example": "s00320",
+      "detail": "line 1: H c4 | H c5"
+    },
+    "commit|log:repo|H c4 | H c6": {
+      "count": 2,
+      "example": "s00680",
+      "detail": "line 1: H c4 | H c6"
+    },
+    "commit|log:repo|H c5 | H c6": {
+      "count": 2,
+      "example": "s00240",
+      "detail": "line 1: H c5 | H c6"
+    },
+    "commit|log:repo|H c6 | H moved": {
+      "count": 2,
+      "example": "s00152",
+      "detail": "line 1: H c6 | H moved"
+    },
+    "commit|log:repo|H c6 | H rm-a": {
+      "count": 2,
+      "example": "s00280",
+      "detail": "line 1: H c6 | H rm-a"
+    },
+    "commit|refs:repo|<eof> | H commit refs/heads/main": {
+      "count": 32,
+      "example": "s00008",
+      "detail": "line 1: <eof> | H commit refs/heads/main"
+    },
+    "commit|status:repo| M a.txt | <eof>": {
+      "count": 12,
+      "example": "s00040",
+      "detail": "line 1:  M a.txt | <eof>"
+    },
+    "commit|status:repo| M b.txt | <eof>": {
+      "count": 14,
+      "example": "s00056",
+      "detail": "line 1:  M b.txt | <eof>"
+    },
+    "commit|status:repo| M lib.txt | <eof>": {
+      "count": 15,
+      "example": "s00344",
+      "detail": "line 1:  M lib.txt | <eof>"
+    },
+    "commit|status:repo| M lib/deep/n.txt | <eof>": {
+      "count": 11,
+      "example": "s00240",
+      "detail": "line 1:  M lib/deep/n.txt | <eof>"
+    },
+    "commit|status:repo| M lib/f.txt | <eof>": {
+      "count": 23,
+      "example": "s00104",
+      "detail": "line 1:  M lib/f.txt | <eof>"
+    },
+    "commit|status:repo| M run.sh | <eof>": {
+      "count": 20,
+      "example": "s00072",
+      "detail": "line 1:  M run.sh | <eof>"
+    },
+    "commit|status:repo|?? a.txt | <eof>": {
+      "count": 42,
+      "example": "s00112",
+      "detail": "line 1: ?? a.txt | <eof>"
+    },
+    "commit|status:repo|?? b.txt | <eof>": {
+      "count": 62,
+      "example": "s00008",
+      "detail": "line 1: ?? b.txt | <eof>"
+    },
+    "commit|status:repo|?? lib.txt | <eof>": {
+      "count": 29,
+      "example": "s00048",
+      "detail": "line 1: ?? lib.txt | <eof>"
+    },
+    "commit|status:repo|?? lib/ | <eof>": {
+      "count": 44,
+      "example": "s00048",
+      "detail": "line 1: ?? lib/ | <eof>"
+    },
+    "commit|status:repo|?? lib/deep/ | <eof>": {
+      "count": 6,
+      "example": "s00104",
+      "detail": "line 1: ?? lib/deep/ | <eof>"
+    },
+    "commit|status:repo|?? lib/f.txt | <eof>": {
+      "count": 16,
+      "example": "s00160",
+      "detail": "line 1: ?? lib/f.txt | <eof>"
+    },
+    "commit|status:repo|?? run.sh | <eof>": {
+      "count": 13,
+      "example": "s00248",
+      "detail": "line 1: ?? run.sh | <eof>"
+    },
+    "end|index:repo|100644 H 0\tb.txt | 100644 H 0\ta.txt": {
+      "count": 6,
+      "example": "s00112",
+      "detail": "line 1: 100644 H 0\tb.txt | 100644 H 0\ta.txt"
+    },
+    "end|index:repo|100644 H 0\tlib.txt | 100644 H 0\tb.txt": {
+      "count": 6,
+      "example": "s00008",
+      "detail": "line 1: 100644 H 0\tlib.txt | 100644 H 0\tb.txt"
+    },
+    "end|index:repo|100644 H 0\tlib/deep/n.txt | 100644 H 0\ta.txt": {
+      "count": 1,
+      "example": "s00488",
+      "detail": "line 1: 100644 H 0\tlib/deep/n.txt | 100644 H 0\ta.txt"
+    },
+    "end|index:repo|100644 H 0\tlib/deep/n.txt | 100644 H 0\tb.txt": {
+      "count": 4,
+      "example": "s00520",
+      "detail": "line 1: 100644 H 0\tlib/deep/n.txt | 100644 H 0\tb.txt"
+    },
+    "end|index:repo|100644 H 0\tlib/deep/n.txt | 100644 H 0\tlib.txt": {
+      "count": 1,
+      "example": "s00392",
+      "detail": "line 2: 100644 H 0\tlib/deep/n.txt | 100644 H 0\tlib.txt"
+    },
+    "end|index:repo|100644 H 0\tlib/f.txt | 100644 H 0\tlib.txt": {
+      "count": 2,
+      "example": "s00296",
+      "detail": "line 2: 100644 H 0\tlib/f.txt | 100644 H 0\tlib.txt"
+    },
+    "end|index:repo|100644 H 0\tlib/f.txt | 100644 H 0\tlib/deep/n.txt": {
+      "count": 1,
+      "example": "s00104",
+      "detail": "line 1: 100644 H 0\tlib/f.txt | 100644 H 0\tlib/deep/n.txt"
+    },
+    "end|index:repo|100644 H 0\tr.txt | 100644 H 0\tb.txt": {
+      "count": 2,
+      "example": "s00016",
+      "detail": "line 1: 100644 H 0\tr.txt | 100644 H 0\tb.txt"
+    },
+    "end|index:repo|100644 H 0\tr.txt | 100644 H 0\tlib/deep/n.txt": {
+      "count": 1,
+      "example": "s00784",
+      "detail": "line 2: 100644 H 0\tr.txt | 100644 H 0\tlib/deep/n.txt"
+    },
+    "end|index:repo|100644 H 0\tr.txt | 100644 H 0\tlib/f.txt": {
+      "count": 4,
+      "example": "s00232",
+      "detail": "line 2: 100644 H 0\tr.txt | 100644 H 0\tlib/f.txt"
+    },
+    "end|index:repo|100644 H 0\trun.sh | 100644 H 0\tb.txt": {
+      "count": 1,
+      "example": "s00264",
+      "detail": "line 2: 100644 H 0\trun.sh | 100644 H 0\tb.txt"
+    },
+    "end|index:repo|100644 H 0\trun.sh | 100644 H 0\tlib.txt": {
+      "count": 3,
+      "example": "s00120",
+      "detail": "line 2: 100644 H 0\trun.sh | 100644 H 0\tlib.txt"
+    },
+    "end|index:repo|100644 H 0\trun.sh | 100644 H 0\tlib/deep/n.txt": {
+      "count": 3,
+      "example": "s00048",
+      "detail": "line 3: 100644 H 0\trun.sh | 100644 H 0\tlib/deep/n.txt"
+    },
+    "end|index:repo|100644 H 0\trun.sh | 100644 H 0\tlib/f.txt": {
+      "count": 1,
+      "example": "s00408",
+      "detail": "line 2: 100644 H 0\trun.sh | 100644 H 0\tlib/f.txt"
+    },
+    "end|index:repo|100644 H 0\trun.sh | 100644 H 0\tlib/moved.txt": {
+      "count": 1,
+      "example": "s00152",
+      "detail": "line 5: 100644 H 0\trun.sh | 100644 H 0\tlib/moved.txt"
+    },
+    "end|index:repo|100644 H 0\tt.txt | 100644 H 0\tlib/f.txt": {
+      "count": 2,
+      "example": "s00248",
+      "detail": "line 3: 100644 H 0\tt.txt | 100644 H 0\tlib/f.txt"
+    },
+    "end|index:repo|100755 H 0\trun.sh | 100644 H 0\tb.txt": {
+      "count": 1,
+      "example": "s00352",
+      "detail": "line 2: 100755 H 0\trun.sh | 100644 H 0\tb.txt"
+    },
+    "end|index:repo|100755 H 0\trun.sh | 100644 H 0\tlib/f.txt": {
+      "count": 2,
+      "example": "s00160",
+      "detail": "line 3: 100755 H 0\trun.sh | 100644 H 0\tlib/f.txt"
+    },
+    "end|index:repo|100755 H 0\trun.sh | 100644 H 0\tlib/moved.txt": {
+      "count": 1,
+      "example": "s00688",
+      "detail": "line 4: 100755 H 0\trun.sh | 100644 H 0\tlib/moved.txt"
+    },
+    "end|index:repo|<eof> | 100644 H 0\tlib/deep/n.txt": {
+      "count": 1,
+      "example": "s00960",
+      "detail": "line 3: <eof> | 100644 H 0\tlib/deep/n.txt"
+    },
+    "end|index:repo|<eof> | 100644 H 0\tlib/f.txt": {
+      "count": 1,
+      "example": "s00328",
+      "detail": "line 4: <eof> | 100644 H 0\tlib/f.txt"
+    },
+    "end|index:repo|<eof> | 100644 H 0\trun.sh": {
+      "count": 2,
+      "example": "s00872",
+      "detail": "line 3: <eof> | 100644 H 0\trun.sh"
+    },
+    "end|log:repo|<eof> | H c0": {
+      "count": 10,
+      "example": "s00264",
+      "detail": "line 4: <eof> | H c0"
+    },
+    "end|log:repo|<eof> | H c1": {
+      "count": 3,
+      "example": "s00008",
+      "detail": "line 3: <eof> | H c1"
+    },
+    "end|log:repo|<eof> | H c3": {
+      "count": 1,
+      "example": "s00048",
+      "detail": "line 5: <eof> | H c3"
+    },
+    "end|log:repo|H Revert \"c1\" | H Revert \"c2\"": {
+      "count": 1,
+      "example": "s00696",
+      "detail": "line 1: H Revert \"c1\" | H Revert \"c2\""
+    },
+    "end|log:repo|H Revert \"c5\" | H Revert \"c6\"": {
+      "count": 2,
+      "example": "s00240",
+      "detail": "line 1: H Revert \"c5\" | H Revert \"c6\""
+    },
+    "end|log:repo|H c0 | H c1": {
+      "count": 6,
+      "example": "s00408",
+      "detail": "line 5: H c0 | H c1"
+    },
+    "end|log:repo|H c0 | H c2": {
+      "count": 4,
+      "example": "s00360",
+      "detail": "line 2: H c0 | H c2"
+    },
+    "end|log:repo|H c1 | H c2": {
+      "count": 14,
+      "example": "s00056",
+      "detail": "line 4: H c1 | H c2"
+    },
+    "end|log:repo|H c1 | H c3": {
+      "count": 2,
+      "example": "s00072",
+      "detail": "line 3: H c1 | H c3"
+    },
+    "end|log:repo|H c2 | H c3": {
+      "count": 12,
+      "example": "s00040",
+      "detail": "line 4: H c2 | H c3"
+    },
+    "end|log:repo|H c2 | H c4": {
+      "count": 2,
+      "example": "s00144",
+      "detail": "line 2: H c2 | H c4"
+    },
+    "end|log:repo|H c3 | H c4": {
+      "count": 9,
+      "example": "s00104",
+      "detail": "line 2: H c3 | H c4"
+    },
+    "end|log:repo|H c3 | H c6": {
+      "count": 1,
+      "example": "s00288",
+      "detail": "line 2: H c3 | H c6"
+    },
+    "end|log:repo|H c4 | H c5": {
+      "count": 7,
+      "example": "s00320",
+      "detail": "line 3: H c4 | H c5"
+    },
+    "end|log:repo|H c4 | H c6": {
+      "count": 1,
+      "example": "s00680",
+      "detail": "line 2: H c4 | H c6"
+    },
+    "end|log:repo|H c6 | H moved": {
+      "count": 2,
+      "example": "s00152",
+      "detail": "line 1: H c6 | H moved"
+    },
+    "end|log:repo|H c6 | H rm-a": {
+      "count": 2,
+      "example": "s00280",
+      "detail": "line 1: H c6 | H rm-a"
+    },
+    "end|objects:repo|H  | H": {
+      "count": 9,
+      "example": "s00016",
+      "detail": "line 1: H  | H"
+    },
+    "end|objects:repo|H  | H a.txt": {
+      "count": 1,
+      "example": "s00064",
+      "detail": "line 4: H  | H a.txt"
+    },
+    "end|objects:repo|H  | H lib": {
+      "count": 2,
+      "example": "s00008",
+      "detail": "line 2: H  | H lib"
+    },
+    "end|objects:repo|H  | H lib.txt": {
+      "count": 2,
+      "example": "s00232",
+      "detail": "line 1: H  | H lib.txt"
+    },
+    "end|objects:repo|H  | H lib/f.txt": {
+      "count": 1,
+      "example": "s00592",
+      "detail": "line 3: H  | H lib/f.txt"
+    },
+    "end|objects:repo|H a.txt | H": {
+      "count": 2,
+      "example": "s00872",
+      "detail": "line 2: H a.txt | H"
+    },
+    "end|objects:repo|H a.txt | H ": {
+      "count": 1,
+      "example": "s00336",
+      "detail": "line 3: H a.txt | H "
+    },
+    "end|objects:repo|H a.txt | H run.sh": {
+      "count": 1,
+      "example": "s00072",
+      "detail": "line 2: H a.txt | H run.sh"
+    },
+    "end|objects:repo|H b.txt | H": {
+      "count": 1,
+      "example": "s00856",
+      "detail": "line 1: H b.txt | H"
+    },
+    "end|objects:repo|H b.txt | H ": {
+      "count": 2,
+      "example": "s00248",
+      "detail": "line 2: H b.txt | H "
+    },
+    "end|objects:repo|H b.txt | H lib": {
+      "count": 1,
+      "example": "s00744",
+      "detail": "line 1: H b.txt | H lib"
+    },
+    "end|objects:repo|H lib | H": {
+      "count": 4,
+      "example": "s00368",
+      "detail": "line 2: H lib | H"
+    },
+    "end|objects:repo|H lib | H ": {
+      "count": 3,
+      "example": "s00160",
+      "detail": "line 1: H lib | H "
+    },
+    "end|objects:repo|H lib.txt | H": {
+      "count": 1,
+      "example": "s00056",
+      "detail": "line 1: H lib.txt | H"
+    },
+    "end|objects:repo|H lib/deep | H": {
+      "count": 1,
+      "example": "s00528",
+      "detail": "line 12: H lib/deep | H"
+    },
+    "end|objects:repo|H lib/deep | H ": {
+      "count": 1,
+      "example": "s00736",
+      "detail": "line 1: H lib/deep | H "
+    },
+    "end|objects:repo|H lib/deep/n.txt | H": {
+      "count": 1,
+      "example": "s00800",
+      "detail": "line 1: H lib/deep/n.txt | H"
+    },
+    "end|objects:repo|H lib/deep/n.txt | H ": {
+      "count": 1,
+      "example": "s00328",
+      "detail": "line 1: H lib/deep/n.txt | H "
+    },
+    "end|objects:repo|H lib/f.txt | H a.txt": {
+      "count": 1,
+      "example": "s00040",
+      "detail": "line 1: H lib/f.txt | H a.txt"
+    },
+    "end|objects:repo|H lib/f.txt | H lib": {
+      "count": 1,
+      "example": "s00384",
+      "detail": "line 1: H lib/f.txt | H lib"
+    },
+    "end|objects:repo|H lib/f.txt | H lib.txt": {
+      "count": 1,
+      "example": "s00344",
+      "detail": "line 3: H lib/f.txt | H lib.txt"
+    },
+    "end|objects:repo|H r.txt | H": {
+      "count": 2,
+      "example": "s00136",
+      "detail": "line 1: H r.txt | H"
+    },
+    "end|objects:repo|H run.sh | H": {
+      "count": 4,
+      "example": "s00048",
+      "detail": "line 1: H run.sh | H"
+    },
+    "end|objects:repo|H run.sh | H ": {
+      "count": 4,
+      "example": "s00544",
+      "detail": "line 3: H run.sh | H "
+    },
+    "end|objects:repo|H z.txt | H lib/deep/n.txt": {
+      "count": 1,
+      "example": "s00208",
+      "detail": "line 4: H z.txt | H lib/deep/n.txt"
+    },
+    "end|objects:repo|H | H ": {
+      "count": 17,
+      "example": "s00112",
+      "detail": "line 3: H | H "
+    },
+    "end|objects:repo|H | H a.txt": {
+      "count": 2,
+      "example": "s00560",
+      "detail": "line 1: H | H a.txt"
+    },
+    "end|objects:repo|H | H lib": {
+      "count": 5,
+      "example": "s00240",
+      "detail": "line 4: H | H lib"
+    },
+    "end|objects:repo|H | H lib.txt": {
+      "count": 1,
+      "example": "s00320",
+      "detail": "line 5: H | H lib.txt"
+    },
+    "end|objects:repo|H | H lib/deep": {
+      "count": 1,
+      "example": "s00392",
+      "detail": "line 2: H | H lib/deep"
+    },
+    "end|objects:repo|H | H lib/deep/n.txt": {
+      "count": 2,
+      "example": "s00104",
+      "detail": "line 2: H | H lib/deep/n.txt"
+    },
+    "end|objects:repo|H | H lib/f.txt": {
+      "count": 2,
+      "example": "s00808",
+      "detail": "line 2: H | H lib/f.txt"
+    },
+    "end|reflog:repo|<eof> | H": {
+      "count": 67,
+      "example": "s00016",
+      "detail": "line 2: <eof> | H"
+    },
+    "end|status:repo| M a.txt | <eof>": {
+      "count": 1,
+      "example": "s00832",
+      "detail": "line 1:  M a.txt | <eof>"
+    },
+    "end|status:repo| M b.txt | <eof>": {
+      "count": 3,
+      "example": "s00144",
+      "detail": "line 1:  M b.txt | <eof>"
+    },
+    "end|status:repo| M lib.txt | <eof>": {
+      "count": 2,
+      "example": "s00888",
+      "detail": "line 1:  M lib.txt | <eof>"
+    },
+    "end|status:repo| M lib/deep/n.txt | <eof>": {
+      "count": 4,
+      "example": "s00240",
+      "detail": "line 1:  M lib/deep/n.txt | <eof>"
+    },
+    "end|status:repo| M lib/f.txt | <eof>": {
+      "count": 3,
+      "example": "s00184",
+      "detail": "line 1:  M lib/f.txt | <eof>"
+    },
+    "end|status:repo| M run.sh | <eof>": {
+      "count": 4,
+      "example": "s00072",
+      "detail": "line 1:  M run.sh | <eof>"
+    },
+    "end|status:repo|?? a.txt | <eof>": {
+      "count": 8,
+      "example": "s00112",
+      "detail": "line 1: ?? a.txt | <eof>"
+    },
+    "end|status:repo|?? b.txt | <eof>": {
+      "count": 12,
+      "example": "s00008",
+      "detail": "line 1: ?? b.txt | <eof>"
+    },
+    "end|status:repo|?? lib.txt | <eof>": {
+      "count": 8,
+      "example": "s00120",
+      "detail": "line 1: ?? lib.txt | <eof>"
+    },
+    "end|status:repo|?? lib/ | <eof>": {
+      "count": 8,
+      "example": "s00048",
+      "detail": "line 1: ?? lib/ | <eof>"
+    },
+    "end|status:repo|?? lib/deep/ | <eof>": {
+      "count": 1,
+      "example": "s00104",
+      "detail": "line 1: ?? lib/deep/ | <eof>"
+    },
+    "end|status:repo|?? lib/f.txt | <eof>": {
+      "count": 3,
+      "example": "s00160",
+      "detail": "line 1: ?? lib/f.txt | <eof>"
+    },
+    "end|status:repo|?? run.sh | <eof>": {
+      "count": 2,
+      "example": "s00872",
+      "detail": "line 1: ?? run.sh | <eof>"
+    },
+    "gc|log:repo|<eof> | H c0": {
+      "count": 1,
+      "example": "s00264",
+      "detail": "line 3: <eof> | H c0"
+    },
+    "gc|log:repo|<eof> | H c1": {
+      "count": 2,
+      "example": "s00008",
+      "detail": "line 2: <eof> | H c1"
+    },
+    "gc|log:repo|<eof> | H c3": {
+      "count": 1,
+      "example": "s00048",
+      "detail": "line 4: <eof> | H c3"
+    },
+    "gc|log:repo|H c0 | H c1": {
+      "count": 1,
+      "example": "s00608",
+      "detail": "line 2: H c0 | H c1"
+    },
+    "gc|log:repo|H c1 | H c2": {
+      "count": 1,
+      "example": "s00112",
+      "detail": "line 3: H c1 | H c2"
+    },
+    "gc|log:repo|H c2 | H c3": {
+      "count": 2,
+      "example": "s00392",
+      "detail": "line 2: H c2 | H c3"
+    },
+    "gc|log:repo|H c3 | H c4": {
+      "count": 3,
+      "example": "s00104",
+      "detail": "line 1: H c3 | H c4"
+    },
+    "gc|log:repo|H c3 | H c6": {
+      "count": 1,
+      "example": "s00288",
+      "detail": "line 1: H c3 | H c6"
+    },
+    "gc|status:repo| M b.txt | <eof>": {
+      "count": 1,
+      "example": "s00288",
+      "detail": "line 1:  M b.txt | <eof>"
+    },
+    "gc|status:repo| M lib/f.txt | <eof>": {
+      "count": 1,
+      "example": "s00184",
+      "detail": "line 1:  M lib/f.txt | <eof>"
+    },
+    "gc|status:repo|?? a.txt | <eof>": {
+      "count": 3,
+      "example": "s00112",
+      "detail": "line 1: ?? a.txt | <eof>"
+    },
+    "gc|status:repo|?? b.txt | <eof>": {
+      "count": 4,
+      "example": "s00008",
+      "detail": "line 1: ?? b.txt | <eof>"
+    },
+    "gc|status:repo|?? lib.txt | <eof>": {
+      "count": 1,
+      "example": "s00392",
+      "detail": "line 1: ?? lib.txt | <eof>"
+    },
+    "gc|status:repo|?? lib/ | <eof>": {
+      "count": 1,
+      "example": "s00048",
+      "detail": "line 1: ?? lib/ | <eof>"
+    },
+    "gc|status:repo|?? lib/deep/ | <eof>": {
+      "count": 1,
+      "example": "s00104",
+      "detail": "line 1: ?? lib/deep/ | <eof>"
+    },
+    "log|exit|128|0": {
+      "count": 7,
+      "example": "s00016",
+      "detail": "mgit 128 (fatal: your current branch 'main' does not have any commits yet) vs git 0 ()"
+    },
+    "log|text|line 1: <eof> | H c0": {
+      "count": 3,
+      "example": "s00456",
+      "detail": "line 1: <eof> | H c0"
+    },
+    "log|text|line 1: <eof> | H c1": {
+      "count": 3,
+      "example": "s00048",
+      "detail": "line 1: <eof> | H c1"
+    },
+    "log|text|line 1: <eof> | H c2": {
+      "count": 1,
+      "example": "s00016",
+      "detail": "line 1: <eof> | H c2"
+    },
+    "log|text|line 1: <eof> | H c3": {
+      "count": 1,
+      "example": "s00392",
+      "detail": "line 1: <eof> | H c3"
+    },
+    "log|text|line 1: <eof> | H c4": {
+      "count": 1,
+      "example": "s00184",
+      "detail": "line 1: <eof> | H c4"
+    },
+    "log|text|line 1: <eof> | H c5": {
+      "count": 1,
+      "example": "s00864",
+      "detail": "line 1: <eof> | H c5"
+    },
+    "log|text|line 1: H Revert \"c5\" | H Revert \"c6\"": {
+      "count": 1,
+      "example": "s00488",
+      "detail": "line 1: H Revert \"c5\" | H Revert \"c6\""
+    },
+    "log|text|line 1: H c0 | H c1": {
+      "count": 4,
+      "example": "s00240",
+      "detail": "line 1: H c0 | H c1"
+    },
+    "log|text|line 1: H c0 | H c2": {
+      "count": 1,
+      "example": "s00360",
+      "detail": "line 1: H c0 | H c2"
+    },
+    "log|text|line 1: H c1 | H c2": {
+      "count": 9,
+      "example": "s00072",
+      "detail": "line 1: H c1 | H c2"
+    },
+    "log|text|line 1: H c1 | H c3": {
+      "count": 1,
+      "example": "s00328",
+      "detail": "line 1: H c1 | H c3"
+    },
+    "log|text|line 1: H c2 | H c3": {
+      "count": 2,
+      "example": "s00192",
+      "detail": "line 1: H c2 | H c3"
+    },
+    "log|text|line 1: H c3 | H c4": {
+      "count": 4,
+      "example": "s00104",
+      "detail": "line 1: H c3 | H c4"
+    },
+    "log|text|line 1: H c4 | H c5": {
+      "count": 2,
+      "example": "s00320",
+      "detail": "line 1: H c4 | H c5"
+    },
+    "log|text|line 1: H c4 | H c6": {
+      "count": 1,
+      "example": "s00680",
+      "detail": "line 1: H c4 | H c6"
+    },
+    "log|text|line 1: H c5 | H c6": {
+      "count": 1,
+      "example": "s00488",
+      "detail": "line 1: H c5 | H c6"
+    },
+    "log|text|line 1: H c6 | H moved": {
+      "count": 1,
+      "example": "s00152",
+      "detail": "line 1: H c6 | H moved"
+    },
+    "log|text|line 2: <eof> | H c0": {
+      "count": 1,
+      "example": "s00728",
+      "detail": "line 2: <eof> | H c0"
+    },
+    "log|text|line 2: <eof> | H c1": {
+      "count": 2,
+      "example": "s00008",
+      "detail": "line 2: <eof> | H c1"
+    },
+    "log|text|line 2: <eof> | H c2": {
+      "count": 3,
+      "example": "s00712",
+      "detail": "line 2: <eof> | H c2"
+    },
+    "log|text|line 2: <eof> | H c3": {
+      "count": 1,
+      "example": "s00328",
+      "detail": "line 2: <eof> | H c3"
+    },
+    "log|text|line 2: H c1 | H c2": {
+      "count": 4,
+      "example": "s00224",
+      "detail": "line 2: H c1 | H c2"
+    },
+    "log|text|line 2: H c2 | H c3": {
+      "count": 1,
+      "example": "s00040",
+      "detail": "line 2: H c2 | H c3"
+    },
+    "log|text|line 2: H c3 | H c4": {
+      "count": 1,
+      "example": "s00184",
+      "detail": "line 2: H c3 | H c4"
+    },
+    "log|text|line 2: H c4 | H c5": {
+      "count": 2,
+      "example": "s00328",
+      "detail": "line 2: H c4 | H c5"
+    },
+    "log|text|line 3: <eof> | H c0": {
+      "count": 6,
+      "example": "s00264",
+      "detail": "line 3: <eof> | H c0"
+    },
+    "log|text|line 3: <eof> | H c1": {
+      "count": 1,
+      "example": "s00208",
+      "detail": "line 3: <eof> | H c1"
+    },
+    "log|text|line 3: <eof> | H c2": {
+      "count": 2,
+      "example": "s00712",
+      "detail": "line 3: <eof> | H c2"
+    },
+    "log|text|line 3: H c0 | H c1": {
+      "count": 2,
+      "example": "s00104",
+      "detail": "line 3: H c0 | H c1"
+    },
+    "log|text|line 3: H c1 | H c2": {
+      "count": 3,
+      "example": "s00224",
+      "detail": "line 3: H c1 | H c2"
+    },
+    "log|text|line 3: H c2 | H c3": {
+      "count": 1,
+      "example": "s00528",
+      "detail": "line 3: H c2 | H c3"
+    },
+    "log|text|line 3: H c3 | H c4": {
+      "count": 3,
+      "example": "s00568",
+      "detail": "line 3: H c3 | H c4"
+    },
+    "log|text|line 3: H c4 | H c5": {
+      "count": 1,
+      "example": "s00320",
+      "detail": "line 3: H c4 | H c5"
+    },
+    "log|text|line 4: <eof> | H c0": {
+      "count": 2,
+      "example": "s00456",
+      "detail": "line 4: <eof> | H c0"
+    },
+    "log|text|line 4: <eof> | H c1": {
+      "count": 2,
+      "example": "s00408",
+      "detail": "line 4: <eof> | H c1"
+    },
+    "log|text|line 4: <eof> | H c3": {
+      "count": 1,
+      "example": "s00048",
+      "detail": "line 4: <eof> | H c3"
+    },
+    "log|text|line 4: H c0 | H c1": {
+      "count": 1,
+      "example": "s00240",
+      "detail": "line 4: H c0 | H c1"
+    },
+    "log|text|line 4: H c1 | H c2": {
+      "count": 5,
+      "example": "s00056",
+      "detail": "line 4: H c1 | H c2"
+    },
+    "log|text|line 4: H c2 | H c3": {
+      "count": 1,
+      "example": "s00152",
+      "detail": "line 4: H c2 | H c3"
+    },
+    "log|text|line 4: H c3 | H c4": {
+      "count": 1,
+      "example": "s00432",
+      "detail": "line 4: H c3 | H c4"
+    },
+    "log|text|line 5: <eof> | H c1": {
+      "count": 1,
+      "example": "s00808",
+      "detail": "line 5: <eof> | H c1"
+    },
+    "log|text|line 5: H c0 | H c2": {
+      "count": 1,
+      "example": "s00920",
+      "detail": "line 5: H c0 | H c2"
+    },
+    "log|text|line 5: H c1 | H c2": {
+      "count": 3,
+      "example": "s00136",
+      "detail": "line 5: H c1 | H c2"
+    },
+    "log|text|line 5: H c2 | H c3": {
+      "count": 1,
+      "example": "s00728",
+      "detail": "line 5: H c2 | H c3"
+    },
+    "log|text|line 6: <eof> | H c0": {
+      "count": 2,
+      "example": "s00336",
+      "detail": "line 6: <eof> | H c0"
+    },
+    "ls-files|text|line 1: <eof> | b.txt": {
+      "count": 1,
+      "example": "s00336",
+      "detail": "line 1: <eof> | b.txt"
+    },
+    "ls-files|text|line 1: b.txt | a.txt": {
+      "count": 4,
+      "example": "s00112",
+      "detail": "line 1: b.txt | a.txt"
+    },
+    "ls-files|text|line 1: lib.txt | a.txt": {
+      "count": 1,
+      "example": "s00688",
+      "detail": "line 1: lib.txt | a.txt"
+    },
+    "ls-files|text|line 1: lib.txt | b.txt": {
+      "count": 1,
+      "example": "s00464",
+      "detail": "line 1: lib.txt | b.txt"
+    },
+    "ls-files|text|line 1: lib/deep/n.txt | a.txt": {
+      "count": 1,
+      "example": "s00280",
+      "detail": "line 1: lib/deep/n.txt | a.txt"
+    },
+    "ls-files|text|line 1: lib/deep/n.txt | b.txt": {
+      "count": 1,
+      "example": "s00584",
+      "detail": "line 1: lib/deep/n.txt | b.txt"
+    },
+    "ls-files|text|line 1: lib/f.txt | lib.txt": {
+      "count": 1,
+      "example": "s00696",
+      "detail": "line 1: lib/f.txt | lib.txt"
+    },
+    "ls-files|text|line 2: <eof> | lib/deep/n.txt": {
+      "count": 2,
+      "example": "s00736",
+      "detail": "line 2: <eof> | lib/deep/n.txt"
+    },
+    "ls-files|text|line 2: lib.txt | b.txt": {
+      "count": 1,
+      "example": "s00192",
+      "detail": "line 2: lib.txt | b.txt"
+    },
+    "ls-files|text|line 2: lib/deep/n.txt | lib.txt": {
+      "count": 1,
+      "example": "s00392",
+      "detail": "line 2: lib/deep/n.txt | lib.txt"
+    },
+    "ls-files|text|line 2: lib/f.txt | lib.txt": {
+      "count": 2,
+      "example": "s00296",
+      "detail": "line 2: lib/f.txt | lib.txt"
+    },
+    "ls-files|text|line 2: r.txt | lib/deep/n.txt": {
+      "count": 1,
+      "example": "s00784",
+      "detail": "line 2: r.txt | lib/deep/n.txt"
+    },
+    "ls-files|text|line 2: run.sh | lib.txt": {
+      "count": 1,
+      "example": "s00120",
+      "detail": "line 2: run.sh | lib.txt"
+    },
+    "ls-files|text|line 2: run.sh | lib/f.txt": {
+      "count": 1,
+      "example": "s00408",
+      "detail": "line 2: run.sh | lib/f.txt"
+    },
+    "ls-files|text|line 3: run.sh | lib/f.txt": {
+      "count": 1,
+      "example": "s00160",
+      "detail": "line 3: run.sh | lib/f.txt"
+    },
+    "ls-files|text|line 4: <eof> | run.sh": {
+      "count": 1,
+      "example": "s00904",
+      "detail": "line 4: <eof> | run.sh"
+    },
+    "ls-tree|exit|128|0": {
+      "count": 5,
+      "example": "s00016",
+      "detail": "mgit 128 (fatal: your current branch 'main' does not have any commits yet) vs git 0 ()"
+    },
+    "ls-tree|text|line 1: 040000 tree H\tlib | 100644 blob H\tb.txt": {
+      "count": 1,
+      "example": "s00968",
+      "detail": "line 1: 040000 tree H\tlib | 100644 blob H\tb.txt"
+    },
+    "ls-tree|text|line 1: 100644 blob H\tb.txt | 100644 blob H\ta.txt": {
+      "count": 2,
+      "example": "s00704",
+      "detail": "line 1: 100644 blob H\tb.txt | 100644 blob H\ta.txt"
+    },
+    "ls-tree|text|line 1: 100644 blob H\tlib.txt | 100644 blob H\ta.txt": {
+      "count": 2,
+      "example": "s00152",
+      "detail": "line 1: 100644 blob H\tlib.txt | 100644 blob H\ta.txt"
+    },
+    "ls-tree|text|line 1: 100644 blob H\tlib.txt | 100644 blob H\tb.txt": {
+      "count": 2,
+      "example": "s00136",
+      "detail": "line 1: 100644 blob H\tlib.txt | 100644 blob H\tb.txt"
+    },
+    "ls-tree|text|line 1: 100644 blob H\tlib/deep/n.txt | 100644 blob H\ta.txt": {
+      "count": 1,
+      "example": "s00728",
+      "detail": "line 1: 100644 blob H\tlib/deep/n.txt | 100644 blob H\ta.txt"
+    },
+    "ls-tree|text|line 1: 100644 blob H\tlib/deep/n.txt | 100644 blob H\tb.txt": {
+      "count": 1,
+      "example": "s00584",
+      "detail": "line 1: 100644 blob H\tlib/deep/n.txt | 100644 blob H\tb.txt"
+    },
+    "ls-tree|text|line 1: 100644 blob H\tlib/deep/n.txt | 100644 blob H\tlib.txt": {
+      "count": 1,
+      "example": "s00392",
+      "detail": "line 1: 100644 blob H\tlib/deep/n.txt | 100644 blob H\tlib.txt"
+    },
+    "ls-tree|text|line 1: 100644 blob H\tlib/f.txt | 100644 blob H\tb.txt": {
+      "count": 1,
+      "example": "s00136",
+      "detail": "line 1: 100644 blob H\tlib/f.txt | 100644 blob H\tb.txt"
+    },
+    "ls-tree|text|line 1: 100644 blob H\trun.sh | 100644 blob H\tlib/f.txt": {
+      "count": 1,
+      "example": "s00408",
+      "detail": "line 1: 100644 blob H\trun.sh | 100644 blob H\tlib/f.txt"
+    },
+    "ls-tree|text|line 1: 100755 blob H\trun.sh | 040000 tree H\tlib": {
+      "count": 2,
+      "example": "s00696",
+      "detail": "line 1: 100755 blob H\trun.sh | 040000 tree H\tlib"
+    },
+    "ls-tree|text|line 1: <eof> | 040000 tree H\tlib": {
+      "count": 1,
+      "example": "s00368",
+      "detail": "line 1: <eof> | 040000 tree H\tlib"
+    },
+    "ls-tree|text|line 1: <eof> | 100644 blob H\tb.txt": {
+      "count": 3,
+      "example": "s00016",
+      "detail": "line 1: <eof> | 100644 blob H\tb.txt"
+    },
+    "ls-tree|text|line 1: <eof> | 100644 blob H\tlib.txt": {
+      "count": 1,
+      "example": "s00856",
+      "detail": "line 1: <eof> | 100644 blob H\tlib.txt"
+    },
+    "ls-tree|text|line 2: 100644 blob H\tlib.txt | 100644 blob H\tb.txt": {
+      "count": 1,
+      "example": "s00192",
+      "detail": "line 2: 100644 blob H\tlib.txt | 100644 blob H\tb.txt"
+    },
+    "ls-tree|text|line 2: 100644 blob H\tlib/deep/n.txt | 100644 blob H\tb.txt": {
+      "count": 2,
+      "example": "s00848",
+      "detail": "line 2: 100644 blob H\tlib/deep/n.txt | 100644 blob H\tb.txt"
+    },
+    "ls-tree|text|line 2: 100644 blob H\tlib/f.txt | 100644 blob H\tlib.txt": {
+      "count": 1,
+      "example": "s00320",
+      "detail": "line 2: 100644 blob H\tlib/f.txt | 100644 blob H\tlib.txt"
+    },
+    "ls-tree|text|line 2: 100644 blob H\trun.sh | 040000 tree H\tlib": {
+      "count": 1,
+      "example": "s00408",
+      "detail": "line 2: 100644 blob H\trun.sh | 040000 tree H\tlib"
+    },
+    "ls-tree|text|line 2: 100644 blob H\trun.sh | 100644 blob H\tlib/deep/n.txt": {
+      "count": 1,
+      "example": "s00224",
+      "detail": "line 2: 100644 blob H\trun.sh | 100644 blob H\tlib/deep/n.txt"
+    },
+    "ls-tree|text|line 2: 100755 blob H\trun.sh | 100644 blob H\tlib/f.txt": {
+      "count": 1,
+      "example": "s00640",
+      "detail": "line 2: 100755 blob H\trun.sh | 100644 blob H\tlib/f.txt"
+    },
+    "ls-tree|text|line 2: <eof> | 040000 tree H\tlib": {
+      "count": 2,
+      "example": "s00248",
+      "detail": "line 2: <eof> | 040000 tree H\tlib"
+    },
+    "ls-tree|text|line 2: <eof> | 100644 blob H\tlib/deep/n.txt": {
+      "count": 1,
+      "example": "s00784",
+      "detail": "line 2: <eof> | 100644 blob H\tlib/deep/n.txt"
+    },
+    "ls-tree|text|line 2: <eof> | 100644 blob H\tlib/f.txt": {
+      "count": 2,
+      "example": "s00368",
+      "detail": "line 2: <eof> | 100644 blob H\tlib/f.txt"
+    },
+    "ls-tree|text|line 3: 100644 blob H\trun.sh | 040000 tree H\tlib": {
+      "count": 1,
+      "example": "s00048",
+      "detail": "line 3: 100644 blob H\trun.sh | 040000 tree H\tlib"
+    },
+    "ls-tree|text|line 3: <eof> | 100644 blob H\tlib/deep/n.txt": {
+      "count": 1,
+      "example": "s00736",
+      "detail": "line 3: <eof> | 100644 blob H\tlib/deep/n.txt"
+    },
+    "merge|log:repo|H c0 | H c1": {
+      "count": 1,
+      "example": "s00808",
+      "detail": "line 7: H c0 | H c1"
+    },
+    "merge|log:repo|H c0 | H c2": {
+      "count": 1,
+      "example": "s00360",
+      "detail": "line 2: H c0 | H c2"
+    },
+    "merge|log:repo|H c1 | H c2": {
+      "count": 3,
+      "example": "s00056",
+      "detail": "line 4: H c1 | H c2"
+    },
+    "merge|log:repo|H c2 | H c4": {
+      "count": 1,
+      "example": "s00952",
+      "detail": "line 4: H c2 | H c4"
+    },
+    "merge|log:repo|H c3 | H c4": {
+      "count": 1,
+      "example": "s00768",
+      "detail": "line 2: H c3 | H c4"
+    },
+    "merge|status:repo|?? lib/ | <eof>": {
+      "count": 3,
+      "example": "s00248",
+      "detail": "line 1: ?? lib/ | <eof>"
+    },
+    "mv|exit|128|0": {
+      "count": 2,
+      "example": "s00152",
+      "detail": "mgit 128 (fatal: bad source, source=a.txt, destination=lib/moved.txt) vs git 0 ()"
+    },
+    "mv|log:repo|<eof> | H c0": {
+      "count": 1,
+      "example": "s00592",
+      "detail": "line 3: <eof> | H c0"
+    },
+    "mv|log:repo|H c0 | H c2": {
+      "count": 1,
+      "example": "s00832",
+      "detail": "line 1: H c0 | H c2"
+    },
+    "mv|log:repo|H c1 | H c2": {
+      "count": 3,
+      "example": "s00440",
+      "detail": "line 1: H c1 | H c2"
+    },
+    "mv|log:repo|H c2 | H c3": {
+      "count": 3,
+      "example": "s00152",
+      "detail": "line 4: H c2 | H c3"
+    },
+    "mv|log:repo|H c2 | H c4": {
+      "count": 1,
+      "example": "s00144",
+      "detail": "line 1: H c2 | H c4"
+    },
+    "mv|log:repo|H c3 | H c4": {
+      "count": 3,
+      "example": "s00432",
+      "detail": "line 3: H c3 | H c4"
+    },
+    "mv|log:repo|H c4 | H c5": {
+      "count": 2,
+      "example": "s00328",
+      "detail": "line 2: H c4 | H c5"
+    },
+    "mv|status:repo| M a.txt | <eof>": {
+      "count": 1,
+      "example": "s00832",
+      "detail": "line 1:  M a.txt | <eof>"
+    },
+    "mv|status:repo| M b.txt | <eof>": {
+      "count": 1,
+      "example": "s00328",
+      "detail": "line 1:  M b.txt | <eof>"
+    },
+    "mv|status:repo| M b.txt | R  a.txt -> lib/moved.txt": {
+      "count": 1,
+      "example": "s00144",
+      "detail": "line 1:  M b.txt | R  a.txt -> lib/moved.txt"
+    },
+    "mv|status:repo| M lib/deep/n.txt | R  a.txt -> lib/moved.txt": {
+      "count": 1,
+      "example": "s00736",
+      "detail": "line 1:  M lib/deep/n.txt | R  a.txt -> lib/moved.txt"
+    },
+    "mv|status:repo| M lib/f.txt | <eof>": {
+      "count": 1,
+      "example": "s00800",
+      "detail": "line 1:  M lib/f.txt | <eof>"
+    },
+    "mv|status:repo| M lib/f.txt | R  a.txt -> lib/moved.txt": {
+      "count": 1,
+      "example": "s00688",
+      "detail": "line 1:  M lib/f.txt | R  a.txt -> lib/moved.txt"
+    },
+    "mv|status:repo| M run.sh | <eof>": {
+      "count": 1,
+      "example": "s00440",
+      "detail": "line 1:  M run.sh | <eof>"
+    },
+    "mv|status:repo|?? a.txt | R  a.txt -> lib/moved.txt": {
+      "count": 1,
+      "example": "s00152",
+      "detail": "line 1: ?? a.txt | R  a.txt -> lib/moved.txt"
+    },
+    "mv|status:repo|?? b.txt | <eof>": {
+      "count": 2,
+      "example": "s00192",
+      "detail": "line 1: ?? b.txt | <eof>"
+    },
+    "mv|status:repo|?? lib.txt | <eof>": {
+      "count": 1,
+      "example": "s00544",
+      "detail": "line 1: ?? lib.txt | <eof>"
+    },
+    "reflog-expire|log:repo|<eof> | H c0": {
+      "count": 1,
+      "example": "s00264",
+      "detail": "line 3: <eof> | H c0"
+    },
+    "reflog-expire|log:repo|<eof> | H c1": {
+      "count": 2,
+      "example": "s00008",
+      "detail": "line 2: <eof> | H c1"
+    },
+    "reflog-expire|log:repo|<eof> | H c3": {
+      "count": 1,
+      "example": "s00048",
+      "detail": "line 4: <eof> | H c3"
+    },
+    "reflog-expire|log:repo|H c0 | H c1": {
+      "count": 1,
+      "example": "s00608",
+      "detail": "line 2: H c0 | H c1"
+    },
+    "reflog-expire|log:repo|H c1 | H c2": {
+      "count": 1,
+      "example": "s00112",
+      "detail": "line 3: H c1 | H c2"
+    },
+    "reflog-expire|log:repo|H c2 | H c3": {
+      "count": 2,
+      "example": "s00392",
+      "detail": "line 2: H c2 | H c3"
+    },
+    "reflog-expire|log:repo|H c3 | H c4": {
+      "count": 3,
+      "example": "s00104",
+      "detail": "line 1: H c3 | H c4"
+    },
+    "reflog-expire|log:repo|H c3 | H c6": {
+      "count": 1,
+      "example": "s00288",
+      "detail": "line 1: H c3 | H c6"
+    },
+    "reflog-expire|status:repo| M b.txt | <eof>": {
+      "count": 1,
+      "example": "s00288",
+      "detail": "line 1:  M b.txt | <eof>"
+    },
+    "reflog-expire|status:repo| M lib/f.txt | <eof>": {
+      "count": 1,
+      "example": "s00184",
+      "detail": "line 1:  M lib/f.txt | <eof>"
+    },
+    "reflog-expire|status:repo|?? a.txt | <eof>": {
+      "count": 3,
+      "example": "s00112",
+      "detail": "line 1: ?? a.txt | <eof>"
+    },
+    "reflog-expire|status:repo|?? b.txt | <eof>": {
+      "count": 4,
+      "example": "s00008",
+      "detail": "line 1: ?? b.txt | <eof>"
+    },
+    "reflog-expire|status:repo|?? lib.txt | <eof>": {
+      "count": 1,
+      "example": "s00392",
+      "detail": "line 1: ?? lib.txt | <eof>"
+    },
+    "reflog-expire|status:repo|?? lib/ | <eof>": {
+      "count": 1,
+      "example": "s00048",
+      "detail": "line 1: ?? lib/ | <eof>"
+    },
+    "reflog-expire|status:repo|?? lib/deep/ | <eof>": {
+      "count": 1,
+      "example": "s00104",
+      "detail": "line 1: ?? lib/deep/ | <eof>"
+    },
+    "reset|exit|128|0": {
+      "count": 1,
+      "example": "s00016",
+      "detail": "mgit 128 (fatal: your current branch 'main' does not have any commits yet) vs git 0 ()"
+    },
+    "reset|exit|1|0": {
+      "count": 1,
+      "example": "s00784",
+      "detail": "mgit 1 (mgit: revision 785d83ae33fc117743ac9caf76996aa1a0f706fc has no parent #1) vs git 0 ()"
+    },
+    "reset|log:repo|<eof> | H c0": {
+      "count": 3,
+      "example": "s00472",
+      "detail": "line 3: <eof> | H c0"
+    },
+    "reset|log:repo|<eof> | H c1": {
+      "count": 1,
+      "example": "s00016",
+      "detail": "line 1: <eof> | H c1"
+    },
+    "reset|log:repo|H c0 | H c1": {
+      "count": 2,
+      "example": "s00584",
+      "detail": "line 3: H c0 | H c1"
+    },
+    "reset|log:repo|H c0 | H c2": {
+      "count": 1,
+      "example": "s00920",
+      "detail": "line 4: H c0 | H c2"
+    },
+    "reset|log:repo|H c1 | H c2": {
+      "count": 5,
+      "example": "s00136",
+      "detail": "line 5: H c1 | H c2"
+    },
+    "reset|log:repo|H c2 | H c3": {
+      "count": 2,
+      "example": "s00040",
+      "detail": "line 3: H c2 | H c3"
+    },
+    "reset|log:repo|H c3 | H c4": {
+      "count": 1,
+      "example": "s00568",
+      "detail": "line 2: H c3 | H c4"
+    },
+    "reset|log:repo|H c4 | H c5": {
+      "count": 3,
+      "example": "s00344",
+      "detail": "line 1: H c4 | H c5"
+    },
+    "reset|refs:repo|<eof> | H commit refs/heads/main": {
+      "count": 1,
+      "example": "s00016",
+      "detail": "line 1: <eof> | H commit refs/heads/main"
+    },
+    "reset|status:repo|?? a.txt | <eof>": {
+      "count": 2,
+      "example": "s00344",
+      "detail": "line 1: ?? a.txt | <eof>"
+    },
+    "reset|status:repo|?? b.txt | <eof>": {
+      "count": 3,
+      "example": "s00016",
+      "detail": "line 1: ?? b.txt | <eof>"
+    },
+    "reset|status:repo|?? lib.txt | <eof>": {
+      "count": 1,
+      "example": "s00232",
+      "detail": "line 1: ?? lib.txt | <eof>"
+    },
+    "reset|status:repo|?? lib/ | <eof>": {
+      "count": 3,
+      "example": "s00640",
+      "detail": "line 1: ?? lib/ | <eof>"
+    },
+    "reset|status:repo|?? lib/f.txt | <eof>": {
+      "count": 2,
+      "example": "s00568",
+      "detail": "line 1: ?? lib/f.txt | <eof>"
+    },
+    "reset|status:repo|?? run.sh | <eof>": {
+      "count": 1,
+      "example": "s00904",
+      "detail": "line 1: ?? run.sh | <eof>"
+    },
+    "revert|log:repo|<eof> | H c0": {
+      "count": 1,
+      "example": "s00944",
+      "detail": "line 4: <eof> | H c0"
+    },
+    "revert|log:repo|H Revert \"c1\" | H Revert \"c2\"": {
+      "count": 1,
+      "example": "s00696",
+      "detail": "line 1: H Revert \"c1\" | H Revert \"c2\""
+    },
+    "revert|log:repo|H Revert \"c5\" | H Revert \"c6\"": {
+      "count": 2,
+      "example": "s00240",
+      "detail": "line 1: H Revert \"c5\" | H Revert \"c6\""
+    },
+    "revert|log:repo|H c0 | H c1": {
+      "count": 2,
+      "example": "s00408",
+      "detail": "line 5: H c0 | H c1"
+    },
+    "revert|log:repo|H c0 | H c2": {
+      "count": 1,
+      "example": "s00968",
+      "detail": "line 4: H c0 | H c2"
+    },
+    "revert|log:repo|H c1 | H c2": {
+      "count": 1,
+      "example": "s00224",
+      "detail": "line 4: H c1 | H c2"
+    },
+    "revert|log:repo|H c1 | H c3": {
+      "count": 1,
+      "example": "s00960",
+      "detail": "line 3: H c1 | H c3"
+    },
+    "revert|log:repo|H c2 | H c3": {
+      "count": 4,
+      "example": "s00296",
+      "detail": "line 3: H c2 | H c3"
+    },
+    "revert|log:repo|H c3 | H c4": {
+      "count": 1,
+      "example": "s00384",
+      "detail": "line 4: H c3 | H c4"
+    },
+    "revert|status:repo| M lib.txt | <eof>": {
+      "count": 2,
+      "example": "s00888",
+      "detail": "line 1:  M lib.txt | <eof>"
+    },
+    "revert|status:repo| M lib/deep/n.txt | <eof>": {
+      "count": 2,
+      "example": "s00240",
+      "detail": "line 1:  M lib/deep/n.txt | <eof>"
+    },
+    "revert|status:repo| M run.sh | <eof>": {
+      "count": 1,
+      "example": "s00384",
+      "detail": "line 1:  M run.sh | <eof>"
+    },
+    "revert|status:repo|?? b.txt | <eof>": {
+      "count": 1,
+      "example": "s00968",
+      "detail": "line 1: ?? b.txt | <eof>"
+    },
+    "revert|status:repo|?? lib.txt | <eof>": {
+      "count": 3,
+      "example": "s00296",
+      "detail": "line 1: ?? lib.txt | <eof>"
+    },
+    "revert|status:repo|?? lib/ | <eof>": {
+      "count": 1,
+      "example": "s00408",
+      "detail": "line 1: ?? lib/ | <eof>"
+    },
+    "rm|exit|128|0": {
+      "count": 2,
+      "example": "s00280",
+      "detail": "mgit 128 (fatal: pathspec 'a.txt' did not match any files) vs git 0 ()"
+    },
+    "rm|log:repo|<eof> | H c0": {
+      "count": 5,
+      "example": "s00280",
+      "detail": "line 7: <eof> | H c0"
+    },
+    "rm|log:repo|H c1 | H c2": {
+      "count": 1,
+      "example": "s00160",
+      "detail": "line 3: H c1 | H c2"
+    },
+    "rm|log:repo|H c1 | H c3": {
+      "count": 1,
+      "example": "s00072",
+      "detail": "line 2: H c1 | H c3"
+    },
+    "rm|log:repo|H c2 | H c3": {
+      "count": 3,
+      "example": "s00120",
+      "detail": "line 2: H c2 | H c3"
+    },
+    "rm|log:repo|H c3 | H c4": {
+      "count": 1,
+      "example": "s00520",
+      "detail": "line 3: H c3 | H c4"
+    },
+    "rm|log:repo|H c4 | H c5": {
+      "count": 2,
+      "example": "s00320",
+      "detail": "line 2: H c4 | H c5"
+    },
+    "rm|log:repo|H c4 | H c6": {
+      "count": 1,
+      "example": "s00680",
+      "detail": "line 1: H c4 | H c6"
+    },
+    "rm|status:repo| M lib/deep/n.txt | <eof>": {
+      "count": 1,
+      "example": "s00680",
+      "detail": "line 2:  M lib/deep/n.txt | <eof>"
+    },
+    "rm|status:repo| M run.sh | <eof>": {
+      "count": 2,
+      "example": "s00072",
+      "detail": "line 2:  M run.sh | <eof>"
+    },
+    "rm|status:repo|?? a.txt | D  a.txt": {
+      "count": 2,
+      "example": "s00280",
+      "detail": "line 1: ?? a.txt | D  a.txt"
+    },
+    "rm|status:repo|?? b.txt | <eof>": {
+      "count": 2,
+      "example": "s00456",
+      "detail": "line 2: ?? b.txt | <eof>"
+    },
+    "rm|status:repo|?? lib.txt | <eof>": {
+      "count": 2,
+      "example": "s00120",
+      "detail": "line 1: ?? lib.txt | <eof>"
+    },
+    "rm|status:repo|?? lib/f.txt | <eof>": {
+      "count": 1,
+      "example": "s00160",
+      "detail": "line 2: ?? lib/f.txt | <eof>"
+    },
+    "rm|status:repo|?? run.sh | <eof>": {
+      "count": 1,
+      "example": "s00872",
+      "detail": "line 2: ?? run.sh | <eof>"
+    },
+    "status|text|line 1:  M b.txt | <eof>": {
+      "count": 2,
+      "example": "s00288",
+      "detail": "line 1:  M b.txt | <eof>"
+    },
+    "status|text|line 1:  M lib/deep/n.txt | <eof>": {
+      "count": 1,
+      "example": "s00952",
+      "detail": "line 1:  M lib/deep/n.txt | <eof>"
+    },
+    "status|text|line 1:  M lib/f.txt | <eof>": {
+      "count": 1,
+      "example": "s00800",
+      "detail": "line 1:  M lib/f.txt | <eof>"
+    },
+    "status|text|line 1:  M run.sh | <eof>": {
+      "count": 3,
+      "example": "s00384",
+      "detail": "line 1:  M run.sh | <eof>"
+    },
+    "status|text|line 1: ?? a.txt | <eof>": {
+      "count": 4,
+      "example": "s00152",
+      "detail": "line 1: ?? a.txt | <eof>"
+    },
+    "status|text|line 1: ?? b.txt | <eof>": {
+      "count": 5,
+      "example": "s00264",
+      "detail": "line 1: ?? b.txt | <eof>"
+    },
+    "status|text|line 1: ?? lib.txt | <eof>": {
+      "count": 3,
+      "example": "s00120",
+      "detail": "line 1: ?? lib.txt | <eof>"
+    },
+    "status|text|line 1: ?? lib/deep/n.txt | <eof>": {
+      "count": 3,
+      "example": "s00048",
+      "detail": "line 1: ?? lib/deep/n.txt | <eof>"
+    },
+    "status|text|line 1: ?? lib/f.txt | <eof>": {
+      "count": 4,
+      "example": "s00248",
+      "detail": "line 1: ?? lib/f.txt | <eof>"
+    },
+    "status|text|line 1: ?? run.sh | <eof>": {
+      "count": 2,
+      "example": "s00728",
+      "detail": "line 1: ?? run.sh | <eof>"
+    }
+  },
+  "coverage": {
+    "add|branches": {
+      "runs": 797,
+      "fails": 0
+    },
+    "add|detached": {
+      "runs": 500,
+      "fails": 0
+    },
+    "add|gcreflog": {
+      "runs": 625,
+      "fails": 0
+    },
+    "add|linear": {
+      "runs": 681,
+      "fails": 716
+    },
+    "add|rebase": {
+      "runs": 750,
+      "fails": 0
+    },
+    "add|remote": {
+      "runs": 625,
+      "fails": 0
+    },
+    "add|unborn": {
+      "runs": 45,
+      "fails": 0
+    },
+    "branch|linear": {
+      "runs": 15,
+      "fails": 13
+    },
+    "branch|unborn": {
+      "runs": 69,
+      "fails": 0
+    },
+    "cat-file|branches": {
+      "runs": 70,
+      "fails": 0
+    },
+    "cat-file|linear": {
+      "runs": 97,
+      "fails": 39
+    },
+    "cat-file|packed": {
+      "runs": 125,
+      "fails": 0
+    },
+    "checkout-b|branches": {
+      "runs": 125,
+      "fails": 0
+    },
+    "checkout-b|rebase": {
+      "runs": 125,
+      "fails": 0
+    },
+    "checkout-b|remote": {
+      "runs": 125,
+      "fails": 0
+    },
+    "checkout-b|unborn": {
+      "runs": 55,
+      "fails": 0
+    },
+    "checkout-ours|branches": {
+      "runs": 86,
+      "fails": 0
+    },
+    "checkout-ours|rebase": {
+      "runs": 250,
+      "fails": 0
+    },
+    "checkout|branches": {
+      "runs": 265,
+      "fails": 0
+    },
+    "checkout|detached": {
+      "runs": 366,
+      "fails": 0
+    },
+    "checkout|linear": {
+      "runs": 30,
+      "fails": 20
+    },
+    "checkout|packed": {
+      "runs": 250,
+      "fails": 0
+    },
+    "checkout|rebase": {
+      "runs": 375,
+      "fails": 0
+    },
+    "checkout|remote": {
+      "runs": 250,
+      "fails": 0
+    },
+    "checkout|unborn": {
+      "runs": 93,
+      "fails": 0
+    },
+    "clone-bare|remote": {
+      "runs": 125,
+      "fails": 0
+    },
+    "clone|packed": {
+      "runs": 125,
+      "fails": 0
+    },
+    "clone|remote": {
+      "runs": 125,
+      "fails": 0
+    },
+    "commit|branches": {
+      "runs": 797,
+      "fails": 0
+    },
+    "commit|detached": {
+      "runs": 500,
+      "fails": 0
+    },
+    "commit|gcreflog": {
+      "runs": 625,
+      "fails": 0
+    },
+    "commit|linear": {
+      "runs": 717,
+      "fails": 832
+    },
+    "commit|rebase": {
+      "runs": 625,
+      "fails": 0
+    },
+    "commit|remote": {
+      "runs": 625,
+      "fails": 0
+    },
+    "commit|unborn": {
+      "runs": 70,
+      "fails": 0
+    },
+    "end|linear": {
+      "runs": 0,
+      "fails": 331
+    },
+    "fetch|remote": {
+      "runs": 125,
+      "fails": 0
+    },
+    "gc|gcreflog": {
+      "runs": 125,
+      "fails": 0
+    },
+    "gc|linear": {
+      "runs": 23,
+      "fails": 24
+    },
+    "init|branches": {
+      "runs": 125,
+      "fails": 0
+    },
+    "init|detached": {
+      "runs": 125,
+      "fails": 0
+    },
+    "init|gcreflog": {
+      "runs": 125,
+      "fails": 0
+    },
+    "init|linear": {
+      "runs": 125,
+      "fails": 0
+    },
+    "init|rebase": {
+      "runs": 125,
+      "fails": 0
+    },
+    "init|remote": {
+      "runs": 125,
+      "fails": 0
+    },
+    "init|unborn": {
+      "runs": 125,
+      "fails": 0
+    },
+    "log|branches": {
+      "runs": 125,
+      "fails": 0
+    },
+    "log|detached": {
+      "runs": 250,
+      "fails": 0
+    },
+    "log|gcreflog": {
+      "runs": 125,
+      "fails": 0
+    },
+    "log|linear": {
+      "runs": 241,
+      "fails": 99
+    },
+    "log|packed": {
+      "runs": 250,
+      "fails": 0
+    },
+    "log|rebase": {
+      "runs": 125,
+      "fails": 0
+    },
+    "log|remote": {
+      "runs": 250,
+      "fails": 0
+    },
+    "log|unborn": {
+      "runs": 145,
+      "fails": 0
+    },
+    "ls-files|linear": {
+      "runs": 42,
+      "fails": 21
+    },
+    "ls-files|packed": {
+      "runs": 125,
+      "fails": 0
+    },
+    "ls-files|unborn": {
+      "runs": 87,
+      "fails": 0
+    },
+    "ls-tree|branches": {
+      "runs": 125,
+      "fails": 0
+    },
+    "ls-tree|linear": {
+      "runs": 112,
+      "fails": 38
+    },
+    "ls-tree|packed": {
+      "runs": 125,
+      "fails": 0
+    },
+    "merge|branches": {
+      "runs": 125,
+      "fails": 0
+    },
+    "merge|linear": {
+      "runs": 15,
+      "fails": 10
+    },
+    "merge|rebase": {
+      "runs": 250,
+      "fails": 0
+    },
+    "merge|remote": {
+      "runs": 125,
+      "fails": 0
+    },
+    "mv|linear": {
+      "runs": 19,
+      "fails": 27
+    },
+    "pull|remote": {
+      "runs": 125,
+      "fails": 0
+    },
+    "push|remote": {
+      "runs": 250,
+      "fails": 0
+    },
+    "rebase-continue|rebase": {
+      "runs": 125,
+      "fails": 0
+    },
+    "rebase|rebase": {
+      "runs": 125,
+      "fails": 0
+    },
+    "reflog-expire|gcreflog": {
+      "runs": 125,
+      "fails": 0
+    },
+    "reflog-expire|linear": {
+      "runs": 23,
+      "fails": 24
+    },
+    "remote-add|remote": {
+      "runs": 250,
+      "fails": 0
+    },
+    "remote-v|remote": {
+      "runs": 125,
+      "fails": 0
+    },
+    "reset|gcreflog": {
+      "runs": 125,
+      "fails": 0
+    },
+    "reset|linear": {
+      "runs": 24,
+      "fails": 33
+    },
+    "reset|rebase": {
+      "runs": 125,
+      "fails": 0
+    },
+    "reset|unborn": {
+      "runs": 142,
+      "fails": 0
+    },
+    "revert|gcreflog": {
+      "runs": 125,
+      "fails": 0
+    },
+    "revert|linear": {
+      "runs": 27,
+      "fails": 24
+    },
+    "rm|linear": {
+      "runs": 17,
+      "fails": 27
+    },
+    "status|branches": {
+      "runs": 125,
+      "fails": 0
+    },
+    "status|detached": {
+      "runs": 125,
+      "fails": 0
+    },
+    "status|gcreflog": {
+      "runs": 125,
+      "fails": 0
+    },
+    "status|linear": {
+      "runs": 53,
+      "fails": 28
+    },
+    "status|packed": {
+      "runs": 125,
+      "fails": 0
+    },
+    "status|unborn": {
+      "runs": 199,
+      "fails": 0
+    },
+    "tag|branches": {
+      "runs": 70,
+      "fails": 0
+    },
+    "tag|detached": {
+      "runs": 125,
+      "fails": 0
+    },
+    "tag|gcreflog": {
+      "runs": 375,
+      "fails": 0
+    },
+    "tag|linear": {
+      "runs": 194,
+      "fails": 0
+    },
+    "tag|unborn": {
+      "runs": 144,
+      "fails": 0
+    }
+  }
+}

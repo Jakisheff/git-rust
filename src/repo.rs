@@ -29,13 +29,17 @@ impl Repo {
         let mut dir = std::env::current_dir()?;
         loop {
             if ceilings.iter().any(|c| c == &dir) {
-                return err("not a git repository (or any of the parent directories): .git");
+                return crate::error::fatal(
+                    "not a git repository (or any of the parent directories): .git",
+                );
             }
             if let Some(repo) = Repo::open_at(&dir)? {
                 return Ok(repo);
             }
             if !dir.pop() {
-                return err("not a git repository (or any of the parent directories): .git");
+                return crate::error::fatal(
+                    "not a git repository (or any of the parent directories): .git",
+                );
             }
         }
     }
@@ -79,7 +83,10 @@ impl Repo {
 
     pub fn open_gitdir(gitdir: &Path) -> Result<Repo> {
         if !gitdir.join("HEAD").is_file() {
-            return err(format!("not a git repository: {}", gitdir.display()));
+            return crate::error::fatal(format!(
+                "repository '{}' does not exist",
+                gitdir.display()
+            ));
         }
         let cfg = ConfigFile::read(&gitdir.join("config"))?;
         let bare = cfg

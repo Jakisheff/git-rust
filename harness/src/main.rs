@@ -100,10 +100,73 @@ fn run_cli(args: &[String]) -> Result<i32, String> {
                 .unwrap_or(1000);
             let out = flag_value(sub, "--out")
                 .unwrap_or_else(|| root.join("harness/corpus/corpus.jsonl").to_string_lossy().into_owned());
-            let scenarios = grammar::generate(count, seed_start);
+            let weights = flag_value(sub, "--weights").and_then(|p| {
+                let text = std::fs::read_to_string(p).ok()?;
+                let v: std::collections::BTreeMap<String, f64> =
+                    serde_json::from_str(&text).ok()?;
+                Some(v)
+            });
+            let scenarios = match &weights {
+                Some(w) => grammar::generate_weighted(count, seed_start, w),
+                None => grammar::generate(count, seed_start),
+            };
             Scenario::write_corpus(Path::new(&out), &scenarios)
                 .map_err(|e| format!("write corpus: {}", e))?;
-            println!("generated {} scenarios -> {}", scenarios.len(), out);
+            println!(
+                "generated {} scenarios (weights: {}) -> {}",
+                scenarios.len(),
+                weights.is_some(),
+                out
+            );
+            Ok(0)
+        }
+        "weights" => {
+            let sub = sub_args(args, "weights");
+            let label = flag_value(sub, "--label").unwrap_or_else(|| "run".to_string());
+            let out = flag_value(sub, "--out")
+                .unwrap_or_else(|| root.join("harness/coverage/weights.json").to_string_lossy().into_owned());
+            let summary_path = root.join(format!("harness/runs/{}-summary.json", label));
+            let text = std::fs::read_to_string(&summary_path)
+                .map_err(|e| format!("read {}: {}", summary_path.display(), e))?;
+            let _summary: Summary = serde_json::from_str(&text).map_err(|e| e.to_string())?;
+            let mut divs_per_class: std::collections::BTreeMap<String, u64> =
+                std::collections::BTreeMap::new();
+            // need scenario->class map
+            let corpus = flag_value(sub, "--corpus")
+                .unwrap_or_else(|| root.join("harness/corpus/corpus.jsonl").to_string_lossy().into_owned());
+            let scenarios = Scenario::read_corpus(Path::new(&corpus))
+                .map_err(|e| format!("read corpus: {}", e))?;
+            let failed: std::collections::HashSet<String> = {
+                let divs_path = root.join(format!("harness/runs/{}.jsonl", label));
+                let text = std::fs::read_to_string(&divs_path).unwrap_or_default();
+                text.lines()
+                    .filter(|l| !l.trim().is_empty())
+                    .filter_map(|l| {
+                        serde_json::from_str::<serde_json::Value>(l)
+                            .ok()
+                            .and_then(|v| v.get("scenario").cloned())
+                            .and_then(|v| v.as_str().map(|s| s.to_string()))
+                    })
+                    .collect()
+            };
+            for sc in &scenarios {
+                if failed.contains(&sc.id) {
+                    *divs_per_class.entry(sc.class.clone()).or_insert(0) += 1;
+                }
+            }
+            let mut weights: std::collections::BTreeMap<String, f64> =
+                std::collections::BTreeMap::new();
+            for c in grammar::CLASSES {
+                let base = divs_per_class.get(&c.to_string()).copied().unwrap_or(0) as f64;
+                // sqrt-smoothed yield: strong signal without exploding
+                weights.insert(c.to_string(), 1.0 + base.sqrt());
+            }
+            std::fs::write(&out, serde_json::to_string_pretty(&weights).unwrap())
+                .map_err(|e| e.to_string())?;
+            println!("weights written to {}", out);
+            for (k, v) in &weights {
+                println!("  {}: {:.2}", k, v);
+            }
             Ok(0)
         }
         "run" => {
@@ -127,6 +190,16 @@ fn run_cli(args: &[String]) -> Result<i32, String> {
                 .map_err(|e| format!("read corpus {}: {}", corpus, e))?;
             if let Some(id) = flag_value(sub, "--only") {
                 scenarios.retain(|s| s.id == id);
+            }
+            if let Some(ids_file) = flag_value(sub, "--ids") {
+                let text = std::fs::read_to_string(&ids_file)
+                    .map_err(|e| format!("read ids: {}", e))?;
+                let ids: std::collections::HashSet<String> = text
+                    .lines()
+                    .map(|l| l.trim().to_string())
+                    .filter(|l| !l.is_empty())
+                    .collect();
+                scenarios.retain(|s| ids.contains(&s.id));
             }
             if let Some(cls) = &classes {
                 scenarios.retain(|s| cls.contains(&s.class));

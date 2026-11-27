@@ -48,6 +48,15 @@ pub fn add(args: &[String]) -> Result<i32> {
         return err("add: nothing specified");
     }
     for spec in &specs {
+        // a nested repository cannot be staged as plain files
+        // (the repo's own worktree root is not a nested repo)
+        let spec_dir = workdir.join(spec.trim_end_matches('/'));
+        if spec_dir != workdir && spec_dir.join(".git").exists() {
+            return crate::error::fatal(format!(
+                "'{}' does not have a commit checked out",
+                spec
+            ));
+        }
         match worktree::expand_pathspec(&workdir, spec) {
             Ok(files) => {
                 for (rel, _abs) in files {
@@ -100,8 +109,44 @@ pub fn mv(args: &[String]) -> Result<i32> {
     let workdir = repo.workdir()?.to_path_buf();
     let mut index = repo.index()?;
     let pos = cli::positionals(args, &[]);
-    if pos.len() != 2 {
+    if pos.len() < 2 {
         return err("mv: usage: mgit mv <source> <destination>");
+    }
+    // multi-source move: the last argument is a directory destination
+    if pos.len() > 2 {
+        let (sources, dest) = pos.split_at(pos.len() - 1);
+        let dest = &dest[0];
+        let dest_dir = workdir.join(dest);
+        if !dest_dir.is_dir() {
+            return err("mv: destination is not a directory");
+        }
+        for src in sources {
+            let src_rel = pathspec_to_rel(&workdir, src)?;
+            let entry = index.get(&src_rel).cloned().ok_or_else(|| {
+                crate::error::Error::Fatal(format!(
+                    "bad source, source={}, destination={}",
+                    src, dest
+                ))
+            })?;
+            let basename = String::from_utf8_lossy(&src_rel)
+                .rsplit('/')
+                .next()
+                .unwrap_or(src)
+                .to_string();
+            let dst_rel: Vec<u8> = format!("{}/{}", dest.trim_end_matches('/'), basename)
+                .into_bytes();
+            let src_abs = workdir.join(String::from_utf8_lossy(&src_rel).as_ref());
+            let dst_abs = workdir.join(String::from_utf8_lossy(&dst_rel).as_ref());
+            if let Err(e) = std::fs::rename(&src_abs, &dst_abs) {
+                return crate::error::fatal(format!("renaming '{}' failed: {}", src, e));
+            }
+            index.remove_path(&src_rel);
+            let mut new_entry = IndexEntry::from_fs(&workdir, &dst_rel, entry.id)?;
+            new_entry.mode = entry.mode;
+            index.set(new_entry);
+        }
+        index.write(&repo.gitdir)?;
+        return Ok(0);
     }
     let src_rel = pathspec_to_rel(&workdir, &pos[0])?;
     let dst_rel = pathspec_to_rel(&workdir, &pos[1])?;
@@ -242,8 +287,10 @@ pub fn checkout(args: &[String]) -> Result<i32> {
             return crate::error::fatal(format!("a branch named '{}' already exists", name));
         }
         let head = repo.head_commit()?;
-        // Unborn HEAD: git checkout -b only moves HEAD, no ref is written.
-        let explicit_start = cli::positionals(args, &["-b"]).len() > 1;
+        // Unborn HEAD: git checkout -b only moves HEAD, no ref is written;
+        // an explicit start point must still resolve (fatal if it can't).
+        let leftover = cli::positionals(args, &["-b"]);
+        let explicit_start = !leftover.is_empty();
         let commit = if head.is_none() && !explicit_start {
             None
         } else {
@@ -288,7 +335,7 @@ pub fn checkout(args: &[String]) -> Result<i32> {
         let index = repo.index()?;
         let specs = cli::positionals(args, &[]);
         if specs.is_empty() {
-            return err("checkout: --ours/--theirs needs a path");
+            return crate::error::fatal("--ours/--theirs needs a path");
         }
         for spec in &specs {
             let rel = pathspec_to_rel(&workdir, spec)?;

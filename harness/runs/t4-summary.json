@@ -1,0 +1,176 @@
+{
+  "label": "t4",
+  "total": 139,
+  "scenarios_failed": 26,
+  "divergences": 30,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "t-add|exit|0|128": {
+      "count": 1,
+      "example": "t00109",
+      "detail": "mgit 0 () vs git 128 (error: 'sub2/' does not have a commit checked out)"
+    },
+    "t-branch|exit|0|128": {
+      "count": 1,
+      "example": "t00025",
+      "detail": "mgit 0 () vs git 128 (error: malformed value for branch.autosetuprebase)"
+    },
+    "t-branch|exit|1|128": {
+      "count": 3,
+      "example": "t00021",
+      "detail": "mgit 1 (mgit: branch 'o/o' does not exist) vs git 128 (fatal: no branch named 'o/o')"
+    },
+    "t-cat-file|exit|1|128": {
+      "count": 1,
+      "example": "t00004",
+      "detail": "mgit 1 (mgit: cat-file: -t or -p is required) vs git 128 (fatal: Not a valid object name HEAD)"
+    },
+    "t-checkout|exit|1|128": {
+      "count": 1,
+      "example": "t00106",
+      "detail": "mgit 1 (mgit: checkout: --ours/--theirs needs a path) vs git 128 (fatal: '--ours/--theirs' needs the paths to check out)"
+    },
+    "t-clone|exit|1|128": {
+      "count": 1,
+      "example": "t00079",
+      "detail": "mgit 1 (mgit: not a git repository: x%2By) vs git 128 (fatal: repository 'x%2By' does not exist)"
+    },
+    "t-config|exit|1|0": {
+      "count": 4,
+      "example": "t00062",
+      "detail": "mgit 1 (mgit: config: invalid key 'tar.tar.foo.command') vs git 0 ()"
+    },
+    "t-fetch|exit|1|128": {
+      "count": 8,
+      "example": "t00017",
+      "detail": "mgit 1 (mgit: 'server' does not appear to be a git repository) vs git 128 (fatal: 'server' does not appear to be a git repository)"
+    },
+    "t-mv|exit|1|128": {
+      "count": 1,
+      "example": "t00051",
+      "detail": "mgit 1 (mgit: mv: usage: mgit mv <source> <destination>) vs git 128 (fatal: bad source, source=bar, destination=sub/bar)"
+    },
+    "t-rebase|exit|1|128": {
+      "count": 2,
+      "example": "t00041",
+      "detail": "mgit 1 (mgit: no rebase in progress) vs git 128 (fatal: no rebase in progress)"
+    },
+    "t-reflog|exit|0|1": {
+      "count": 2,
+      "example": "t00012",
+      "detail": "mgit 0 () vs git 1 ()"
+    },
+    "t-reflog|exit|0|128": {
+      "count": 1,
+      "example": "t00010",
+      "detail": "mgit 0 () vs git 128 (fatal: ambiguous argument 'refs/heads/main': unknown revision or path not in the)"
+    },
+    "t-reflog|exit|0|255": {
+      "count": 2,
+      "example": "t00030",
+      "detail": "mgit 0 () vs git 255 (error: HEAD points nowhere!)"
+    },
+    "t-remote|exit|0|2": {
+      "count": 2,
+      "example": "t00137",
+      "detail": "mgit 0 () vs git 2 (error: No such remote: 'other')"
+    }
+  },
+  "coverage": {
+    "t-add|t-suite": {
+      "runs": 20,
+      "fails": 1
+    },
+    "t-branch|t-suite": {
+      "runs": 36,
+      "fails": 4
+    },
+    "t-cat-file|t-suite": {
+      "runs": 13,
+      "fails": 1
+    },
+    "t-checkout|t-suite": {
+      "runs": 67,
+      "fails": 1
+    },
+    "t-clone|t-suite": {
+      "runs": 2,
+      "fails": 1
+    },
+    "t-commit|t-suite": {
+      "runs": 21,
+      "fails": 0
+    },
+    "t-config|t-suite": {
+      "runs": 47,
+      "fails": 4
+    },
+    "t-diff|t-suite": {
+      "runs": 2,
+      "fails": 0
+    },
+    "t-fetch|t-suite": {
+      "runs": 8,
+      "fails": 8
+    },
+    "t-gc|t-suite": {
+      "runs": 2,
+      "fails": 0
+    },
+    "t-init|t-suite": {
+      "runs": 157,
+      "fails": 0
+    },
+    "t-log|t-suite": {
+      "runs": 13,
+      "fails": 0
+    },
+    "t-ls-files|t-suite": {
+      "runs": 1,
+      "fails": 0
+    },
+    "t-merge|t-suite": {
+      "runs": 24,
+      "fails": 0
+    },
+    "t-mv|t-suite": {
+      "runs": 9,
+      "fails": 1
+    },
+    "t-pull|t-suite": {
+      "runs": 2,
+      "fails": 0
+    },
+    "t-push|t-suite": {
+      "runs": 13,
+      "fails": 0
+    },
+    "t-rebase|t-suite": {
+      "runs": 10,
+      "fails": 2
+    },
+    "t-reflog|t-suite": {
+      "runs": 5,
+      "fails": 5
+    },
+    "t-remote|t-suite": {
+      "runs": 12,
+      "fails": 2
+    },
+    "t-reset|t-suite": {
+      "runs": 43,
+      "fails": 0
+    },
+    "t-rm|t-suite": {
+      "runs": 1,
+      "fails": 0
+    },
+    "t-tag|t-suite": {
+      "runs": 15,
+      "fails": 0
+    }
+  }
+}

@@ -93,6 +93,17 @@ impl ConfigFile {
         ));
     }
 
+    /// Remove an entry; true when something was removed.
+    pub fn remove(&mut self, section: &str, subsection: Option<&str>, key: &str) -> bool {
+        let sec = section.to_ascii_lowercase();
+        let k = key.to_ascii_lowercase();
+        let before = self.entries.len();
+        self.entries.retain(|(s, sub, kk, _)| {
+            !(s == &sec && kk == &k && sub.as_deref() == subsection)
+        });
+        before != self.entries.len()
+    }
+
     pub fn serialize(&self) -> String {
         let mut out = String::new();
         let mut groups: Vec<(String, Option<String>)> = Vec::new();

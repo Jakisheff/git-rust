@@ -383,6 +383,25 @@ pub fn branch(args: &[String]) -> Result<i32> {
     let repo = Repo::discover()?;
     let odb = repo.odb();
 
+    if cli::has_flag(args, "-d") {
+        // delete branches: git's -d
+        let names: Vec<String> = cli::positionals(args, &[]);
+        for name in &names {
+            let refname = format!("refs/heads/{}", name);
+            match refs::read_ref(&repo.gitdir, &refname)? {
+                Some(id) => {
+                    refs::delete_ref(&repo.gitdir, &refname)?;
+                    println!("Deleted branch {} (was {}).", name, id);
+                }
+                None => {
+                    eprintln!("error: branch '{}' not found", name);
+                    return Ok(1);
+                }
+            }
+        }
+        return Ok(0);
+    }
+
     if cli::has_flag(args, "-m") {
         let pos = cli::positionals(args, &[]);
         let (old, new) = match pos.len() {
@@ -396,8 +415,9 @@ pub fn branch(args: &[String]) -> Result<i32> {
         };
         let old_ref = format!("refs/heads/{}", old);
         let new_ref = format!("refs/heads/{}", new);
-        let id = refs::read_ref(&repo.gitdir, &old_ref)?
-            .ok_or_else(|| Error::msg(format!("branch '{}' does not exist", old)))?;
+        let id = refs::read_ref(&repo.gitdir, &old_ref)?.ok_or_else(|| {
+            crate::error::Error::Fatal(format!("no branch named '{}'", old))
+        })?;
         if refs::read_ref(&repo.gitdir, &new_ref)?.is_some() {
             return err(format!("a branch named '{}' already exists", new));
         }
@@ -445,7 +465,10 @@ pub fn branch(args: &[String]) -> Result<i32> {
     let name = &pos[0];
     let start = pos.get(1).cloned().unwrap_or_else(|| "HEAD".to_string());
     if !refs::valid_branch_name(name) {
-        return err(format!("'{}' is not a valid branch name", name));
+        return crate::error::fatal(format!(
+            "'{}' is not a valid branch name",
+            name
+        ));
     }
     let refname = format!("refs/heads/{}", name);
     if refs::read_ref(&repo.gitdir, &refname)?.is_some() {
@@ -580,16 +603,55 @@ pub fn revert(args: &[String]) -> Result<i32> {
 
 pub fn reflog(args: &[String]) -> Result<i32> {
     let repo = Repo::discover()?;
+    // git reflog exists <ref>: exit 0 when the reflog exists, else 1
+    if let Some(rest) = args.iter().position(|a| a == "exists") {
+        let target = args.get(rest + 1).cloned().unwrap_or_default();
+        let full = if target.starts_with("refs/") {
+            target.clone()
+        } else {
+            format!("refs/heads/{}", target)
+        };
+        let p = repo.gitdir.join("logs").join(&full);
+        return Ok(if p.is_file() { 0 } else { 1 });
+    }
     // mgit reflog expire --expire=now --all
     if cli::has_flag(args, "expire") {
+        // explicit HEAD on an unborn branch: git's reflog errors (255)
+        if args.iter().any(|a| a == "HEAD") {
+            if let refs::Head::Branch(b) = refs::head_target(&repo.gitdir)? {
+                if refs::read_ref(&repo.gitdir, &b)?.is_none() {
+                    eprintln!("error: HEAD points nowhere!");
+                    return Ok(255);
+                }
+            }
+        }
         return {
             refs::expire_all_reflogs(&repo.gitdir)?;
             Ok(0)
         };
     }
+    // git reflog requires HEAD to resolve: unborn branch is fatal 128,
+    // a detached HEAD pointing nowhere is an error (255)
+    match refs::head_target(&repo.gitdir)? {
+        refs::Head::Branch(b) => {
+            if refs::read_ref(&repo.gitdir, &b)?.is_none() {
+                return crate::error::fatal(format!(
+                    "ambiguous argument '{}': unknown revision or path not in the working tree",
+                    b
+                ));
+            }
+        }
+        refs::Head::Detached(id) => {
+            if !repo.odb().exists(&id) {
+                eprintln!("error: HEAD points nowhere!");
+                return Ok(255);
+            }
+        }
+    }
     let path = repo.gitdir.join("logs").join("HEAD");
     if !path.is_file() {
-        return Ok(0);
+        // git exits 1 when the reflog is empty
+        return Ok(1);
     }
     let text = std::fs::read_to_string(&path)?;
     let entries: Vec<&str> = text.lines().filter(|l| !l.trim().is_empty()).collect();
@@ -748,21 +810,53 @@ pub fn config_cmd(args: &[String]) -> Result<i32> {
     let repo = Repo::discover()?;
     let get = cli::has_flag(args, "--get");
     let pos = cli::positionals(args, &[]);
+    // old-style subcommands: config set <key> <value> / config unset <key>
+    let pos = if pos.first().map(|s| s.as_str()) == Some("set") {
+        let mut p = pos.clone();
+        p.remove(0);
+        p
+    } else {
+        pos
+    };
+    let unset = pos.first().map(|s| s.as_str()) == Some("unset");
+    let pos = if unset {
+        let mut p = pos.clone();
+        p.remove(0);
+        p
+    } else {
+        pos
+    };
     let key = pos
         .first()
         .ok_or_else(|| Error::msg("config: a key is required"))?;
-    let (section, name) = match key.split_once('.') {
-        Some((s, n)) => (s.to_string(), n.to_string()),
-        None => return err(format!("config: key '{}' must be section.name", key)),
+    let (section, subsection, name) = {
+        // git config keys: a.b -> section a, key b; a.b.c and
+        // a.b.c.d -> section a, subsection (dots allowed), last part key
+        let parts: Vec<&str> = key.split('.').collect();
+        match parts.len() {
+            2 => (parts[0].to_string(), None, parts[1].to_string()),
+            n if n >= 3 => (
+                parts[0].to_string(),
+                Some(parts[1..n - 1].join(".")),
+                parts[n - 1].to_string(),
+            ),
+            _ => return err(format!("config: invalid key '{}'", key)),
+        }
     };
     let mut cfg = repo.config()?;
     if pos.len() >= 2 || (!get && pos.len() == 2) {
         let value = &pos[1];
-        cfg.set(&section, None, &name, value);
+        cfg.set(&section, subsection.as_deref(), &name, value);
         cfg.write(&repo.gitdir.join("config"))?;
         return Ok(0);
     }
-    match cfg.get(&section, None, &name) {
+    if unset {
+        if cfg.remove(&section, subsection.as_deref(), &name) {
+            cfg.write(&repo.gitdir.join("config"))?;
+        }
+        return Ok(0);
+    }
+    match cfg.get(&section, subsection.as_deref(), &name) {
         Some(v) => {
             println!("{}", v);
             Ok(0)

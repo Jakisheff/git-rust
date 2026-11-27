@@ -1,0 +1,248 @@
+{"scenario":"t00004","step":3,"template":"t-commit","layer":"exit","detail":"mgit 0 () vs git 1 (error: pathspec 'a\"' did not match any file(s) known to git)","cluster":"t-commit|exit|0|1"}
+{"scenario":"t00004","step":3,"template":"t-commit","layer":"log:repo","detail":"line 1: H \"add | <eof>","cluster":"t-commit|log:repo|H \"add | <eof>"}
+{"scenario":"t00004","step":3,"template":"t-commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"t-commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"t00004","step":3,"template":"t-commit","layer":"status:repo","detail":"line 1: <eof> | A  a","cluster":"t-commit|status:repo|<eof> | A  a"}
+{"scenario":"t00004","step":5,"template":"t-add","layer":"log:repo","detail":"line 1: H \"add | <eof>","cluster":"t-add|log:repo|H \"add | <eof>"}
+{"scenario":"t00004","step":5,"template":"t-add","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"t-add|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"t00004","step":5,"template":"t-add","layer":"status:repo","detail":"line 1: A  b | A  a","cluster":"t-add|status:repo|A  b | A  a"}
+{"scenario":"t00004","step":6,"template":"t-commit","layer":"exit","detail":"mgit 0 () vs git 1 (error: pathspec 'b\"' did not match any file(s) known to git)","cluster":"t-commit|exit|0|1"}
+{"scenario":"t00004","step":6,"template":"t-commit","layer":"log:repo","detail":"line 1: H \"add | <eof>","cluster":"t-commit|log:repo|H \"add | <eof>"}
+{"scenario":"t00004","step":6,"template":"t-commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"t-commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"t00004","step":6,"template":"t-commit","layer":"status:repo","detail":"line 1: <eof> | A  a","cluster":"t-commit|status:repo|<eof> | A  a"}
+{"scenario":"t00004","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H \"add | <eof>","cluster":"end|log:repo|H \"add | <eof>"}
+{"scenario":"t00004","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"t00004","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"exit 0 vs 128","cluster":"end|reflog:repo|exit 0 vs 128"}
+{"scenario":"t00004","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"t00004","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: <eof> | A  a","cluster":"end|status:repo|<eof> | A  a"}
+{"scenario":"t00005","step":6,"template":"t-cat-file","layer":"exit","detail":"mgit 1 (mgit: cat-file: -t or -p is required) vs git 129 (fatal: only two arguments allowed in <type> <object> mode, not 3)","cluster":"t-cat-file|exit|1|129"}
+{"scenario":"t00008","step":1,"template":"t-cat-file","layer":"exit","detail":"mgit 128 (fatal: ambiguous argument '\"foo{bar': unknown revision or path not in the workin) vs git 129 (fatal: too many arguments)","cluster":"t-cat-file|exit|128|129"}
+{"scenario":"t00008","step":2,"template":"t-cat-file","layer":"exit","detail":"mgit 128 (fatal: your current branch 'main' does not have any commits yet) vs git 129 (fatal: too many arguments)","cluster":"t-cat-file|exit|128|129"}
+{"scenario":"t00009","step":1,"template":"t-cat-file","layer":"exit","detail":"mgit 128 (fatal: ambiguous argument '\"foo@@{0}': unknown revision or path not in the worki) vs git 129 (fatal: too many arguments)","cluster":"t-cat-file|exit|128|129"}
+{"scenario":"t00009","step":2,"template":"t-cat-file","layer":"exit","detail":"mgit 128 (fatal: your current branch 'main' does not have any commits yet) vs git 129 (fatal: too many arguments)","cluster":"t-cat-file|exit|128|129"}
+{"scenario":"t00010","step":1,"template":"t-cat-file","layer":"exit","detail":"mgit 128 (fatal: ambiguous argument '\"other': unknown revision or path not in the working ) vs git 129 (fatal: too many arguments)","cluster":"t-cat-file|exit|128|129"}
+{"scenario":"t00010","step":2,"template":"t-cat-file","layer":"exit","detail":"mgit 128 (fatal: your current branch 'main' does not have any commits yet) vs git 129 (fatal: too many arguments)","cluster":"t-cat-file|exit|128|129"}
+{"scenario":"t00011","step":2,"template":"t-reflog","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: ambiguous argument 'refs/heads/main': unknown revision or path not in the)","cluster":"t-reflog|exit|0|128"}
+{"scenario":"t00013","step":1,"template":"t-reflog","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"t-reflog|exit|0|1"}
+{"scenario":"t00013","step":2,"template":"t-reflog","layer":"exit","detail":"mgit 0 () vs git 1 ()","cluster":"t-reflog|exit|0|1"}
+{"scenario":"t00014","step":1,"template":"t-branch","layer":"exit","detail":"mgit 1 (mgit: 'broken...ref' is not a valid branch name) vs git 128 (fatal: 'broken...ref' is not a valid branch name)","cluster":"t-branch|exit|1|128"}
+{"scenario":"t00019","step":1,"template":"t-fetch","layer":"exit","detail":"mgit 1 (mgit: 'server' does not appear to be a git repository) vs git 128 (fatal: 'server' does not appear to be a git repository)","cluster":"t-fetch|exit|1|128"}
+{"scenario":"t00019","step":2,"template":"t-fetch","layer":"exit","detail":"mgit 1 (mgit: 'server' does not appear to be a git repository) vs git 128 (fatal: 'server' does not appear to be a git repository)","cluster":"t-fetch|exit|1|128"}
+{"scenario":"t00020","step":2,"template":"t-fetch","layer":"exit","detail":"mgit 1 (mgit: 'server' does not appear to be a git repository) vs git 128 (fatal: 'server' does not appear to be a git repository)","cluster":"t-fetch|exit|1|128"}
+{"scenario":"t00021","step":2,"template":"t-branch","layer":"exit","detail":"mgit 128 (fatal: not a valid object name: 'HEAD') vs git 1 (error: branch 'j' not found)","cluster":"t-branch|exit|128|1"}
+{"scenario":"t00022","step":2,"template":"t-branch","layer":"exit","detail":"mgit 128 (fatal: not a valid object name: 'HEAD') vs git 1 (error: branch 'l/m' not found)","cluster":"t-branch|exit|128|1"}
+{"scenario":"t00023","step":3,"template":"t-branch","layer":"exit","detail":"mgit 1 (mgit: branch 'o/o' does not exist) vs git 128 (fatal: no branch named 'o/o')","cluster":"t-branch|exit|1|128"}
+{"scenario":"t00024","step":2,"template":"t-branch","layer":"exit","detail":"mgit 1 (mgit: branch 'o/q' does not exist) vs git 128 (fatal: no branch named 'o/q')","cluster":"t-branch|exit|1|128"}
+{"scenario":"t00025","step":3,"template":"t-branch","layer":"exit","detail":"mgit 1 (mgit: branch 'q' does not exist) vs git 128 (fatal: no branch named 'q')","cluster":"t-branch|exit|1|128"}
+{"scenario":"t00027","step":2,"template":"t-branch","layer":"exit","detail":"mgit 0 () vs git 128 (error: malformed value for branch.autosetuprebase)","cluster":"t-branch|exit|0|128"}
+{"scenario":"t00028","step":1,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00028","step":1,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00028","step":1,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00028","step":2,"template":"t-branch","layer":"exit","detail":"mgit 128 (fatal: not a valid object name: 'HEAD') vs git 1 (error: branch 'my8' not found)","cluster":"t-branch|exit|128|1"}
+{"scenario":"t00028","step":2,"template":"t-branch","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-branch|log:repo|exit 128 vs 0"}
+{"scenario":"t00028","step":2,"template":"t-branch","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-branch|refs:repo|exit 128 vs 0"}
+{"scenario":"t00028","step":2,"template":"t-branch","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-branch|status:repo|exit 128 vs 0"}
+{"scenario":"t00028","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 128 vs 0","cluster":"end|fsck:repo|exit 128 vs 0"}
+{"scenario":"t00028","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"exit 128 vs 0","cluster":"end|index:repo|exit 128 vs 0"}
+{"scenario":"t00028","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"exit 128 vs 0","cluster":"end|log:repo|exit 128 vs 0"}
+{"scenario":"t00028","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"exit 128 vs 0","cluster":"end|objects:repo|exit 128 vs 0"}
+{"scenario":"t00028","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"end|refs:repo|exit 128 vs 0"}
+{"scenario":"t00028","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"exit 128 vs 0","cluster":"end|status:repo|exit 128 vs 0"}
+{"scenario":"t00031","step":1,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00031","step":1,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00031","step":1,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00031","step":2,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00031","step":2,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00031","step":2,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00031","step":3,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00031","step":3,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00031","step":3,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00031","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 128 vs 0","cluster":"end|fsck:repo|exit 128 vs 0"}
+{"scenario":"t00031","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"exit 128 vs 0","cluster":"end|index:repo|exit 128 vs 0"}
+{"scenario":"t00031","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"exit 128 vs 0","cluster":"end|log:repo|exit 128 vs 0"}
+{"scenario":"t00031","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"exit 128 vs 0","cluster":"end|objects:repo|exit 128 vs 0"}
+{"scenario":"t00031","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"end|refs:repo|exit 128 vs 0"}
+{"scenario":"t00031","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"exit 128 vs 0","cluster":"end|status:repo|exit 128 vs 0"}
+{"scenario":"t00032","step":2,"template":"t-reflog","layer":"exit","detail":"mgit 0 () vs git 255 (error: HEAD points nowhere!)","cluster":"t-reflog|exit|0|255"}
+{"scenario":"t00033","step":2,"template":"t-reflog","layer":"exit","detail":"mgit 0 () vs git 255 (error: HEAD points nowhere!)","cluster":"t-reflog|exit|0|255"}
+{"scenario":"t00036","step":1,"template":"t-checkout","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: 'side' is not a commit and a branch 'topic' cannot be created from it)","cluster":"t-checkout|exit|0|128"}
+{"scenario":"t00038","step":1,"template":"t-checkout","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: 'topic' is not a commit and a branch 'no-config' cannot be created from i)","cluster":"t-checkout|exit|0|128"}
+{"scenario":"t00045","step":1,"template":"t-rebase","layer":"exit","detail":"mgit 1 (mgit: no rebase in progress) vs git 128 (fatal: no rebase in progress)","cluster":"t-rebase|exit|1|128"}
+{"scenario":"t00047","step":1,"template":"t-rebase","layer":"exit","detail":"mgit 1 (mgit: no rebase in progress) vs git 128 (fatal: no rebase in progress)","cluster":"t-rebase|exit|1|128"}
+{"scenario":"t00049","step":1,"template":"t-checkout","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: 'HEAD^' is not a commit and a branch 'topic' cannot be created from it)","cluster":"t-checkout|exit|0|128"}
+{"scenario":"t00051","step":2,"template":"t-checkout","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: 'HEAD^' is not a commit and a branch 'branch2' cannot be created from it)","cluster":"t-checkout|exit|0|128"}
+{"scenario":"t00056","step":1,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":1,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":1,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":2,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":2,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":2,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":3,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":3,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":3,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":4,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":4,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":4,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":5,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":5,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":5,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":6,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":6,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":6,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":7,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":7,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":7,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":8,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":8,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":8,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":9,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":9,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":9,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 128 vs 0","cluster":"end|fsck:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"exit 128 vs 0","cluster":"end|index:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"exit 128 vs 0","cluster":"end|log:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"exit 128 vs 0","cluster":"end|objects:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"end|refs:repo|exit 128 vs 0"}
+{"scenario":"t00056","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"exit 128 vs 0","cluster":"end|status:repo|exit 128 vs 0"}
+{"scenario":"t00057","step":2,"template":"t-mv","layer":"exit","detail":"mgit 1 (mgit: mv: usage: mgit mv <source> <destination>) vs git 128 (fatal: bad source, source=bar, destination=sub/bar)","cluster":"t-mv|exit|1|128"}
+{"scenario":"t00060","step":1,"template":"t-checkout","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: 'HEAD^' is not a commit and a branch 'side' cannot be created from it)","cluster":"t-checkout|exit|0|128"}
+{"scenario":"t00062","step":1,"template":"t-checkout","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: 'HEAD~4' is not a commit and a branch 'side' cannot be created from it)","cluster":"t-checkout|exit|0|128"}
+{"scenario":"t00069","step":1,"template":"t-config","layer":"exit","detail":"mgit 0 () vs git 129 (error: no action specified)","cluster":"t-config|exit|0|129"}
+{"scenario":"t00069","step":1,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":1,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":1,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":2,"template":"t-config","layer":"exit","detail":"mgit 0 () vs git 129 (error: no action specified)","cluster":"t-config|exit|0|129"}
+{"scenario":"t00069","step":2,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":2,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":2,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":3,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":3,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":3,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":4,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":4,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":4,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 128 vs 0","cluster":"end|fsck:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"exit 128 vs 0","cluster":"end|index:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"exit 128 vs 0","cluster":"end|log:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"exit 128 vs 0","cluster":"end|objects:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"end|refs:repo|exit 128 vs 0"}
+{"scenario":"t00069","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"exit 128 vs 0","cluster":"end|status:repo|exit 128 vs 0"}
+{"scenario":"t00070","step":1,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00070","step":1,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00070","step":1,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00070","step":2,"template":"t-remote","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-remote|log:repo|exit 128 vs 0"}
+{"scenario":"t00070","step":2,"template":"t-remote","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-remote|refs:repo|exit 128 vs 0"}
+{"scenario":"t00070","step":2,"template":"t-remote","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-remote|status:repo|exit 128 vs 0"}
+{"scenario":"t00070","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 128 vs 0","cluster":"end|fsck:repo|exit 128 vs 0"}
+{"scenario":"t00070","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"exit 128 vs 0","cluster":"end|index:repo|exit 128 vs 0"}
+{"scenario":"t00070","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"exit 128 vs 0","cluster":"end|log:repo|exit 128 vs 0"}
+{"scenario":"t00070","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"exit 128 vs 0","cluster":"end|objects:repo|exit 128 vs 0"}
+{"scenario":"t00070","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"end|refs:repo|exit 128 vs 0"}
+{"scenario":"t00070","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"exit 128 vs 0","cluster":"end|status:repo|exit 128 vs 0"}
+{"scenario":"t00071","step":2,"template":"t-remote","layer":"exit","detail":"mgit 0 () vs git 129 (usage: git remote add [<options>] <name> <url>)","cluster":"t-remote|exit|0|129"}
+{"scenario":"t00072","step":2,"template":"t-remote","layer":"exit","detail":"mgit 0 () vs git 129 (usage: git remote add [<options>] <name> <url>)","cluster":"t-remote|exit|0|129"}
+{"scenario":"t00074","step":2,"template":"t-fetch","layer":"exit","detail":"mgit 1 (mgit: '..' does not appear to be a git repository) vs git 128 (fatal: couldn't find remote ref anno)","cluster":"t-fetch|exit|1|128"}
+{"scenario":"t00075","step":1,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":1,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":1,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":2,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":2,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":2,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":3,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":3,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":3,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":4,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":4,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":4,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":5,"template":"t-fetch","layer":"exit","detail":"mgit 1 (mgit: 'blub' does not appear to be a git repository) vs git 128 (fatal: 'one' does not appear to be a git repository)","cluster":"t-fetch|exit|1|128"}
+{"scenario":"t00075","step":5,"template":"t-fetch","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-fetch|log:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":5,"template":"t-fetch","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-fetch|refs:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":5,"template":"t-fetch","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-fetch|status:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 128 vs 0","cluster":"end|fsck:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"exit 128 vs 0","cluster":"end|index:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"exit 128 vs 0","cluster":"end|log:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"exit 128 vs 0","cluster":"end|objects:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"end|refs:repo|exit 128 vs 0"}
+{"scenario":"t00075","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"exit 128 vs 0","cluster":"end|status:repo|exit 128 vs 0"}
+{"scenario":"t00077","step":2,"template":"t-checkout","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: 'second^' is not a commit and a branch 'keep-merge' cannot be created fro)","cluster":"t-checkout|exit|0|128"}
+{"scenario":"t00081","step":2,"template":"t-fetch","layer":"exit","detail":"mgit 1 (mgit: '..' does not appear to be a git repository) vs git 128 (fatal: couldn't find remote ref main)","cluster":"t-fetch|exit|1|128"}
+{"scenario":"t00084","step":1,"template":"t-config","layer":"exit","detail":"mgit 1 (mgit: config: key 'set' must be section.name) vs git 0 ()","cluster":"t-config|exit|1|0"}
+{"scenario":"t00084","step":3,"template":"t-config","layer":"exit","detail":"mgit 1 (mgit: config: key 'unset' must be section.name) vs git 0 ()","cluster":"t-config|exit|1|0"}
+{"scenario":"t00086","step":2,"template":"t-clone","layer":"exit","detail":"mgit 1 (mgit: not a git repository: x%2By) vs git 128 (fatal: repository 'x%2By' does not exist)","cluster":"t-clone|exit|1|128"}
+{"scenario":"t00091","step":3,"template":"t-branch","layer":"exit","detail":"mgit 128 (fatal: not a valid object name: 'HEAD') vs git 1 (error: branch 'B' not found)","cluster":"t-branch|exit|128|1"}
+{"scenario":"t00093","step":2,"template":"t-fetch","layer":"exit","detail":"mgit 1 (mgit: '.' does not appear to be a git repository) vs git 128 (fatal: couldn't find remote ref left)","cluster":"t-fetch|exit|1|128"}
+{"scenario":"t00099","step":2,"template":"t-checkout","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: 'main' is not a commit and a branch 'deletion' cannot be created from it)","cluster":"t-checkout|exit|0|128"}
+{"scenario":"t00104","step":2,"template":"t-checkout","layer":"exit","detail":"mgit 0 () vs git 128 (fatal: 'c' is not a commit and a branch 'test2' cannot be created from it)","cluster":"t-checkout|exit|0|128"}
+{"scenario":"t00110","step":5,"template":"t-commit","layer":"exit","detail":"mgit 0 () vs git 1 (error: pathspec 'on' did not match any file(s) known to git)","cluster":"t-commit|exit|0|1"}
+{"scenario":"t00110","step":5,"template":"t-commit","layer":"log:repo","detail":"line 1: H \"subdir | <eof>","cluster":"t-commit|log:repo|H \"subdir | <eof>"}
+{"scenario":"t00110","step":5,"template":"t-commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"t-commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"t00110","step":5,"template":"t-commit","layer":"status:repo","detail":"line 1: <eof> | A  subdir/new","cluster":"t-commit|status:repo|<eof> | A  subdir/new"}
+{"scenario":"t00110","step":6,"template":"t-rm","layer":"log:repo","detail":"line 1: H \"subdir | <eof>","cluster":"t-rm|log:repo|H \"subdir | <eof>"}
+{"scenario":"t00110","step":6,"template":"t-rm","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"t-rm|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"t00110","step":6,"template":"t-rm","layer":"status:repo","detail":"line 1: <eof> | A  subdir/new","cluster":"t-rm|status:repo|<eof> | A  subdir/new"}
+{"scenario":"t00110","step":7,"template":"t-commit","layer":"log:repo","detail":"line 1: H \"subdir | <eof>","cluster":"t-commit|log:repo|H \"subdir | <eof>"}
+{"scenario":"t00110","step":7,"template":"t-commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"t-commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"t00110","step":7,"template":"t-commit","layer":"status:repo","detail":"line 1: <eof> | A  subdir/new","cluster":"t-commit|status:repo|<eof> | A  subdir/new"}
+{"scenario":"t00110","step":8,"template":"t-merge","layer":"log:repo","detail":"line 1: H \"subdir | <eof>","cluster":"t-merge|log:repo|H \"subdir | <eof>"}
+{"scenario":"t00110","step":8,"template":"t-merge","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"t-merge|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"t00110","step":8,"template":"t-merge","layer":"status:repo","detail":"line 1: <eof> | A  subdir/new","cluster":"t-merge|status:repo|<eof> | A  subdir/new"}
+{"scenario":"t00110","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H \"subdir | <eof>","cluster":"end|log:repo|H \"subdir | <eof>"}
+{"scenario":"t00110","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H subdir | <eof>","cluster":"end|objects:repo|H subdir | <eof>"}
+{"scenario":"t00110","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"exit 0 vs 128","cluster":"end|reflog:repo|exit 0 vs 128"}
+{"scenario":"t00110","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"t00110","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: <eof> | A  subdir/new","cluster":"end|status:repo|<eof> | A  subdir/new"}
+{"scenario":"t00119","step":2,"template":"t-add","layer":"exit","detail":"mgit 0 () vs git 128 (error: 'sub2/' does not have a commit checked out)","cluster":"t-add|exit|0|128"}
+{"scenario":"t00123","step":3,"template":"t-commit","layer":"exit","detail":"mgit 0 () vs git 1 (error: pathspec 'commit\"' did not match any file(s) known to git)","cluster":"t-commit|exit|0|1"}
+{"scenario":"t00123","step":3,"template":"t-commit","layer":"log:repo","detail":"line 1: H \"initial | <eof>","cluster":"t-commit|log:repo|H \"initial | <eof>"}
+{"scenario":"t00123","step":3,"template":"t-commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"t-commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"t00123","step":3,"template":"t-commit","layer":"status:repo","detail":"line 1: <eof> | A  foo","cluster":"t-commit|status:repo|<eof> | A  foo"}
+{"scenario":"t00123","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H \"initial | <eof>","cluster":"end|log:repo|H \"initial | <eof>"}
+{"scenario":"t00123","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H  | <eof>","cluster":"end|objects:repo|H  | <eof>"}
+{"scenario":"t00123","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"exit 0 vs 128","cluster":"end|reflog:repo|exit 0 vs 128"}
+{"scenario":"t00123","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"t00123","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: <eof> | A  foo","cluster":"end|status:repo|<eof> | A  foo"}
+{"scenario":"t00132","step":1,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":1,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":1,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":2,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":2,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":2,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":3,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":3,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":3,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":4,"template":"t-config","layer":"log:repo","detail":"exit 128 vs 0","cluster":"t-config|log:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":4,"template":"t-config","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"t-config|refs:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":4,"template":"t-config","layer":"status:repo","detail":"exit 128 vs 0","cluster":"t-config|status:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":18446744073709551615,"template":"end","layer":"fsck:repo","detail":"exit 128 vs 0","cluster":"end|fsck:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":18446744073709551615,"template":"end","layer":"index:repo","detail":"exit 128 vs 0","cluster":"end|index:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"exit 128 vs 0","cluster":"end|log:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"exit 128 vs 0","cluster":"end|objects:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"exit 128 vs 0","cluster":"end|refs:repo|exit 128 vs 0"}
+{"scenario":"t00132","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"exit 128 vs 0","cluster":"end|status:repo|exit 128 vs 0"}
+{"scenario":"t00139","step":3,"template":"t-commit","layer":"exit","detail":"mgit 0 () vs git 1 (error: pathspec 'file' did not match any file(s) known to git)","cluster":"t-commit|exit|0|1"}
+{"scenario":"t00139","step":3,"template":"t-commit","layer":"log:repo","detail":"line 1: H \"Add | <eof>","cluster":"t-commit|log:repo|H \"Add | <eof>"}
+{"scenario":"t00139","step":3,"template":"t-commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"t-commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"t00139","step":3,"template":"t-commit","layer":"status:repo","detail":"line 1: <eof> | A  a.txt","cluster":"t-commit|status:repo|<eof> | A  a.txt"}
+{"scenario":"t00139","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H \"Add | <eof>","cluster":"end|log:repo|H \"Add | <eof>"}
+{"scenario":"t00139","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | <eof>","cluster":"end|objects:repo|H | <eof>"}
+{"scenario":"t00139","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"exit 0 vs 128","cluster":"end|reflog:repo|exit 0 vs 128"}
+{"scenario":"t00139","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"t00139","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: <eof> | A  a.txt","cluster":"end|status:repo|<eof> | A  a.txt"}
+{"scenario":"t00150","step":5,"template":"t-commit","layer":"exit","detail":"mgit 0 () vs git 1 (error: pathspec 'conflict\"' did not match any file(s) known to git)","cluster":"t-commit|exit|0|1"}
+{"scenario":"t00150","step":5,"template":"t-commit","layer":"log:repo","detail":"line 1: H \"resolve | <eof>","cluster":"t-commit|log:repo|H \"resolve | <eof>"}
+{"scenario":"t00150","step":5,"template":"t-commit","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"t-commit|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"t00150","step":5,"template":"t-commit","layer":"status:repo","detail":"line 1: <eof> | A  file.c","cluster":"t-commit|status:repo|<eof> | A  file.c"}
+{"scenario":"t00150","step":18446744073709551615,"template":"end","layer":"log:repo","detail":"line 1: H \"resolve | <eof>","cluster":"end|log:repo|H \"resolve | <eof>"}
+{"scenario":"t00150","step":18446744073709551615,"template":"end","layer":"objects:repo","detail":"line 1: H | <eof>","cluster":"end|objects:repo|H | <eof>"}
+{"scenario":"t00150","step":18446744073709551615,"template":"end","layer":"reflog:repo","detail":"exit 0 vs 128","cluster":"end|reflog:repo|exit 0 vs 128"}
+{"scenario":"t00150","step":18446744073709551615,"template":"end","layer":"refs:repo","detail":"line 1: H commit refs/heads/main | <eof>","cluster":"end|refs:repo|H commit refs/heads/main | <eof>"}
+{"scenario":"t00150","step":18446744073709551615,"template":"end","layer":"status:repo","detail":"line 1: <eof> | A  file.c","cluster":"end|status:repo|<eof> | A  file.c"}
+{"scenario":"t00154","step":1,"template":"t-cat-file","layer":"exit","detail":"mgit 128 (fatal: ambiguous argument 'refs/notes/many_notes': unknown revision or path not ) vs git 129 (fatal: too many arguments)","cluster":"t-cat-file|exit|128|129"}
+{"scenario":"t00154","step":2,"template":"t-cat-file","layer":"exit","detail":"mgit 128 (fatal: ambiguous argument 'refs/notes/many_notes': unknown revision or path not ) vs git 129 (fatal: too many arguments)","cluster":"t-cat-file|exit|128|129"}
+{"scenario":"t00154","step":3,"template":"t-cat-file","layer":"exit","detail":"mgit 128 (fatal: ambiguous argument 'refs/notes/many_notes': unknown revision or path not ) vs git 129 (fatal: too many arguments)","cluster":"t-cat-file|exit|128|129"}
+{"scenario":"t00155","step":1,"template":"t-cat-file","layer":"exit","detail":"mgit 128 (fatal: ambiguous argument 'refs/notes/many_notes': unknown revision or path not ) vs git 129 (fatal: too many arguments)","cluster":"t-cat-file|exit|128|129"}
+{"scenario":"t00155","step":2,"template":"t-cat-file","layer":"exit","detail":"mgit 128 (fatal: ambiguous argument 'refs/notes/many_notes': unknown revision or path not ) vs git 129 (fatal: too many arguments)","cluster":"t-cat-file|exit|128|129"}
+{"scenario":"t00155","step":3,"template":"t-cat-file","layer":"exit","detail":"mgit 128 (fatal: ambiguous argument 'refs/notes/many_notes': unknown revision or path not ) vs git 129 (fatal: too many arguments)","cluster":"t-cat-file|exit|128|129"}
+{"scenario":"t00156","step":1,"template":"t-branch","layer":"exit","detail":"mgit 128 (fatal: not a valid object name: 'HEAD') vs git 1 (error: branch 'matching-branch' not found)","cluster":"t-branch|exit|128|1"}
+{"scenario":"t00156","step":3,"template":"t-remote","layer":"exit","detail":"mgit 0 () vs git 2 (error: No such remote: 'other')","cluster":"t-remote|exit|0|2"}
+{"scenario":"t00156","step":4,"template":"t-remote","layer":"exit","detail":"mgit 0 () vs git 2 (error: No such remote: 'remote/with/slash')","cluster":"t-remote|exit|0|2"}
+{"scenario":"t00157","step":2,"template":"t-fetch","layer":"exit","detail":"mgit 1 (mgit: not a git repository: otherrepo) vs git 128 (fatal: 'otherrepo' does not appear to be a git repository)","cluster":"t-fetch|exit|1|128"}

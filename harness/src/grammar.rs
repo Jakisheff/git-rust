@@ -3,6 +3,7 @@
 
 use crate::model::{FsOp, Scenario, Side, Step};
 use crate::rng::Rng;
+use std::collections::BTreeMap;
 use crate::runner::base_epoch_for;
 
 pub const CLASSES: [&str; 8] = [
@@ -17,19 +18,48 @@ pub const CLASSES: [&str; 8] = [
 ];
 
 pub fn generate(count: usize, seed_start: u64) -> Vec<Scenario> {
-    (0..count)
-        .map(|i| {
-            let class = CLASSES[i % CLASSES.len()];
-            let seed = seed_start + i as u64;
-            let rng = Rng::new(seed);
-            Scenario {
-                id: format!("s{:05}", i),
-                seed,
-                class: class.to_string(),
-                steps: build(class, seed, rng),
+    generate_weighted(count, seed_start, &BTreeMap::new())
+}
+
+/// Weighted generation: classes with higher historical divergence yield
+/// get proportionally more scenarios (adaptive corpus growth).
+pub fn generate_weighted(
+    count: usize,
+    seed_start: u64,
+    weights: &BTreeMap<String, f64>,
+) -> Vec<Scenario> {
+    let effective: Vec<f64> = CLASSES
+        .iter()
+        .map(|c| weights.get(*c).copied().unwrap_or(1.0).max(0.1))
+        .collect();
+    let total: f64 = effective.iter().sum();
+    let mut out = Vec::new();
+    let mut counts = vec![0usize; CLASSES.len()];
+    for i in 0..count {
+        // deterministic weighted round-robin: pick the class that is
+        // most behind its quota
+        let mut best = 0usize;
+        let mut best_deficit = f64::NEG_INFINITY;
+        for (ci, w) in effective.iter().enumerate() {
+            let quota = *w / total * (i + 1) as f64;
+            let deficit = quota - counts[ci] as f64;
+            if deficit > best_deficit {
+                best_deficit = deficit;
+                best = ci;
             }
-        })
-        .collect()
+        }
+        counts[best] += 1;
+        let class = CLASSES[best];
+        let seed = seed_start + i as u64;
+        let rng = Rng::new(seed);
+        out.push(Scenario {
+            id: format!("s{:05}", i),
+            seed,
+            class: class.to_string(),
+            steps: build(class, seed, rng),
+        });
+    }
+    out
 }
 
 struct G {

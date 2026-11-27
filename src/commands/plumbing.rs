@@ -41,19 +41,43 @@ pub fn hash_object(args: &[String]) -> Result<i32> {
 }
 
 pub fn cat_file(args: &[String]) -> Result<i32> {
-    let mode = if cli::has_flag(args, "-t") {
-        "t"
-    } else if cli::has_flag(args, "-p") {
-        "p"
-    } else {
-        return err("cat-file: -t or -p is required");
-    };
     let revs = cli::positionals(args, &[]);
-    let rev = revs
-        .first()
-        .ok_or_else(|| crate::error::Error::msg("cat-file: an object is required"))?;
+    // old syntax: mgit cat-file <type> <object>
+    let (mode, rev) = if let Some(first) = revs.first() {
+        match first.as_str() {
+            "blob" | "tree" | "commit" | "tag" => {
+                let r = revs.get(1).cloned().unwrap_or_default();
+                ("p", r)
+            }
+            _ => {
+                let mode = if cli::has_flag(args, "-t") {
+                    "t"
+                } else if cli::has_flag(args, "-p") {
+                    "p"
+                } else {
+                    return err("cat-file: -t or -p is required");
+                };
+                (mode, first.clone())
+            }
+        }
+    } else {
+        let mode = if cli::has_flag(args, "-t") {
+            "t"
+        } else if cli::has_flag(args, "-p") {
+            "p"
+        } else {
+            return err("cat-file: -t or -p is required");
+        };
+        let _ = mode;
+        return err("cat-file: an object is required");
+    };
+    let rev = if rev.is_empty() {
+        return err("cat-file: an object is required");
+    } else {
+        rev
+    };
     let repo = Repo::discover()?;
-    let id = walk::resolve_rev(&repo, rev)?;
+    let id = walk::resolve_rev(&repo, &rev)?;
     let obj = repo.odb().read(&id)?;
     match mode {
         "t" => {
@@ -95,7 +119,7 @@ pub fn ls_tree(args: &[String]) -> Result<i32> {
         .ok_or_else(|| crate::error::Error::msg("ls-tree: a tree-ish is required"))?;
     let repo = Repo::discover()?;
     let odb = repo.odb();
-    let id = walk::resolve_rev(&repo, rev)?;
+    let id = walk::resolve_rev(&repo, &rev)?;
     let tree = treebuild::commit_tree(&odb, &id)?;
     if recursive {
         let flat = treebuild::flatten_tree(&odb, &tree)?;
