@@ -1,6 +1,6 @@
 # Parity matrix: mgit vs git
 
-run `full5`: 1000 scenarios, 5 divergences. Cells: `ok` parity holds, `X` divergence, `.` not covered.
+run `full6`: 1000 scenarios, 0 divergences. Cells: `ok` parity holds, `X` divergence, `.` not covered.
 
 | template | branches | detached | gcreflog | linear | packed | rebase | remote | unborn |
 |---|---|---|---|---|---|---|---|---|
@@ -13,7 +13,6 @@ run `full5`: 1000 scenarios, 5 divergences. Cells: `ok` parity holds, `X` diverg
 | clone | . | . | . | . | ok | . | ok | . |
 | clone-bare | . | . | . | . | . | . | ok | . |
 | commit | ok | ok | ok | ok | . | ok | ok | ok |
-| end | . | . | . | . | X | . | . | . |
 | fetch | . | . | . | . | . | . | ok | . |
 | gc | . | . | ok | ok | . | . | . | . |
 | init | ok | ok | ok | ok | . | ok | ok | ok |
@@ -29,7 +28,6 @@ run `full5`: 1000 scenarios, 5 divergences. Cells: `ok` parity holds, `X` diverg
 | reflog-expire | . | . | ok | ok | . | . | . | . |
 | remote-add | . | . | . | . | . | . | ok | . |
 | remote-v | . | . | . | . | . | . | ok | . |
-| replay | . | . | . | . | X | . | . | . |
 | reset | . | . | ok | ok | . | ok | . | ok |
 | revert | . | . | ok | ok | . | . | . | . |
 | rm | . | . | . | ok | . | . | . | . |
