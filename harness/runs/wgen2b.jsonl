@@ -1,0 +1,13 @@
+{"scenario":"s00011","step":11,"template":"ls-tree","layer":"text","detail":"line 2: 40000 tree H\tlib | 040000 tree H\tlib","cluster":"ls-tree|text|line 2: 40000 tree H\tlib | 040000 tree H\tlib"}
+{"scenario":"s00011","step":41,"template":"ls-tree","layer":"text","detail":"line 3: 40000 tree H\tlib | 040000 tree H\tlib","cluster":"ls-tree|text|line 3: 40000 tree H\tlib | 040000 tree H\tlib"}
+{"scenario":"s00030","step":31,"template":"ls-tree","layer":"text","detail":"line 2: 40000 tree H\tlib | 040000 tree H\tlib","cluster":"ls-tree|text|line 2: 40000 tree H\tlib | 040000 tree H\tlib"}
+{"scenario":"s00037","step":20,"template":"ls-tree","layer":"text","detail":"line 2: 40000 tree H\tlib | 040000 tree H\tlib","cluster":"ls-tree|text|line 2: 40000 tree H\tlib | 040000 tree H\tlib"}
+{"scenario":"s00044","step":23,"template":"ls-tree","layer":"text","detail":"line 4: 40000 tree H\tlib | 040000 tree H\tlib","cluster":"ls-tree|text|line 4: 40000 tree H\tlib | 040000 tree H\tlib"}
+{"scenario":"s00047","step":30,"template":"ls-tree","layer":"text","detail":"line 3: 40000 tree H\tlib | 040000 tree H\tlib","cluster":"ls-tree|text|line 3: 40000 tree H\tlib | 040000 tree H\tlib"}
+{"scenario":"s00050","step":4,"template":"ls-tree","layer":"text","detail":"line 1: 40000 tree H\tlib | 040000 tree H\tlib","cluster":"ls-tree|text|line 1: 40000 tree H\tlib | 040000 tree H\tlib"}
+{"scenario":"s00050","step":19,"template":"ls-tree","layer":"text","detail":"line 3: 40000 tree H\tlib | 040000 tree H\tlib","cluster":"ls-tree|text|line 3: 40000 tree H\tlib | 040000 tree H\tlib"}
+{"scenario":"s00052","step":21,"template":"ls-tree","layer":"text","detail":"line 3: 40000 tree H\tlib | 040000 tree H\tlib","cluster":"ls-tree|text|line 3: 40000 tree H\tlib | 040000 tree H\tlib"}
+{"scenario":"s00062","step":8,"template":"ls-tree","layer":"text","detail":"line 2: 40000 tree H\tlib | 040000 tree H\tlib","cluster":"ls-tree|text|line 2: 40000 tree H\tlib | 040000 tree H\tlib"}
+{"scenario":"s00062","step":41,"template":"ls-tree","layer":"text","detail":"line 4: 40000 tree H\tlib | 040000 tree H\tlib","cluster":"ls-tree|text|line 4: 40000 tree H\tlib | 040000 tree H\tlib"}
+{"scenario":"s00069","step":34,"template":"ls-tree","layer":"text","detail":"line 4: 40000 tree H\tlib | 040000 tree H\tlib","cluster":"ls-tree|text|line 4: 40000 tree H\tlib | 040000 tree H\tlib"}
+{"scenario":"s00072","step":23,"template":"ls-tree","layer":"text","detail":"line 1: 40000 tree H\tlib | 040000 tree H\tlib","cluster":"ls-tree|text|line 1: 40000 tree H\tlib | 040000 tree H\tlib"}

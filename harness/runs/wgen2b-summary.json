@@ -1,0 +1,394 @@
+{
+  "label": "wgen2b",
+  "total": 80,
+  "scenarios_failed": 10,
+  "divergences": 13,
+  "determinism_failures": 0,
+  "duration_sec": 0.0,
+  "git": "git version 2.47.1",
+  "mgit": "mgit version 0.1.0 (mini git in Rust)",
+  "clusters": {
+    "ls-tree|text|line 1: 40000 tree H\tlib | 040000 tree H\tlib": {
+      "count": 2,
+      "example": "s00050",
+      "detail": "line 1: 40000 tree H\tlib | 040000 tree H\tlib"
+    },
+    "ls-tree|text|line 2: 40000 tree H\tlib | 040000 tree H\tlib": {
+      "count": 4,
+      "example": "s00011",
+      "detail": "line 2: 40000 tree H\tlib | 040000 tree H\tlib"
+    },
+    "ls-tree|text|line 3: 40000 tree H\tlib | 040000 tree H\tlib": {
+      "count": 4,
+      "example": "s00011",
+      "detail": "line 3: 40000 tree H\tlib | 040000 tree H\tlib"
+    },
+    "ls-tree|text|line 4: 40000 tree H\tlib | 040000 tree H\tlib": {
+      "count": 3,
+      "example": "s00044",
+      "detail": "line 4: 40000 tree H\tlib | 040000 tree H\tlib"
+    }
+  },
+  "coverage": {
+    "add|branches": {
+      "runs": 45,
+      "fails": 0
+    },
+    "add|detached": {
+      "runs": 24,
+      "fails": 0
+    },
+    "add|gcreflog": {
+      "runs": 30,
+      "fails": 0
+    },
+    "add|linear": {
+      "runs": 222,
+      "fails": 0
+    },
+    "add|rebase": {
+      "runs": 42,
+      "fails": 0
+    },
+    "add|remote": {
+      "runs": 30,
+      "fails": 0
+    },
+    "add|unborn": {
+      "runs": 2,
+      "fails": 0
+    },
+    "branch|linear": {
+      "runs": 7,
+      "fails": 0
+    },
+    "branch|unborn": {
+      "runs": 2,
+      "fails": 0
+    },
+    "cat-file|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "cat-file|linear": {
+      "runs": 39,
+      "fails": 0
+    },
+    "cat-file|packed": {
+      "runs": 6,
+      "fails": 0
+    },
+    "checkout-b|branches": {
+      "runs": 7,
+      "fails": 0
+    },
+    "checkout-b|rebase": {
+      "runs": 7,
+      "fails": 0
+    },
+    "checkout-b|remote": {
+      "runs": 6,
+      "fails": 0
+    },
+    "checkout-b|unborn": {
+      "runs": 6,
+      "fails": 0
+    },
+    "checkout-ours|branches": {
+      "runs": 5,
+      "fails": 0
+    },
+    "checkout-ours|rebase": {
+      "runs": 14,
+      "fails": 0
+    },
+    "checkout|branches": {
+      "runs": 9,
+      "fails": 0
+    },
+    "checkout|detached": {
+      "runs": 20,
+      "fails": 0
+    },
+    "checkout|linear": {
+      "runs": 14,
+      "fails": 0
+    },
+    "checkout|packed": {
+      "runs": 12,
+      "fails": 0
+    },
+    "checkout|rebase": {
+      "runs": 21,
+      "fails": 0
+    },
+    "checkout|remote": {
+      "runs": 12,
+      "fails": 0
+    },
+    "checkout|unborn": {
+      "runs": 3,
+      "fails": 0
+    },
+    "clone-bare|remote": {
+      "runs": 6,
+      "fails": 0
+    },
+    "clone|packed": {
+      "runs": 6,
+      "fails": 0
+    },
+    "clone|remote": {
+      "runs": 6,
+      "fails": 0
+    },
+    "commit|branches": {
+      "runs": 45,
+      "fails": 0
+    },
+    "commit|detached": {
+      "runs": 24,
+      "fails": 0
+    },
+    "commit|gcreflog": {
+      "runs": 30,
+      "fails": 0
+    },
+    "commit|linear": {
+      "runs": 231,
+      "fails": 0
+    },
+    "commit|rebase": {
+      "runs": 35,
+      "fails": 0
+    },
+    "commit|remote": {
+      "runs": 30,
+      "fails": 0
+    },
+    "commit|unborn": {
+      "runs": 5,
+      "fails": 0
+    },
+    "fetch|remote": {
+      "runs": 6,
+      "fails": 0
+    },
+    "gc|gcreflog": {
+      "runs": 6,
+      "fails": 0
+    },
+    "gc|linear": {
+      "runs": 3,
+      "fails": 0
+    },
+    "init|branches": {
+      "runs": 7,
+      "fails": 0
+    },
+    "init|detached": {
+      "runs": 6,
+      "fails": 0
+    },
+    "init|gcreflog": {
+      "runs": 6,
+      "fails": 0
+    },
+    "init|linear": {
+      "runs": 35,
+      "fails": 0
+    },
+    "init|rebase": {
+      "runs": 7,
+      "fails": 0
+    },
+    "init|remote": {
+      "runs": 6,
+      "fails": 0
+    },
+    "init|unborn": {
+      "runs": 7,
+      "fails": 0
+    },
+    "log|branches": {
+      "runs": 7,
+      "fails": 0
+    },
+    "log|detached": {
+      "runs": 12,
+      "fails": 0
+    },
+    "log|gcreflog": {
+      "runs": 6,
+      "fails": 0
+    },
+    "log|linear": {
+      "runs": 79,
+      "fails": 0
+    },
+    "log|packed": {
+      "runs": 12,
+      "fails": 0
+    },
+    "log|rebase": {
+      "runs": 7,
+      "fails": 0
+    },
+    "log|remote": {
+      "runs": 12,
+      "fails": 0
+    },
+    "log|unborn": {
+      "runs": 8,
+      "fails": 0
+    },
+    "ls-files|linear": {
+      "runs": 14,
+      "fails": 0
+    },
+    "ls-files|packed": {
+      "runs": 6,
+      "fails": 0
+    },
+    "ls-files|unborn": {
+      "runs": 9,
+      "fails": 0
+    },
+    "ls-tree|branches": {
+      "runs": 7,
+      "fails": 0
+    },
+    "ls-tree|linear": {
+      "runs": 30,
+      "fails": 13
+    },
+    "ls-tree|packed": {
+      "runs": 6,
+      "fails": 0
+    },
+    "merge|branches": {
+      "runs": 7,
+      "fails": 0
+    },
+    "merge|linear": {
+      "runs": 7,
+      "fails": 0
+    },
+    "merge|rebase": {
+      "runs": 14,
+      "fails": 0
+    },
+    "merge|remote": {
+      "runs": 6,
+      "fails": 0
+    },
+    "mv|linear": {
+      "runs": 2,
+      "fails": 0
+    },
+    "pull|remote": {
+      "runs": 6,
+      "fails": 0
+    },
+    "push|remote": {
+      "runs": 12,
+      "fails": 0
+    },
+    "rebase-continue|rebase": {
+      "runs": 7,
+      "fails": 0
+    },
+    "rebase|rebase": {
+      "runs": 7,
+      "fails": 0
+    },
+    "reflog-expire|gcreflog": {
+      "runs": 6,
+      "fails": 0
+    },
+    "reflog-expire|linear": {
+      "runs": 3,
+      "fails": 0
+    },
+    "remote-add|remote": {
+      "runs": 12,
+      "fails": 0
+    },
+    "remote-v|remote": {
+      "runs": 6,
+      "fails": 0
+    },
+    "reset|gcreflog": {
+      "runs": 6,
+      "fails": 0
+    },
+    "reset|linear": {
+      "runs": 11,
+      "fails": 0
+    },
+    "reset|rebase": {
+      "runs": 7,
+      "fails": 0
+    },
+    "reset|unborn": {
+      "runs": 4,
+      "fails": 0
+    },
+    "revert|gcreflog": {
+      "runs": 6,
+      "fails": 0
+    },
+    "revert|linear": {
+      "runs": 5,
+      "fails": 0
+    },
+    "rm|linear": {
+      "runs": 7,
+      "fails": 0
+    },
+    "status|branches": {
+      "runs": 7,
+      "fails": 0
+    },
+    "status|detached": {
+      "runs": 6,
+      "fails": 0
+    },
+    "status|gcreflog": {
+      "runs": 6,
+      "fails": 0
+    },
+    "status|linear": {
+      "runs": 13,
+      "fails": 0
+    },
+    "status|packed": {
+      "runs": 6,
+      "fails": 0
+    },
+    "status|unborn": {
+      "runs": 8,
+      "fails": 0
+    },
+    "tag|branches": {
+      "runs": 1,
+      "fails": 0
+    },
+    "tag|detached": {
+      "runs": 6,
+      "fails": 0
+    },
+    "tag|gcreflog": {
+      "runs": 18,
+      "fails": 0
+    },
+    "tag|linear": {
+      "runs": 71,
+      "fails": 0
+    },
+    "tag|unborn": {
+      "runs": 3,
+      "fails": 0
+    }
+  }
+}
